@@ -110,7 +110,7 @@
   "panelStatePendingUpload_one": "{{count}} group of settings on this computer is not stored on the server yet.",
   "panelStatePendingUpload_other": "{{count}} groups of settings on this computer are not stored on the server yet.",
   "panelStateUpload": "Upload to the server",
-  "panelStateUploadConfirm": "Store this computer's settings for this server (environments, notes, database links, Node deploy settings, smoke URLs, alert limits) on the server?\n\nNo password or token is uploaded. Other computers connected to this server will then see them.",
+  "panelStateUploadConfirm": "Store this computer's settings for this server (environments, notes, database links, Node deploy settings, smoke URLs, alert limits, your AI and plugin-check preferences) and its configuration history (site config, Compose and stack deploy versions) on the server?\n\nNo password or token is uploaded, and a file that looks like it holds one stays on this computer. Other computers connected to this server as the same user will then see them.",
   "panelStateConflicts_one": "{{count}} setting group changed both here and on the server. Choose which version to keep.",
   "panelStateConflicts_other": "{{count}} setting groups changed both here and on the server. Choose which version to keep.",
   "panelStateReview": "Review",
@@ -127,5 +127,6 @@
   "panelStateMore": "more settings",
   "panelStateTimeUnknown": "change time unknown",
   "panelStateCount_one": "{{count}} setting",
-  "panelStateCount_other": "{{count}} settings"
+  "panelStateCount_other": "{{count}} settings",
+  "panelStateUserSettings": "Your preferences on this server"
 }
