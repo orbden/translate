@@ -128,5 +128,21 @@
   "panelStateTimeUnknown": "change time unknown",
   "panelStateCount_one": "{{count}} setting",
   "panelStateCount_other": "{{count}} settings",
-  "panelStateUserSettings": "Your preferences on this server"
+  "panelStateUserSettings": "Your preferences on this server",
+  "panelStateLocalOnlySummary_one": "{{count}} setting stays only on this computer",
+  "panelStateLocalOnlySummary_other": "{{count}} settings stay only on this computer",
+  "panelStateLocalOnlyRefused": "Not stored on the server because the server would refuse the value (it looks like a password or token, or is too long):",
+  "panelStateLocalOnlyHistory_one": "{{count}} configuration history entry looks like it holds a password or token and is kept only here.",
+  "panelStateLocalOnlyHistory_other": "{{count}} configuration history entries look like they hold a password or token and are kept only here.",
+  "panelStateNeverStored": "Never stored on the server: the server list and SSH connection data, passwords and tokens (site credentials, Node secrets, Cloudflare and storage credentials), notification channels and their subscriptions, and settings that belong to this computer (desktop notifications, PIN, MCP clients).",
+  "panelStateFieldNotes": "notes",
+  "panelStateFieldDatabase": "database link",
+  "panelStateFieldPostgresLine": "PostgreSQL line",
+  "panelStateFieldSmokeUrls": "smoke URLs",
+  "panelStateFieldValkeySlot": "Valkey slot",
+  "panelStateFieldNodeDeploy": "Node deploy settings",
+  "panelStateFieldNodeEnv": "Node environment variables with secret-looking names",
+  "panelStateFieldResourceAlerts": "alert limits",
+  "panelStateFieldServiceConfig": "configuration of {{name}}",
+  "panelStateFieldBackupJob": "backup schedule {{name}}"
 }
