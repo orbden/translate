@@ -149,5 +149,13 @@
   "panelStateFieldNodeEnv": "Node environment variables with secret-looking names",
   "panelStateFieldResourceAlerts": "alert limits",
   "panelStateFieldServiceConfig": "configuration of {{name}}",
-  "panelStateFieldBackupJob": "backup schedule {{name}}"
+  "panelStateFieldBackupJob": "backup schedule {{name}}",
+  "setupEngineRow": "Operations Engine",
+  "setupInstallEngineBtn": "Install Operations Engine",
+  "setupInstallEngineHint": "The Operations Engine makes the changes on this server. It is not installed yet.",
+  "setupInstallEngineConfirm": "Install the Operations Engine on this server? The panel uploads the engine it carries over SSH, checks its SHA-256 and installs it as /usr/local/bin/ops-engine, owned by root.",
+  "setupEngineNotBundled": "This build of the panel carries no Operations Engine for the {{arch}} architecture.",
+  "setupGrantDockerBtn": "Grant Docker access",
+  "setupGrantDockerHint": "Your SSH user is not allowed to use Docker.",
+  "setupGrantDockerConfirm": "Add your SSH user to the docker group? Members of that group have full root access to the server. The panel reconnects afterwards."
 }
