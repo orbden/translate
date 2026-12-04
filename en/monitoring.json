@@ -10,6 +10,7 @@
   "memory": "Memory",
   "netChart": "Network",
   "netdataNotAvailable": "Netdata, the monitoring agent, is not running on this server.",
+  "quickDisk": "Disk",
   "netdataInstallBtn": "Install Netdata",
   "netdataInstallWarn": "Install the Netdata monitoring agent from its official repository? It listens on this server only (localhost), with anonymous statistics turned off, and uses some disk space for history.",
   "netdataInstalled": "Netdata is installed. The first numbers appear within a minute.",
