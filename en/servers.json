@@ -30,7 +30,7 @@
   "noServersTag": "No servers match this tag.",
   "onboardingAgentChecking": "Checking for a monitoring agent…",
   "onboardingAgentFound": "Monitoring agent detected — you're all set.",
-  "onboardingAgentNotFound": "No monitoring agent detected yet. You can install one later - install with:",
+  "onboardingAgentNotFound": "No monitoring agent detected yet. You can install it now or later from the Monitoring tab.",
   "onboardingConnectFailed": "Could not connect. Check the credentials and try again.",
   "onboardingConnected": "Connected successfully.",
   "onboardingConnecting": "Connecting…",
