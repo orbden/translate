@@ -41,5 +41,9 @@
   "type": "Type",
   "username": "Username",
   "users": "Users",
-  "protectedRestoreOfflineConfirmation": "Confirm that applications, workers and other writers to this database are stopped and that this is a trusted dump for this database only. A private snapshot is created before import. If import fails, the engine attempts to restore the snapshot. Keep writers stopped if the outcome is unknown."
+  "protectedRestoreOfflineConfirmation": "Confirm that applications, workers and other writers to this database are stopped and that this is a trusted dump for this database only. A private snapshot is created before import. If import fails, the engine attempts to restore the snapshot. Keep writers stopped if the outcome is unknown.",
+  "updateWhat": "Update {{what}}",
+  "whatSecurityHeaders": "security headers",
+  "whatCache": "cache",
+  "whatPhpSettings": "PHP settings"
 }
