@@ -14,7 +14,9 @@ maintained by the core team. To add a new language, copy the JSON files from
 1. **Fork** this repository on GitHub.
 2. **Create** a new directory: `<bcp47-code>/` where `<bcp47-code>` is the
    language code (e.g. `fr`, `de`, `es`, `bg`).
-3. **Copy** one or more JSON files from `en/` into your new directory.
+3. **Copy** one or more JSON files from `en/` into your new directory, and set
+   `languageName` in `common.json` to the language's own name (e.g. `Deutsch`).
+   The app finds the folder by itself.
 4. **Translate** the values — never change the keys on the left side.
 5. **Open a Pull Request** with title: `i18n: add <Language> translation for <namespace(s)>`
 
@@ -52,7 +54,7 @@ maintained by the core team. To add a new language, copy the JSON files from
 ## Adding a new namespace
 
 If the core app adds a new feature area, the core team adds the matching
-`en/<namespace>.json` here and lists it in `index.ts` — translators then
+`en/<namespace>.json` here — translators then
 add the equivalent file under their language directory whenever they're
 ready.
 
