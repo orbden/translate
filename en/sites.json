@@ -1232,5 +1232,19 @@
   "allOpenServer": "Open server",
   "allNoServers": "Add a server to see its sites here.",
   "allAddServer": "Add a server",
-  "allNoSites": "No sites found."
+  "allNoSites": "No sites found.",
+  "deleteSiteTypeName": "Type {{name}} to confirm",
+  "dangerZoneTitle": "Danger zone",
+  "dangerZoneIntro": "Deleting {{name}} cannot be undone.",
+  "dangerZoneRemovedTitle": "Always removed",
+  "dangerZoneRemovedWeb": "The web server configuration: the site is no longer served.",
+  "dangerZoneRemovedAccount": "The site's own service and system account, where the server can remove them.",
+  "dangerZoneRemovedDeploy": "The git deployment setup and its deploy key, if the site has one.",
+  "dangerZoneRemovedPanel": "In this panel: the database link, environment label, smoke checks and Node deployment settings.",
+  "dangerZoneOptionalTitle": "Kept unless you select it when deleting",
+  "dangerZoneOptionalFiles": "The site files in {{path}}.",
+  "dangerZoneOptionalDataDir": "A data folder beside the site, such as the one Nextcloud uses (only together with the files).",
+  "dangerZoneOptionalDatabase": "A MariaDB database and its user. PostgreSQL databases cannot be deleted here.",
+  "dangerZoneUntouched": "Backups and DNS records are not changed.",
+  "dangerZoneButton": "Delete this site…"
 }
