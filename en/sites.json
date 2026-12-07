@@ -1216,5 +1216,21 @@
   "nodeRollbackDone": "Release {{release}} is running; health: {{health}}.",
   "nodeRollbackProblem_unreadable": "The releases kept on the server could not be read.",
   "nodeRollbackProblem_no_settings": "This panel holds no deploy settings for the site: deploy from this panel once, so a rollback knows the variables and secrets.",
-  "nodeRollbackProblem_none": "The server keeps no other release to roll back to."
+  "nodeRollbackProblem_none": "The server keeps no other release to roll back to.",
+  "allDomain": "Domain",
+  "allState": "State",
+  "allType": "Type",
+  "allServer": "Server",
+  "allEnabled": "enabled",
+  "allDisabled": "disabled",
+  "allMaintenance": "maintenance",
+  "allSearch": "Search sites",
+  "allView": "List view",
+  "allFlat": "All",
+  "allGrouped": "By server",
+  "allUnknown": "Sites on {{server}} are unknown: it is not connected or could not be read.",
+  "allOpenServer": "Open server",
+  "allNoServers": "Add a server to see its sites here.",
+  "allAddServer": "Add a server",
+  "allNoSites": "No sites found."
 }
