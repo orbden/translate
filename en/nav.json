@@ -7,7 +7,6 @@
   "volumes": "Volumes",
   "stack": "Stack",
   "envFiles": "Env Files",
-  "web": "Web",
   "sites": "Sites",
   "ssl": "SSL",
   "cloudflare": "Cloudflare",
@@ -27,6 +26,10 @@
   "files": "Files",
   "terminal": "Terminal",
   "agents": "Agents",
-  "auditLog": "Audit Log",
-  "changeHistory": "Change history"
+  "changeHistory": "Change history",
+  "overview": "Overview",
+  "tools": "Tools",
+  "history": "History",
+  "advanced": "Advanced",
+  "commandLog": "Command log"
 }
