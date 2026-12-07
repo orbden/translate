@@ -18,6 +18,7 @@
   "manage": "Manage",
   "minutesAgo": "{{count}}m ago",
   "monthsAgo": "{{count}}mo ago",
+  "newSite": "New site",
   "noBackups": "no backups",
   "noServers": "No servers added yet.",
   "notConnected": "Not connected",
@@ -33,5 +34,7 @@
   "sitesUnknown": "-",
   "statsError": "Could not load stats",
   "subtitle": "Overview of all connected servers",
-  "title": "Dashboard"
+  "title": "Dashboard",
+  "unknown": "Unknown",
+  "uptime": "Uptime"
 }
