@@ -4,5 +4,11 @@
   "emptyState": "Select a file and press Stream",
   "live": "live",
   "pickFromList": "Pick from list",
-  "stream": "Stream"
+  "stream": "Stream",
+  "appLogsCurrentSession": "App Logs — current session",
+  "copied": "Copied!",
+  "copy": "Copy",
+  "closeDialog": "Close dialog",
+  "noLogEntries": "(no log entries)",
+  "couldNotFetchLogs": "[error] Could not fetch logs"
 }

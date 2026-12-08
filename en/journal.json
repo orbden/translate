@@ -68,5 +68,22 @@
   "unavailableCheckFailed": "History is not available because the server's Operations Engine could not be reached: {{reason}}",
   "unavailableNotConnected": "Connect to the server to see its change history.",
   "unavailableOldEngine": "This server's Operations Engine does not provide a change history yet. Update the engine to see who changed what.",
-  "unavailableTitle": "History unavailable"
+  "unavailableTitle": "History unavailable",
+  "clearAllAuditLogEntriesThis": "Clear all audit log entries? This cannot be undone.",
+  "auditLog": "Audit Log",
+  "sshCommandsExecutedAcrossAllServers": "SSH commands executed across all servers",
+  "downloadCsv": "Download CSV",
+  "filterByServerCommandOperationOr": "Filter by server, command, operation, or status…",
+  "noCommandsHaveBeenExecutedYet": "No commands have been executed yet.",
+  "noEntriesMatchTheFilter": "No entries match the filter.",
+  "operation": "Operation {{operation_id}}",
+  "operation2": "operation",
+  "error": "error",
+  "copyCommand": "Copy command {{id}}",
+  "commandCopied": "Command copied",
+  "unableToCopyCommand": "Unable to copy command",
+  "time": "Time",
+  "server": "Server",
+  "command": "Command",
+  "status": "Status"
 }
