@@ -276,5 +276,6 @@
   "fileSavesTitle": "Interrupted file operations",
   "fileSavesUnknown": "A file save was interrupted and cannot be proven finished or undone. The file may be missing or hold old content; check it before saving again:",
   "fileTempsUnknown": "Temporary files from an interrupted operation could not be removed from the server. They are readable only by their owner:",
-  "fileSavesCheckAgain": "Check again"
+  "fileSavesCheckAgain": "Check again",
+  "onboardingFirstSite": "Create your first site"
 }

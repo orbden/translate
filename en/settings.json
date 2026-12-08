@@ -169,5 +169,10 @@
   "theSystemAllowsNotifications": "The system allows notifications.",
   "theSystemDeniedNotificationsForThis": "The system denied notifications for this app. Allow them in the system settings, then use Send test.",
   "theSystemWillAskForPermission": "The system will ask for permission when you turn this on.",
-  "theNotificationPermissionCouldNotBe": "The notification permission could not be read."
+  "theNotificationPermissionCouldNotBe": "The notification permission could not be read.",
+  "accent": "Accent colour",
+  "accent_blue": "Blue",
+  "accent_violet": "Violet",
+  "accent_teal": "Teal",
+  "accent_pink": "Pink"
 }
