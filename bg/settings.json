@@ -1,0 +1,8 @@
+{
+  "language": "Език",
+  "languageHint": "Изберете езика на интерфейса",
+  "theme": "Тема",
+  "themeHint": "Светъл или тъмен изглед",
+  "themeDark": "Тъмна",
+  "themeLight": "Светла"
+}
