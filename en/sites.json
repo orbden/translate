@@ -1278,5 +1278,15 @@
   "bulk_clearCache": "Clear cache",
   "bulkSelected": "{{count}} selected",
   "bulkConfirm": "{{action}} on these sites?",
-  "bulkResult": "Done: {{done}}, not supported: {{skipped}}, failed: {{failed}}"
+  "bulkResult": "Done: {{done}}, not supported: {{skipped}}, failed: {{failed}}",
+  "switchSite": "Switch site",
+  "overviewTitle": "At a glance",
+  "overviewAddress": "Address",
+  "overviewCertificate": "Certificate",
+  "overviewCertDays_one": "{{count}} day left, {{issuer}}",
+  "overviewCertDays_other": "{{count}} days left, {{issuer}}",
+  "overviewGo_copies": "Copies",
+  "overviewGo_speed": "Speed",
+  "overviewGo_headers": "Access & security",
+  "overviewGo_logs": "Logs"
 }
