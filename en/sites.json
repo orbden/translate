@@ -1261,5 +1261,22 @@
   "speedWorkerUnconfirmed": "Not reported as on. The panel cannot confirm that it is off.",
   "speedWorkerFixed": "It is chosen when the site is created; the panel cannot change it here.",
   "speedServerTitle": "Whole server",
-  "speedServerNote": "The two actions below affect every PHP site on this server, not only this one."
+  "speedServerNote": "The two actions below affect every PHP site on this server, not only this one.",
+  "allApp": "Application",
+  "allUpdates": "Pending updates",
+  "allBackup": "Last backup",
+  "allCache": "Cache",
+  "allValueUnknown": "unknown",
+  "allBackupNone": "none",
+  "allNoDatabase": "no database",
+  "allCacheNone": "no object cache",
+  "allCacheObject": "object cache",
+  "allSelect": "Select",
+  "allSelectSite": "Select {{domain}}",
+  "bulk_update": "Update plugins and themes",
+  "bulk_backup": "Back up database",
+  "bulk_clearCache": "Clear cache",
+  "bulkSelected": "{{count}} selected",
+  "bulkConfirm": "{{action}} on these sites?",
+  "bulkResult": "Done: {{done}}, not supported: {{skipped}}, failed: {{failed}}"
 }
