@@ -27,5 +27,21 @@
   "saveNeedsLocalDatabase": "Could not save the file: the panel's local database is unavailable. The file on the server was not changed.",
   "saveNotRegularFile": "Could not save the file: the path is not a regular file. Check the path.",
   "wxrTooLarge": "The WXR import is larger than 64 MiB. Choose a smaller file.",
-  "wxrEmpty": "The WXR import is empty. Choose another file."
+  "wxrEmpty": "The WXR import is empty. Choose another file.",
+  "serverNotFound": "This server is no longer in the panel. Refresh the server list.",
+  "sshUnreachable": "Could not reach {{address}}. Check that the server is on, and the host, port and firewall. ({{detail}})",
+  "sshHostKeyMismatch": "The key of {{address}} is not the stored one: someone may be intercepting the connection. Only if you know why it changed (for example a reinstalled server), remove the stored key and connect again.",
+  "sshTimeout": "The command did not finish in {{seconds}} s, so it is unknown what it did on the server. Check the result before trying again.",
+  "sshPasswordRefused": "Logging in with the password failed. Check the user name and the password in the server's settings. ({{detail}})",
+  "sshLoginKeyRefused": "Logging in with the SSH key failed. Check the user name, and that the public key is in the server's authorized_keys. ({{detail}})",
+  "sshHandshake": "The server answered, but the SSH handshake failed. Check that this is the SSH port. ({{detail}})",
+  "sshDnsFailed": "The server's name could not be looked up. Check the host name and this computer's network. ({{detail}})",
+  "sshNoPrivateKey": "No private key is set for this server. Add one in the server's settings.",
+  "sshDnsTimeout": "Looking up the server's name took too long. Check the host name and this computer's network.",
+  "sshDnsEmpty": "The server's name has no address. Check the host name.",
+  "sshHostNotTrusted": "The server's key was not trusted, so there is no connection. Connect again and trust the key only if it is the right one.",
+  "sshOutputTooLarge": "The command returned more than 64 MiB and was stopped, so its outcome is unknown. Check the result before trying again.",
+  "sshNoJumpHost": "Jump hosts are not supported yet. The server has to be reachable directly.",
+  "sshKeyEntryRefused": "The key was not removed: the entry is empty or has more than one line.",
+  "sshNotAPublicKey": "This is not a public key line the panel can read. Paste one line that starts with the key type, for example ssh-ed25519."
 }
