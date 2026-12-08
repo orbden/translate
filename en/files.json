@@ -8,5 +8,12 @@
   "renameTitle": "Rename",
   "selectFile": "Select a file to edit",
   "toggleBrowserTitle": "Toggle file browser",
-  "uploadFileTitle": "Upload file"
+  "uploadFileTitle": "Upload file",
+  "delete": "Delete {{label}} \"{{name}}\"?",
+  "uploaded": "Uploaded {{filename}}",
+  "thisPathIsOutsideTheUsual": "This path is outside the usual server config directories",
+  "directoryAndAllItsContents": "directory and all its contents",
+  "downloaded": "Downloaded {{name}}",
+  "folderName": "folder name",
+  "localReadOnly": "This computer is read-only here."
 }

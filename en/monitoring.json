@@ -331,7 +331,6 @@
   "notKnown": "Not known: {{value}}.",
   "managedServices": "Managed services",
   "weRecommendUpdatingTheContainersAt": "We recommend updating the containers at least once a month: it brings security fixes and performance improvements.",
-  "imagesRepository": "images repository",
   "documentation": "documentation",
   "dockerCouldNotListTheServices": "Docker could not list the services on this server, so nothing is known about them.",
   "noManagedServiceContainerWasFound": "No managed service container was found.",
@@ -432,5 +431,13 @@
   "bansByWritingRemoteIp": "Bans by writing a <code>remote_ip</code> block into every site's Caddyfile - not iptables, since Docker port-published traffic bypasses the INPUT chain fail2ban relies on.",
   "up": "Up",
   "reviewedButThirdParty": "Reviewed, but 3rd party",
-  "byAuthor": "by {{author}}"
+  "byAuthor": "by {{author}}",
+  "killProcess": "Kill process {{pid}} ({{command}})?",
+  "filterByUserOrCommand": "Filter by user or command…",
+  "sortCpu": "Sort: CPU%",
+  "sortMem": "Sort: MEM%",
+  "noProcessesFound": "No processes found.",
+  "user": "User",
+  "kill": "Kill",
+  "killedProcess": "Killed process {{pid}}"
 }
