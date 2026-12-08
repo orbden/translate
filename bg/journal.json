@@ -68,5 +68,22 @@
   "unavailableCheckFailed": "Историята не е достъпна, защото Operations Engine на сървъра не отговори: {{reason}}",
   "unavailableNotConnected": "Свържете се със сървъра, за да видите историята на промените.",
   "unavailableOldEngine": "Operations Engine на този сървър още не пази история на промените. Обновете engine, за да виждате кой какво е променил.",
-  "unavailableTitle": "Историята не е достъпна"
+  "unavailableTitle": "Историята не е достъпна",
+  "clearAllAuditLogEntriesThis": "Да се изчистят ли всички записи в одит лога? Това не може да се отмени.",
+  "auditLog": "Одит лог",
+  "sshCommandsExecutedAcrossAllServers": "SSH команди, изпълнени на всички сървъри",
+  "downloadCsv": "Изтегли CSV",
+  "filterByServerCommandOperationOr": "Филтър по сървър, команда, операция или статус…",
+  "noCommandsHaveBeenExecutedYet": "Още няма изпълнени команди.",
+  "noEntriesMatchTheFilter": "Няма записи по този филтър.",
+  "operation": "Операция {{operation_id}}",
+  "operation2": "операция",
+  "error": "грешка",
+  "copyCommand": "Копирай командата {{id}}",
+  "commandCopied": "Командата е копирана",
+  "unableToCopyCommand": "Командата не можа да се копира",
+  "time": "Време",
+  "server": "Сървър",
+  "command": "Команда",
+  "status": "Статус"
 }

@@ -36,5 +36,9 @@
   "subtitle": "Преглед на всички свързани сървъри",
   "title": "Табло",
   "unknown": "Неизвестно",
-  "uptime": "Време на работа"
+  "uptime": "Време на работа",
+  "statsUnavailableRetry": "Няма статистика - опитай пак",
+  "disk2": "Диск",
+  "sites": "Сайтове",
+  "ctr": "{{containersRunning}}↑ {{containersStopped}}↓ ctr"
 }
