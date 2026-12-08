@@ -1,0 +1,18 @@
+{
+  "addChannelLink": "Добавете канали в Настройки → Канали за известия",
+  "channelHeader": "Канал",
+  "eventBkpFail": "копие ✗",
+  "eventBkpSuccess": "копие ✓",
+  "eventCpu": "CPU",
+  "eventCrash": "Срив",
+  "eventDisk": "Диск",
+  "eventRam": "RAM",
+  "eventRuntimeFail": "среда ✗",
+  "eventRuntimeOk": "среда ✓",
+  "eventSiteDown": "сайт ✗",
+  "eventSiteUp": "сайт ✓",
+  "eventSsl": "SSL",
+  "eventAnomaly": "необичайно",
+  "eventVuln": "Уязв.",
+  "noChannels": "Няма настроени канали за известия."
+}
