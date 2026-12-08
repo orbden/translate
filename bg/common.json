@@ -236,5 +236,7 @@
   "agoMinutes": "преди {{n}} мин",
   "agoHours": "преди {{n}} ч",
   "agoDays": "преди {{n}} дни",
-  "wholeNumberBetween": "Въведете цяло число между {{min}} и {{max}}."
+  "wholeNumberBetween": "Въведете цяло число между {{min}} и {{max}}.",
+  "system": "Система",
+  "agents": "Агенти"
 }

@@ -169,5 +169,10 @@
   "theSystemAllowsNotifications": "Системата разрешава известия.",
   "theSystemDeniedNotificationsForThis": "Системата е отказала известия за това приложение. Разрешете ги в системните настройки и натиснете „Прати тест“.",
   "theSystemWillAskForPermission": "Системата ще поиска разрешение, когато включите това.",
-  "theNotificationPermissionCouldNotBe": "Разрешението за известия не можа да се прочете."
+  "theNotificationPermissionCouldNotBe": "Разрешението за известия не можа да се прочете.",
+  "accent": "Акцентен цвят",
+  "accent_blue": "Син",
+  "accent_violet": "Лилав",
+  "accent_teal": "Тюркоаз",
+  "accent_pink": "Розов"
 }
