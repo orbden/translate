@@ -167,5 +167,7 @@
   "setupEngineNotBundled": "This build of the panel carries no Operations Engine for the {{arch}} architecture.",
   "setupGrantDockerBtn": "Grant Docker access",
   "setupGrantDockerHint": "Your SSH user is not allowed to use Docker.",
-  "setupGrantDockerConfirm": "Add your SSH user to the docker group? Members of that group have full root access to the server. The panel reconnects afterwards."
+  "setupGrantDockerConfirm": "Add your SSH user to the docker group? Members of that group have full root access to the server. The panel reconnects afterwards.",
+  "noticesCount_one": "{{count}} notice",
+  "noticesCount_other": "{{count}} notices"
 }
