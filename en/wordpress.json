@@ -358,5 +358,16 @@
   "wordpressSitesCount_other": "{{count}} WordPress sites",
   "serversCount_one": "{{count}} server",
   "serversCount_other": "{{count}} servers",
-  "themesHeading": "Themes"
+  "themesHeading": "Themes",
+  "debugLog": "debug.log -",
+  "empty": "(empty)",
+  "newSiteUrlEGHttps": "New site URL (e.g. https://newdomain.com)",
+  "testRecipientEmail": "Test recipient email",
+  "sendTestEmail": "Send test email",
+  "mySubsite": "My Subsite",
+  "sub": "sub.{{domain}}",
+  "oldUrlEGOldExample": "Old URL (e.g. old.example.com)",
+  "newUrlEGNewExample": "New URL (e.g. new.example.com)",
+  "readOnlyWpCommandEG": "read-only wp command… (e.g. option get blogname)",
+  "testEmailSentTo": "Test email sent to {{recipient}}."
 }

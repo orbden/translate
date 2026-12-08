@@ -68,5 +68,10 @@
   "threshold": "Threshold (s):",
   "used": "Used",
   "wasted": "Wasted",
-  "wastedMemory": "Wasted memory"
+  "wastedMemory": "Wasted memory",
+  "opcacheFlushed": "OPcache flushed.",
+  "filterExtensions": "Filter extensions…",
+  "left": "{{value}}:{{value2}} left",
+  "lastRestartAt": "Last: {{time}}",
+  "percentOfTotal": "{{percent}}% of total"
 }

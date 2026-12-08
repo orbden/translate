@@ -6,7 +6,6 @@
   "noConfigMessage": "Please configure Cloudflare first.",
   "goToSetup": "Go to Setup",
   "failedToLoadConfig": "Failed to load Cloudflare config",
-
   "setupZoneLabel": "Zone:",
   "setupNotConfigured": "Not configured",
   "setupApiTokenLabel": "API Token",
@@ -17,7 +16,6 @@
   "setupConfigSaved": "Cloudflare config saved",
   "setupConfigCleared": "Cloudflare config cleared",
   "setupApiTokenHint": "Create an API Token in Cloudflare Dashboard → My Profile → API Tokens with Zone:Edit permissions.",
-
   "dnsHeading": "DNS Records",
   "dnsAddRecord": "+ Add Record",
   "dnsColContent": "Content",
@@ -31,7 +29,6 @@
   "dnsRecordDeleted": "Record deleted",
   "dnsRecordUpdated": "Record updated",
   "dnsRecordCreated": "Record created",
-
   "securityHeading": "Zone Security Settings",
   "securityFailedToLoad": "Failed to load settings.",
   "securityLevelLabel": "Security Level",
@@ -42,7 +39,6 @@
   "alwaysHttpsLabel": "Always Use HTTPS",
   "underAttackWarning": "Under Attack Mode is active - all visitors will see a challenge page.",
   "settingUpdated": "Setting updated",
-
   "firewallActiveHeading": "Active Firewall Rules",
   "firewallNoActiveRules": "No active rules.",
   "firewallColDescription": "Description",
@@ -54,7 +50,6 @@
   "firewallApply": "Apply",
   "firewallCachePurged": "Cache purged",
   "firewallPurgeCache": "Purge Cache",
-
   "wpPresetXmlrpcName": "Block xmlrpc.php",
   "wpPresetXmlrpcDesc": "Block XML-RPC attacks",
   "wpPresetUploadsPhpName": "Block PHP in uploads",
@@ -63,14 +58,12 @@
   "wpPresetLoginChallengeDesc": "JS challenge on wp-login.php",
   "wpPresetBadBotsName": "Block known bad bots",
   "wpPresetBadBotsDesc": "Block common scanning/scraping bots",
-
   "purgeUrlsTitle": "Purge specific URLs",
   "purgeUrlsHint": "One full URL per line, up to 30. Use this after changing a page instead of purging the whole zone.",
   "purgeUrlsLabel": "URLs to purge",
   "purgeUrlsButton": "Purge URLs",
   "purgeUrlsDone_one": "Purged {{count}} URL from the cache",
   "purgeUrlsDone_other": "Purged {{count}} URLs from the cache",
-
   "siteNotConfigured": "Cloudflare is not configured for this server. Add the API token and zone on the server's Cloudflare page.",
   "siteNotCovered": "The zone configured for this server is {{zone}}, which does not cover {{domain}}. Nothing from that zone is shown here.",
   "siteZoneUnknown": "Unknown whether the configured zone covers {{domain}}: its name could not be read from Cloudflare.",
@@ -78,5 +71,9 @@
   "siteZoneWide": "Settings, rules and full cache purge here apply to the whole zone {{zone}}, including other sites in it.",
   "siteDnsSavedAs": "Saved as {{name}}",
   "sitePurgeUrlsHint": "One full URL on {{domain}} or its subdomains per line, up to 30.",
-  "sitePurgeOtherHost": "Only URLs on {{domain}} or its subdomains can be purged here."
+  "sitePurgeOtherHost": "Only URLs on {{domain}} or its subdomains can be purged here.",
+  "cloudflareApiToken": "Cloudflare API Token",
+  "deleteDnsRecord": "Delete DNS record \"{{name}}\" ({{type}})?",
+  "deleteFirewallRule": "Delete firewall rule \"{{description}}\"?",
+  "purgeTheEntireZoneCacheThis": "Purge the entire zone cache? This will temporarily increase load on the origin server."
 }
