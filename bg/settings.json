@@ -163,5 +163,11 @@
   "includeAsAuthorization": "Подавайте го като <mono>Authorization: Bearer &lt;key&gt;</mono> в API заявките.",
   "redactedDiagnosticBundleCopied": "Диагностичният пакет със скрити тайни е копиран.",
   "status": "Статус",
-  "theAiToolReturnedNoAnalysis": "AI инструментът не върна анализ."
+  "theAiToolReturnedNoAnalysis": "AI инструментът не върна анализ.",
+  "desktopNotifications": "Известия на работния плот",
+  "siteDownRecoveredCertificateExpiryBackup": "Спрян/възстановен сайт, изтичащ сертификат, неуспешни копия и проблеми с маршрутизацията към runtime, докато приложението работи.",
+  "theSystemAllowsNotifications": "Системата разрешава известия.",
+  "theSystemDeniedNotificationsForThis": "Системата е отказала известия за това приложение. Разрешете ги в системните настройки и натиснете „Прати тест“.",
+  "theSystemWillAskForPermission": "Системата ще поиска разрешение, когато включите това.",
+  "theNotificationPermissionCouldNotBe": "Разрешението за известия не можа да се прочете."
 }

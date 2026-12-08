@@ -68,5 +68,10 @@
   "threshold": "Праг (s):",
   "used": "Използвано",
   "wasted": "Изхабено",
-  "wastedMemory": "Изхабена памет"
+  "wastedMemory": "Изхабена памет",
+  "opcacheFlushed": "OPcache е изчистен.",
+  "filterExtensions": "Филтър на разширенията…",
+  "left": "остават {{value}}:{{value2}}",
+  "lastRestartAt": "Последен: {{time}}",
+  "percentOfTotal": "{{percent}}% от общото"
 }
