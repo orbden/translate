@@ -7,5 +7,18 @@
   "statusFail": "fail",
   "statusOk": "ok",
   "statusSkip": "skip",
-  "statusWarn": "warn"
+  "statusWarn": "warn",
+  "fixFailed": "Fix failed",
+  "runThisFixAutomatically": "Run this fix automatically",
+  "domain": "Domain",
+  "liveRoute": "live route",
+  "inactiveRoute": "inactive route",
+  "runtime": "Runtime",
+  "noService": "no service",
+  "container": "Container",
+  "missing": "missing",
+  "image": "Image",
+  "noDigest": "no digest",
+  "consistency": "Consistency",
+  "consistent": "Consistent"
 }
