@@ -151,5 +151,6 @@
   "ofContainerImagesCouldNotBe": "{{unknown}} of {{total}} container images could not be compared, so whether they are current is unknown.",
   "allManagedContainerImagesMatchThe": "All {{total}} managed container images match the latest images OrbDen has published. Nothing needs updating.",
   "authenticityOfHost": "The authenticity of host <strong>{{host}}:{{port}}</strong> cannot be established. Verify the fingerprint before trusting.",
-  "worldWritable": "world-writable"
+  "worldWritable": "world-writable",
+  "daysRemaining": "{{days}}d remaining"
 }

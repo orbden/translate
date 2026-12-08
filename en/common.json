@@ -229,5 +229,12 @@
   "siteIsBackUpOn": "{{domain}} is back up ({{serverName}})",
   "operationsInterrupted_one": "1 operation was interrupted on server #{{serverId}} and need attention",
   "operationsInterrupted_other": "{{count}} operations were interrupted on server #{{serverId}} and need attention",
-  "unknown": "Unknown"
+  "unknown": "Unknown",
+  "nameRemoved": "{{name}} removed",
+  "ofValue": "of {{value}}",
+  "ofGb": "of {{value}} GB",
+  "agoMinutes": "{{n}}m ago",
+  "agoHours": "{{n}}h ago",
+  "agoDays": "{{n}}d ago",
+  "wholeNumberBetween": "Enter a whole number between {{min}} and {{max}}."
 }

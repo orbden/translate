@@ -234,5 +234,7 @@
   "pgLineStopped": "Stopped",
   "pgLineUnknown": "Unknown",
   "pgLineStart": "Start line",
-  "pgLineStop": "Stop line"
+  "pgLineStop": "Stop line",
+  "usedOfLimit": "{{used}} of {{limit}}",
+  "pgCpu": "CPU: {{value}}"
 }
