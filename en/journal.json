@@ -85,5 +85,14 @@
   "time": "Time",
   "server": "Server",
   "command": "Command",
-  "status": "Status"
+  "status": "Status",
+  "clearAllAuditLogEntriesFor": "Clear all audit log entries for all servers?",
+  "filterByCommandOrOperation": "Filter by command or operation…",
+  "allStatuses": "All statuses",
+  "error2": "Error",
+  "from": "From",
+  "entries": "{{total}} entries",
+  "noCommandsRecordedYet": "No commands recorded yet.",
+  "noEntriesMatchTheCurrentFilters": "No entries match the current filters.",
+  "to": "To"
 }
