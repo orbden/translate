@@ -69,5 +69,14 @@
   "purgeUrlsLabel": "URLs to purge",
   "purgeUrlsButton": "Purge URLs",
   "purgeUrlsDone_one": "Purged {{count}} URL from the cache",
-  "purgeUrlsDone_other": "Purged {{count}} URLs from the cache"
+  "purgeUrlsDone_other": "Purged {{count}} URLs from the cache",
+
+  "siteNotConfigured": "Cloudflare is not configured for this server. Add the API token and zone on the server's Cloudflare page.",
+  "siteNotCovered": "The zone configured for this server is {{zone}}, which does not cover {{domain}}. Nothing from that zone is shown here.",
+  "siteZoneUnknown": "Unknown whether the configured zone covers {{domain}}: its name could not be read from Cloudflare.",
+  "siteDnsScope": "Zone {{zone}}. Only records for {{domain}} and its subdomains are shown.",
+  "siteZoneWide": "Settings, rules and full cache purge here apply to the whole zone {{zone}}, including other sites in it.",
+  "siteDnsSavedAs": "Saved as {{name}}",
+  "sitePurgeUrlsHint": "One full URL on {{domain}} or its subdomains per line, up to 30.",
+  "sitePurgeOtherHost": "Only URLs on {{domain}} or its subdomains can be purged here."
 }
