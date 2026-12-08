@@ -399,5 +399,6 @@
   "error": "Error: {{value}}",
   "name": "Name",
   "size": "Size",
-  "securityChecksumUnknown": "Checksum result could not be verified."
+  "securityChecksumUnknown": "Checksum result could not be verified.",
+  "issuesFound": "{{number}} issue(s) found."
 }

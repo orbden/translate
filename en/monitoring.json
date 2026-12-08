@@ -439,5 +439,6 @@
   "noProcessesFound": "No processes found.",
   "user": "User",
   "kill": "Kill",
-  "killedProcess": "Killed process {{pid}}"
+  "killedProcess": "Killed process {{pid}}",
+  "coresCount": "{{cores}} cores"
 }

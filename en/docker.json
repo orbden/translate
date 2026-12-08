@@ -177,5 +177,6 @@
   "version": "version",
   "thisImageIsUsedByA": "This image is used by a container. Force remove?",
   "removeImageThisCannotBeUndone": "Remove image \"{{imageId}}\"? This cannot be undone.",
-  "runningContainersThatDependOnIt": " Running containers that depend on it: {{value}}."
+  "runningContainersThatDependOnIt": " Running containers that depend on it: {{value}}.",
+  "sizeTotal": "{{size}} total"
 }

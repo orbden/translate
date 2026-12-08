@@ -256,5 +256,7 @@
   "restoreRemoteBackupIntoDatabase": "Restore remote backup \"{{file}}\" into {{dbType}} database \"{{database}}\" used by {{domain}}?\n\nExisting data will be overwritten. A local safety backup will be created first.\n\n{{confirmation}}",
   "jobs": "jobs/{{hex}}/",
   "excludeEstimateSizes": "Estimate matching file sizes",
-  "excludeEstimateHint": "Estimated matching file sizes; inaccessible or timed-out scans are unknown."
+  "excludeEstimateHint": "Estimated matching file sizes; inaccessible or timed-out scans are unknown.",
+  "uploadingFile": "Uploading {{filename}}…",
+  "restoredFileInto": "Restored {{file}} → {{db}}"
 }

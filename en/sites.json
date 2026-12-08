@@ -1500,8 +1500,6 @@
   "laravelAudit": "Laravel audit",
   "agentReportedAFailure": "Agent {{name}} reported a failure",
   "agentReportedAWarning": "Agent {{name}} reported a warning",
-  "checkNeeds": "check needs",
-  "checksNeed": "checks need",
   "noProblemsReported": "No problems reported",
   "theSiteFolderIsNotEmpty": "The site folder is not empty",
   "incomingNetwork": "incoming network",
@@ -1534,5 +1532,16 @@
   "nodeDeployRustHealth": "Health path (must answer 200)",
   "nodeDeployRustHealthInvalid": "Start with '/' and use letters, digits, '/', '.', '_', '-' or '~'.",
   "nodeDeployRustKey": "APP_KEY is made once and kept (encrypted). Add DATABASE_URL and APP_URL as a secret and a variable.",
-  "nodeDeployConfirmRust": "Compile {{binary}} (cargo build --release, limits from the server) and deploy {{folder}} to {{domain}}{{steps}}. {{vars}} variables, {{secrets}} secrets, {{memory}} MB. If the new release fails its health check, the current one stays live; a migration that already ran is not undone."
+  "nodeDeployConfirmRust": "Compile {{binary}} (cargo build --release, limits from the server) and deploy {{folder}} to {{domain}}{{steps}}. {{vars}} variables, {{secrets}} secrets, {{memory}} MB. If the new release fails its health check, the current one stays live; a migration that already ran is not undone.",
+  "securityAdvisoriesCount_one": "{{count}} security advisory",
+  "securityAdvisoriesCount_other": "{{count}} security advisories",
+  "requirementErrorsCount_one": "{{count}} requirement error",
+  "requirementErrorsCount_other": "{{count}} requirement errors",
+  "databaseUpdatesPendingCount_one": "{{count}} database update pending",
+  "databaseUpdatesPendingCount_other": "{{count}} database updates pending",
+  "updatesAvailableCount_one": "{{count}} update available",
+  "updatesAvailableCount_other": "{{count}} updates available",
+  "checksNeedAttention_one": "{{name}}: {{count}} check needs attention",
+  "checksNeedAttention_other": "{{name}}: {{count}} checks need attention",
+  "daysAge": "{{days}} days"
 }
