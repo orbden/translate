@@ -36,5 +36,9 @@
   "subtitle": "Overview of all connected servers",
   "title": "Dashboard",
   "unknown": "Unknown",
-  "uptime": "Uptime"
+  "uptime": "Uptime",
+  "statsUnavailableRetry": "Stats unavailable - retry",
+  "disk2": "Disk",
+  "sites": "Sites",
+  "ctr": "{{containersRunning}}↑ {{containersStopped}}↓ ctr"
 }
