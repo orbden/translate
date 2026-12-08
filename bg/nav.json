@@ -1,10 +1,10 @@
 {
   "docker": "Docker",
   "containers": "Containers",
-  "images": "Образи",
+  "images": "Images",
   "compose": "Compose",
   "networks": "Мрежи",
-  "volumes": "Томове",
+  "volumes": "Volumes",
   "stack": "Стек",
   "envFiles": "Env файлове",
   "sites": "Сайтове",
