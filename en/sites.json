@@ -1278,6 +1278,7 @@
   "bulk_clearCache": "Clear cache",
   "bulkSelected": "{{count}} selected",
   "bulkConfirm": "{{action}} on these sites?",
+  "bulkUpdateScope": "Only WordPress sites are updated here. Drupal, Joomla and Nextcloud updates need the checks on the site's own page.",
   "bulkResult": "Done: {{done}}, not supported: {{skipped}}, failed: {{failed}}",
   "switchSite": "Switch site",
   "overviewTitle": "At a glance",
