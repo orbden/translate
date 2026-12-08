@@ -273,5 +273,7 @@
   "excludeEstimateSizes": "Estimate matching file sizes",
   "excludeEstimateHint": "Estimated matching file sizes; inaccessible or timed-out scans are unknown.",
   "uploadingFile": "Uploading {{filename}}…",
-  "restoredFileInto": "Restored {{file}} → {{db}}"
+  "restoredFileInto": "Restored {{file}} → {{db}}",
+  "retentionDays_one": "{{count}} day",
+  "retentionDays_other": "{{count}} days"
 }

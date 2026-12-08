@@ -273,5 +273,7 @@
   "excludeEstimateSizes": "Оцени размера на съвпадащите файлове",
   "excludeEstimateHint": "Приблизителен размер на съвпадащите файлове; при недостъпно или прекъснато по време сканиране е неизвестен.",
   "uploadingFile": "Качване на {{filename}}…",
-  "restoredFileInto": "{{file}} е възстановен → {{db}}"
+  "restoredFileInto": "{{file}} е възстановен → {{db}}",
+  "retentionDays_one": "{{count}} ден",
+  "retentionDays_other": "{{count}} дни"
 }
