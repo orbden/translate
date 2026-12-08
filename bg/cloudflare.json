@@ -71,5 +71,9 @@
   "siteZoneWide": "Настройките, правилата и пълното изчистване на кеша тук важат за цялата зона {{zone}}, включително другите сайтове в нея.",
   "siteDnsSavedAs": "Запазено като {{name}}",
   "sitePurgeUrlsHint": "По един пълен URL на ред към {{domain}} или поддомейните му, до 30.",
-  "sitePurgeOtherHost": "Тук могат да се чистят само URL адреси към {{domain}} или поддомейните му."
+  "sitePurgeOtherHost": "Тук могат да се чистят само URL адреси към {{domain}} или поддомейните му.",
+  "cloudflareApiToken": "Cloudflare API токен",
+  "deleteDnsRecord": "Да се изтрие ли DNS записът „{{name}}“ ({{type}})?",
+  "deleteFirewallRule": "Да се изтрие ли правилото на защитната стена „{{description}}“?",
+  "purgeTheEntireZoneCacheThis": "Да се изчисти ли кешът на цялата зона? Това временно ще натовари повече origin сървъра."
 }

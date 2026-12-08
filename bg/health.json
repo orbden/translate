@@ -7,5 +7,18 @@
   "statusFail": "грешка",
   "statusOk": "наред",
   "statusSkip": "пропуск",
-  "statusWarn": "внимание"
+  "statusWarn": "внимание",
+  "fixFailed": "Поправката не успя",
+  "runThisFixAutomatically": "Изпълни поправката автоматично",
+  "domain": "Домейн",
+  "liveRoute": "активен маршрут",
+  "inactiveRoute": "неактивен маршрут",
+  "runtime": "Runtime",
+  "noService": "няма услуга",
+  "container": "Container",
+  "missing": "липсва",
+  "image": "Image",
+  "noDigest": "няма digest",
+  "consistency": "Съгласуваност",
+  "consistent": "Съгласувано"
 }

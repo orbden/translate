@@ -85,5 +85,14 @@
   "time": "Време",
   "server": "Сървър",
   "command": "Команда",
-  "status": "Статус"
+  "status": "Статус",
+  "clearAllAuditLogEntriesFor": "Да се изчистят ли всички записи в одитния лог за всички сървъри?",
+  "filterByCommandOrOperation": "Филтър по команда или операция…",
+  "allStatuses": "Всички състояния",
+  "error2": "Грешка",
+  "from": "От",
+  "entries": "{{total}} записа",
+  "noCommandsRecordedYet": "Още няма записани команди.",
+  "noEntriesMatchTheCurrentFilters": "Няма записи, отговарящи на филтрите.",
+  "to": "До"
 }
