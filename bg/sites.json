@@ -1423,8 +1423,6 @@
   "needsASiteWhoseRootEnds": "{{label}} изисква сайт, чиято root папка завършва на /{{docroot}}; root на този сайт е {{root}}",
   "needsARootEndingIn": "Нужна е root папка, завършваща на /{{docroot}}",
   "redirectManager": "Управление на пренасочванията",
-  "rule": "правило",
-  "rules": "правила",
   "noRedirectsConfiguredForThisSite": "Няма настроени пренасочвания за този сайт. Добавете по-долу.",
   "from": "От",
   "to": "До",
@@ -1436,8 +1434,6 @@
   "add": "Добави",
   "use301ForPermanentMovesSeo": "Ползвайте 301 за постоянно преместване (SEO тежестта се прехвърля), а 302 за временни пренасочвания.",
   "environmentVariables": "Променливи на средата",
-  "variable": "променлива",
-  "variables": "променливи",
   "noEnvironmentVariablesConfiguredForThis": "Няма настроени променливи на средата за този сайт. Добавете по-долу.",
   "empty": "(празно)",
   "addVariable": "Добави променлива",
@@ -1639,5 +1635,10 @@
   "nodeCacheClear": "Изчисти build кеша",
   "nodeCacheClearWarning": "Да изтрия ли build кеша на този сайт? Следващият build компилира всичко наново и отнема повече време. Работещото приложение и релийзите му не се пипат.",
   "nodeCacheCleared": "Build кешът е изчистен. Следващият build компилира всичко наново.",
-  "nodeCacheNeedsEngine": "Engine-ът на този сървър още не може да чисти build кеша."
+  "nodeCacheNeedsEngine": "Engine-ът на този сървър още не може да чисти build кеша.",
+  "rulesCount_one": "{{count}} правило",
+  "rulesCount_other": "{{count}} правила",
+  "variablesCount_one": "{{count}} променлива",
+  "variablesCount_other": "{{count}} променливи",
+  "overviewRuntime": "Среда (runtime)"
 }

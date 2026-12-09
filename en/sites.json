@@ -1423,8 +1423,6 @@
   "needsASiteWhoseRootEnds": "{{label}} needs a site whose root ends in /{{docroot}}; this site's root is {{root}}",
   "needsARootEndingIn": "Needs a root ending in /{{docroot}}",
   "redirectManager": "Redirect Manager",
-  "rule": "rule",
-  "rules": "rules",
   "noRedirectsConfiguredForThisSite": "No redirects configured for this site. Add one below.",
   "from": "From",
   "to": "To",
@@ -1436,8 +1434,6 @@
   "add": "Add",
   "use301ForPermanentMovesSeo": "Use 301 for permanent moves (SEO juice passes), 302 for temporary redirects.",
   "environmentVariables": "Environment Variables",
-  "variable": "variable",
-  "variables": "variables",
   "noEnvironmentVariablesConfiguredForThis": "No environment variables configured for this site. Add one below.",
   "empty": "(empty)",
   "addVariable": "Add Variable",
@@ -1639,5 +1635,10 @@
   "nodeCacheClear": "Clear build cache",
   "nodeCacheClearWarning": "Delete this site's build cache? The next build compiles everything again, so it takes longer. The running application and its releases are not touched.",
   "nodeCacheCleared": "Build cache cleared. The next build compiles everything again.",
-  "nodeCacheNeedsEngine": "This server's engine cannot clear the build cache yet."
+  "nodeCacheNeedsEngine": "This server's engine cannot clear the build cache yet.",
+  "rulesCount_one": "{{count}} rule",
+  "rulesCount_other": "{{count}} rules",
+  "variablesCount_one": "{{count}} variable",
+  "variablesCount_other": "{{count}} variables",
+  "overviewRuntime": "Runtime"
 }
