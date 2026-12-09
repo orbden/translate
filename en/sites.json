@@ -1635,5 +1635,9 @@
   "nodeDeployGoPackageInvalid": "A relative path such as . or ./cmd/web: letters, digits, '_', '.', '-', '/', no '..'.",
   "nodeDeployCompiledHealth": "Health path (any answer below 500 counts as alive)",
   "nodeDeployConfirmCompiled": "Compile {{what}} ({{how}}, limits from the server) and deploy {{folder}} to {{domain}}. {{vars}} variables, {{secrets}} secrets, {{memory}} MB. If the new release fails its health check, the current one stays live.",
-  "theCatalogHasNoGoImage": "The catalog has no Go image"
+  "theCatalogHasNoGoImage": "The catalog has no Go image",
+  "nodeCacheClear": "Clear build cache",
+  "nodeCacheClearWarning": "Delete this site's build cache? The next build compiles everything again, so it takes longer. The running application and its releases are not touched.",
+  "nodeCacheCleared": "Build cache cleared. The next build compiles everything again.",
+  "nodeCacheNeedsEngine": "This server's engine cannot clear the build cache yet."
 }

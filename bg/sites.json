@@ -1635,5 +1635,9 @@
   "nodeDeployGoPackageInvalid": "Относителен път като . или ./cmd/web: букви, цифри, '_', '.', '-', '/', без '..'.",
   "nodeDeployCompiledHealth": "Път за проверка на здравето (всеки отговор под 500 значи, че работи)",
   "nodeDeployConfirmCompiled": "Компилирай {{what}} ({{how}}, лимити от сървъра) и пусни {{folder}} на {{domain}}. {{vars}} променливи, {{secrets}} тайни, {{memory}} MB. Ако новият релийз не мине проверката за здраве, текущият остава жив.",
-  "theCatalogHasNoGoImage": "В каталога няма Go image"
+  "theCatalogHasNoGoImage": "В каталога няма Go image",
+  "nodeCacheClear": "Изчисти build кеша",
+  "nodeCacheClearWarning": "Да изтрия ли build кеша на този сайт? Следващият build компилира всичко наново и отнема повече време. Работещото приложение и релийзите му не се пипат.",
+  "nodeCacheCleared": "Build кешът е изчистен. Следващият build компилира всичко наново.",
+  "nodeCacheNeedsEngine": "Engine-ът на този сървър още не може да чисти build кеша."
 }
