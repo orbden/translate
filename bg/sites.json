@@ -1618,5 +1618,13 @@
   "nodeScheduleOffWarning": "Да спра ли планировчика? Планираните задачи не се изпълняват, докато не го включите отново.",
   "nodeCompanionOnWarning": "Да го пусна ли до работещия релийз? Приложението не се рестартира.",
   "nodeCompanionNeedsEngine": "Engine-ът на този сървър не може да го превключи без deploy. Направете нов deploy със сменената опция.",
-  "nodeCompanionDone": "Готово. Състоянието е прочетено наново."
+  "nodeCompanionDone": "Готово. Състоянието е прочетено наново.",
+  "nodeRustAppTitle": "Приложение",
+  "nodeAppStateRunning": "Работи",
+  "nodeAppStateUnhealthy": "Не отговаря на проверката за здраве",
+  "nodeAppStateStarting": "Стартира",
+  "nodeAppStateAbsent": "Още не е пуснато",
+  "nodeAppBinary": "Бинарен файл",
+  "nodeAppRelease": "Релийз",
+  "nodeAppDeployedAt": "Последен deploy"
 }

@@ -1618,5 +1618,13 @@
   "nodeScheduleOffWarning": "Stop the scheduler? Scheduled tasks do not run until it is switched on again.",
   "nodeCompanionOnWarning": "Start it next to the running release? The application is not restarted.",
   "nodeCompanionNeedsEngine": "This server's engine cannot switch it without a deploy. Deploy again with the option changed.",
-  "nodeCompanionDone": "Done. The state was read again."
+  "nodeCompanionDone": "Done. The state was read again.",
+  "nodeRustAppTitle": "Application",
+  "nodeAppStateRunning": "Running",
+  "nodeAppStateUnhealthy": "Not answering its health check",
+  "nodeAppStateStarting": "Starting",
+  "nodeAppStateAbsent": "Not deployed yet",
+  "nodeAppBinary": "Binary",
+  "nodeAppRelease": "Release",
+  "nodeAppDeployedAt": "Last deploy"
 }
