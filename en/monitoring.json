@@ -440,5 +440,7 @@
   "user": "User",
   "kill": "Kill",
   "killedProcess": "Killed process {{pid}}",
-  "coresCount": "{{cores}} cores"
+  "coresCount": "{{cores}} cores",
+  "serverUpdatesUnreadable": "The update state of this server could not be read ({{reason}}). Nothing is known about its restart, kernel, pending updates or update history.",
+  "serverToolsNone": "This server's engine offers no tools to install yet."
 }

@@ -40,5 +40,5 @@
   "statsUnavailableRetry": "Няма статистика - опитай пак",
   "disk2": "Диск",
   "sites": "Сайтове",
-  "ctr": "{{containersRunning}}↑ {{containersStopped}}↓ ctr"
+  "ctr": "Контейнери: {{containersRunning}} работят, {{containersStopped}} спрени"
 }

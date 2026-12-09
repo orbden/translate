@@ -70,7 +70,7 @@
   "unavailableOldEngine": "Operations Engine на този сървър още не пази история на промените. Обновете engine, за да виждате кой какво е променил.",
   "unavailableTitle": "Историята не е достъпна",
   "clearAllAuditLogEntriesThis": "Да се изчистят ли всички записи в одит лога? Това не може да се отмени.",
-  "auditLog": "Одит лог",
+  "auditLog": "Лог на командите",
   "sshCommandsExecutedAcrossAllServers": "SSH команди, изпълнени на всички сървъри",
   "downloadCsv": "Изтегли CSV",
   "filterByServerCommandOperationOr": "Филтър по сървър, команда, операция или статус…",

@@ -70,7 +70,7 @@
   "unavailableOldEngine": "This server's Operations Engine does not provide a change history yet. Update the engine to see who changed what.",
   "unavailableTitle": "History unavailable",
   "clearAllAuditLogEntriesThis": "Clear all audit log entries? This cannot be undone.",
-  "auditLog": "Audit Log",
+  "auditLog": "Command log",
   "sshCommandsExecutedAcrossAllServers": "SSH commands executed across all servers",
   "downloadCsv": "Download CSV",
   "filterByServerCommandOperationOr": "Filter by server, command, operation, or status…",

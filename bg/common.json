@@ -98,7 +98,7 @@
   "metrics": "Показатели",
   "sshKeys": "SSH ключове",
   "sslCertificates": "SSL сертификати",
-  "auditLog": "Одитен лог",
+  "auditLog": "Лог на командите",
   "settings": "Настройки",
   "notifications": "Известия",
   "commandPalette": "Палитра с команди",
@@ -239,5 +239,8 @@
   "wholeNumberBetween": "Въведете цяло число между {{min}} и {{max}}.",
   "system": "Система",
   "agents": "Агенти",
-  "security": "Сигурност"
+  "security": "Сигурност",
+  "uptimeDays": "{{n}}д",
+  "uptimeHours": "{{n}}ч",
+  "uptimeMinutes": "{{n}}мин"
 }

@@ -40,5 +40,5 @@
   "statsUnavailableRetry": "Stats unavailable - retry",
   "disk2": "Disk",
   "sites": "Sites",
-  "ctr": "{{containersRunning}}↑ {{containersStopped}}↓ ctr"
+  "ctr": "Containers: {{containersRunning}} running, {{containersStopped}} stopped"
 }

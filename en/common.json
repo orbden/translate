@@ -98,7 +98,7 @@
   "metrics": "Metrics",
   "sshKeys": "SSH Keys",
   "sslCertificates": "SSL Certificates",
-  "auditLog": "Audit Log",
+  "auditLog": "Command log",
   "settings": "Settings",
   "notifications": "Notifications",
   "commandPalette": "Command palette",
@@ -239,5 +239,8 @@
   "wholeNumberBetween": "Enter a whole number between {{min}} and {{max}}.",
   "system": "System",
   "agents": "Agents",
-  "security": "Security"
+  "security": "Security",
+  "uptimeDays": "{{n}}d",
+  "uptimeHours": "{{n}}h",
+  "uptimeMinutes": "{{n}}m"
 }
