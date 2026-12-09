@@ -1640,5 +1640,6 @@
   "rulesCount_other": "{{count}} rules",
   "variablesCount_one": "{{count}} variable",
   "variablesCount_other": "{{count}} variables",
-  "overviewRuntime": "Runtime"
+  "overviewRuntime": "Runtime",
+  "pageSubtitle": "Every site on every connected server."
 }

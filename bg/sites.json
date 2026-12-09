@@ -1640,5 +1640,6 @@
   "rulesCount_other": "{{count}} правила",
   "variablesCount_one": "{{count}} променлива",
   "variablesCount_other": "{{count}} променливи",
-  "overviewRuntime": "Среда (runtime)"
+  "overviewRuntime": "Среда (runtime)",
+  "pageSubtitle": "Всички сайтове от всички свързани сървъри."
 }

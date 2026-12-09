@@ -277,5 +277,13 @@
   "fileSavesUnknown": "A file save was interrupted and cannot be proven finished or undone. The file may be missing or hold old content; check it before saving again:",
   "fileTempsUnknown": "Temporary files from an interrupted operation could not be removed from the server. They are readable only by their owner:",
   "fileSavesCheckAgain": "Check again",
-  "onboardingFirstSite": "Create your first site"
+  "onboardingFirstSite": "Create your first site",
+  "pageSubtitle": "The servers this panel manages. Connect one, check its load, or open it to manage its sites and services.",
+  "tabDescBackups": "Back up this server's databases and files, keep the copies here or on other storage, and restore from them.",
+  "tabDescCloudflare": "DNS records, firewall rules and security settings of your Cloudflare zones, through the Cloudflare API.",
+  "tabDescEnv": "The environment files of the Docker stacks on this server.",
+  "tabDescLogs": "Follow a log file or a container's output as it is written.",
+  "tabDescNotifications": "Choose which events on this server send a notification to each channel.",
+  "tabDescSystem": "Updates, services, cron jobs and settings of the server itself.",
+  "tabDescTerminal": "A command line on this server."
 }
