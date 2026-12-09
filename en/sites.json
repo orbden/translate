@@ -1626,5 +1626,14 @@
   "nodeAppStateAbsent": "Not deployed yet",
   "nodeAppBinary": "Binary",
   "nodeAppRelease": "Release",
-  "nodeAppDeployedAt": "Last deploy"
+  "nodeAppDeployedAt": "Last deploy",
+  "nodeDeployCompiledGo": "Go application",
+  "nodeDeployCompiledRust": "Rust application",
+  "nodeDeployCompiledNote": "Compiled on the server into one binary and run as ./app. It must listen on the PORT variable. The build's memory, processors and time come from the server; if it cannot spare them the build is refused with the numbers, before anything starts.",
+  "nodeDeployGoVersion": "go.mod asks for Go {{version}}",
+  "nodeDeployGoPackage": "Package to build",
+  "nodeDeployGoPackageInvalid": "A relative path such as . or ./cmd/web: letters, digits, '_', '.', '-', '/', no '..'.",
+  "nodeDeployCompiledHealth": "Health path (any answer below 500 counts as alive)",
+  "nodeDeployConfirmCompiled": "Compile {{what}} ({{how}}, limits from the server) and deploy {{folder}} to {{domain}}. {{vars}} variables, {{secrets}} secrets, {{memory}} MB. If the new release fails its health check, the current one stays live.",
+  "theCatalogHasNoGoImage": "The catalog has no Go image"
 }

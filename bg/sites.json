@@ -1626,5 +1626,14 @@
   "nodeAppStateAbsent": "Още не е пуснато",
   "nodeAppBinary": "Бинарен файл",
   "nodeAppRelease": "Релийз",
-  "nodeAppDeployedAt": "Последен deploy"
+  "nodeAppDeployedAt": "Последен deploy",
+  "nodeDeployCompiledGo": "Go приложение",
+  "nodeDeployCompiledRust": "Rust приложение",
+  "nodeDeployCompiledNote": "Компилира се на сървъра в един бинарен файл и се стартира като ./app. Трябва да слуша на променливата PORT. Паметта, процесорите и времето на build-а идват от сървъра; ако не може да ги отдели, build-ът се отказва с числата преди да започне.",
+  "nodeDeployGoVersion": "go.mod иска Go {{version}}",
+  "nodeDeployGoPackage": "Пакет за build",
+  "nodeDeployGoPackageInvalid": "Относителен път като . или ./cmd/web: букви, цифри, '_', '.', '-', '/', без '..'.",
+  "nodeDeployCompiledHealth": "Път за проверка на здравето (всеки отговор под 500 значи, че работи)",
+  "nodeDeployConfirmCompiled": "Компилирай {{what}} ({{how}}, лимити от сървъра) и пусни {{folder}} на {{domain}}. {{vars}} променливи, {{secrets}} тайни, {{memory}} MB. Ако новият релийз не мине проверката за здраве, текущият остава жив.",
+  "theCatalogHasNoGoImage": "В каталога няма Go image"
 }

@@ -569,5 +569,9 @@
   "fieldInteger": "{{field}} must be a whole number.",
   "fieldString": "{{field}} must be text.",
   "fieldAuthType": "{{field}} is either a key or a password.",
-  "portNumberRange": "{{field}} must be between {{range}}."
+  "portNumberRange": "{{field}} must be between {{range}}.",
+  "nodeBlockerNoGoImage": "The catalog has no Go image.",
+  "notCompiledApp": "The project is not recognised as a Go or Rust application: it needs a go.mod, or a Cargo.toml without laravel-rust.",
+  "compiledKindDiffers": "The project is not the kind of application the saved settings name.",
+  "goPackageRule": "The Go package is a relative path such as . or ./cmd/web (letters, digits, '_', '.', '-', '/'; no '..')."
 }

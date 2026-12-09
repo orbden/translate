@@ -569,5 +569,9 @@
   "fieldInteger": "{{field}} трябва да е цяло число.",
   "fieldString": "{{field}} трябва да е текст.",
   "fieldAuthType": "{{field}} е или ключ, или парола.",
-  "portNumberRange": "{{field}} трябва да е между {{range}}."
+  "portNumberRange": "{{field}} трябва да е между {{range}}.",
+  "nodeBlockerNoGoImage": "В каталога няма Go image.",
+  "notCompiledApp": "Проектът не се разпознава като Go или Rust приложение: трябва go.mod или Cargo.toml без laravel-rust.",
+  "compiledKindDiffers": "Проектът не е от вида приложение, който запазените настройки назовават.",
+  "goPackageRule": "Go пакетът е относителен път като . или ./cmd/web (букви, цифри, '_', '.', '-', '/'; без '..')."
 }
