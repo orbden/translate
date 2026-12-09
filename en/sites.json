@@ -1603,5 +1603,20 @@
   "overviewEventsTitle": "Recent events",
   "overviewEventsUnknown": "Events are unknown: the change history was not read.",
   "overviewEventsNone": "No recorded changes for this site.",
-  "overviewOpenHistory": "All changes"
+  "overviewOpenHistory": "All changes",
+  "nodeCompanionsTitle": "Worker and scheduler",
+  "nodeQueueName": "Queue worker",
+  "nodeQueueCmd": "./app queue:work · restarts after every deploy",
+  "nodeScheduleName": "Scheduler",
+  "nodeScheduleCmd": "./app schedule:run · every minute",
+  "nodeCompanionOn": "On",
+  "nodeCompanionOff": "Off",
+  "nodeCompanionUnknown": "Unknown",
+  "nodeCompanionSwitchOn": "Switch on",
+  "nodeCompanionSwitchOff": "Switch off",
+  "nodeQueueOffWarning": "Stop the queue worker? Jobs already waiting stay in the queue and run when it is switched on again.",
+  "nodeScheduleOffWarning": "Stop the scheduler? Scheduled tasks do not run until it is switched on again.",
+  "nodeCompanionOnWarning": "Start it next to the running release? The application is not restarted.",
+  "nodeCompanionNeedsEngine": "This server's engine cannot switch it without a deploy. Deploy again with the option changed.",
+  "nodeCompanionDone": "Done. The state was read again."
 }

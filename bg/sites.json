@@ -1603,5 +1603,20 @@
   "overviewEventsTitle": "Последни събития",
   "overviewEventsUnknown": "Събитията са неизвестни: историята на промените не е прочетена.",
   "overviewEventsNone": "Няма записани промени за този сайт.",
-  "overviewOpenHistory": "Всички промени"
+  "overviewOpenHistory": "Всички промени",
+  "nodeCompanionsTitle": "Опашка и планировчик",
+  "nodeQueueName": "Опашка (queue worker)",
+  "nodeQueueCmd": "./app queue:work · рестартира се след всеки deploy",
+  "nodeScheduleName": "Планировчик",
+  "nodeScheduleCmd": "./app schedule:run · всяка минута",
+  "nodeCompanionOn": "Включено",
+  "nodeCompanionOff": "Изключено",
+  "nodeCompanionUnknown": "Неизвестно",
+  "nodeCompanionSwitchOn": "Включи",
+  "nodeCompanionSwitchOff": "Изключи",
+  "nodeQueueOffWarning": "Да спра ли опашката? Чакащите задачи остават в нея и се изпълняват, когато я включите отново.",
+  "nodeScheduleOffWarning": "Да спра ли планировчика? Планираните задачи не се изпълняват, докато не го включите отново.",
+  "nodeCompanionOnWarning": "Да го пусна ли до работещия релийз? Приложението не се рестартира.",
+  "nodeCompanionNeedsEngine": "Engine-ът на този сървър не може да го превключи без deploy. Направете нов deploy със сменената опция.",
+  "nodeCompanionDone": "Готово. Състоянието е прочетено наново."
 }
