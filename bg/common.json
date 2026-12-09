@@ -238,5 +238,6 @@
   "agoDays": "преди {{n}} дни",
   "wholeNumberBetween": "Въведете цяло число между {{min}} и {{max}}.",
   "system": "Система",
-  "agents": "Агенти"
+  "agents": "Агенти",
+  "security": "Сигурност"
 }

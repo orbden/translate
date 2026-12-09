@@ -238,5 +238,6 @@
   "agoDays": "{{n}}d ago",
   "wholeNumberBetween": "Enter a whole number between {{min}} and {{max}}.",
   "system": "System",
-  "agents": "Agents"
+  "agents": "Agents",
+  "security": "Security"
 }
