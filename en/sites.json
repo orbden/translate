@@ -1274,7 +1274,7 @@
   "speedServerTitle": "Whole server",
   "speedServerNote": "The two actions below affect every PHP site on this server, not only this one.",
   "allApp": "Application",
-  "allUpdates": "Pending updates",
+  "allUpdates": "Application updates",
   "allBackup": "Last backup",
   "allCache": "Cache",
   "allValueUnknown": "unknown",
@@ -1641,5 +1641,14 @@
   "variablesCount_one": "{{count}} variable",
   "variablesCount_other": "{{count}} variables",
   "overviewRuntime": "Runtime",
-  "pageSubtitle": "Every site on every connected server."
+  "pageSubtitle": "Every site on every connected server.",
+  "allUpdatesChecking": "checking…",
+  "allUpdatesNotChecked": "not checked",
+  "allUpdatesFailed": "could not be read",
+  "allUpdatesCheck": "Check",
+  "allUpdatesRecheck": "Check again",
+  "allCheckUpdates": "Check application updates",
+  "allCheckUpdatesHint": "Asks WordPress, Joomla, Drupal and Nextcloud sites what they can update. It reaches their update servers, so it only runs when you ask.",
+  "siteNotFound": "There is no site {{domain}} on this server.",
+  "siteBackToList": "Back to sites"
 }

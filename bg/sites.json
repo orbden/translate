@@ -1274,7 +1274,7 @@
   "speedServerTitle": "Целият сървър",
   "speedServerNote": "Двете действия по-долу засягат всички PHP сайтове на сървъра, не само този.",
   "allApp": "Приложение",
-  "allUpdates": "Чакащи обновления",
+  "allUpdates": "Обновления на приложението",
   "allBackup": "Последно копие",
   "allCache": "Кеш",
   "allValueUnknown": "неизвестно",
@@ -1641,5 +1641,14 @@
   "variablesCount_one": "{{count}} променлива",
   "variablesCount_other": "{{count}} променливи",
   "overviewRuntime": "Среда (runtime)",
-  "pageSubtitle": "Всички сайтове от всички свързани сървъри."
+  "pageSubtitle": "Всички сайтове от всички свързани сървъри.",
+  "allUpdatesChecking": "проверява се…",
+  "allUpdatesNotChecked": "не е проверявано",
+  "allUpdatesFailed": "не може да се прочете",
+  "allUpdatesCheck": "Провери",
+  "allUpdatesRecheck": "Провери пак",
+  "allCheckUpdates": "Провери обновленията на приложенията",
+  "allCheckUpdatesHint": "Пита сайтовете с WordPress, Joomla, Drupal и Nextcloud какво могат да обновят. Свързва се със сървърите им за обновления, затова тръгва само когато го поискате.",
+  "siteNotFound": "На този сървър няма сайт {{domain}}.",
+  "siteBackToList": "Към сайтовете"
 }
