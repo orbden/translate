@@ -168,6 +168,7 @@
   "importedNewServerS": "Imported {{number}} new server(s)",
   "importFailed": "Import failed: {{msg}}",
   "selectForBulkCommand": "Select for bulk command",
+  "selectServerForBulkCommand": "Select {{name}} for bulk command",
   "local": "local",
   "localhostLocal": "localhost (local)",
   "appendThisServersPublicKeyTo": "Append this server's public key to ~/.ssh/authorized_keys on the remote",
