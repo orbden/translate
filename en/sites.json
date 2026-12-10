@@ -1650,5 +1650,17 @@
   "allCheckUpdates": "Check application updates",
   "allCheckUpdatesHint": "Asks WordPress, Joomla, Drupal and Nextcloud sites what they can update. It reaches their update servers, so it only runs when you ask.",
   "siteNotFound": "There is no site {{domain}} on this server.",
-  "siteBackToList": "Back to sites"
+  "siteBackToList": "Back to sites",
+  "firstRunTitle": "Get started",
+  "firstRun_server": "Add a server",
+  "firstRun_connect": "Connect to it",
+  "firstRun_prepare": "Prepare it (Docker and the stack)",
+  "firstRun_site": "Create a site",
+  "firstRun_backup": "Turn on a backup",
+  "firstRunGo_server": "Add a server",
+  "firstRunGo_connect": "Connect",
+  "firstRunGo_prepare": "Prepare",
+  "firstRunGo_site": "New site",
+  "firstRunGo_backup": "Turn on",
+  "firstRunUnknown": "Could not be read."
 }

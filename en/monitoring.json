@@ -443,5 +443,18 @@
   "coresCount": "{{cores}} cores",
   "serverUpdatesUnreadable": "The update state of this server could not be read ({{reason}}). Nothing is known about its restart, kernel, pending updates or update history.",
   "serverToolsNone": "This server's engine offers no tools to install yet.",
-  "metricsSubtitle": "How your servers and sites have been doing over time: load, uptime and TCP checks."
+  "metricsSubtitle": "How your servers and sites have been doing over time: load, uptime and TCP checks.",
+  "systemTabServer": "Server",
+  "systemTabUpdates": "Updates",
+  "systemTabSecurity": "Security",
+  "systemTabServices": "Services & tools",
+  "systemSummaryUnreadable": "The update state of this server could not be read",
+  "systemSummaryPending_one": "{{count}} package update waiting",
+  "systemSummaryPending_other": "{{count}} package updates waiting",
+  "systemSummaryReboot": "restart needed",
+  "systemSummaryRebootUnknown": "restart state unknown",
+  "systemSummaryStale": "not checked recently",
+  "systemSummaryChecked": "checked {{ago}}",
+  "systemSummaryUpToDate": "up to date",
+  "systemSummaryOpen": "Open updates"
 }
