@@ -168,6 +168,7 @@
   "importedNewServerS": "Импортирани нови сървъри: {{number}}",
   "importFailed": "Импортът се провали: {{msg}}",
   "selectForBulkCommand": "Избор за групова команда",
+  "selectServerForBulkCommand": "Избор на {{name}} за групова команда",
   "local": "локален",
   "localhostLocal": "localhost (локален)",
   "appendThisServersPublicKeyTo": "Добавя публичния ключ на този сървър в ~/.ssh/authorized_keys на отдалечената машина",
