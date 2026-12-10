@@ -175,7 +175,6 @@
   "deploying": "Внедряване…",
   "frankenphp": "FrankenPHP",
   "version": "версия",
-  "thisImageIsUsedByA": "Този image се ползва от container. Да се премахне ли принудително?",
   "removeImageThisCannotBeUndone": "Да се премахне ли image „{{imageId}}“? Действието е необратимо.",
   "runningContainersThatDependOnIt": " Работещи containers, които зависят от него: {{value}}.",
   "sizeTotal": "{{size}} общо",

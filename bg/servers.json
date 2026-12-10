@@ -163,7 +163,7 @@
   "connectionFailed": "Връзката се провали: {{msg}}",
   "publicKeyDeployedTo": "Публичният ключ е поставен на {{host}}",
   "deployFailed": "Поставянето се провали: {{msg}}",
-  "deleteThisServer": "Да се изтрие ли този сървър?",
+  "deleteThisServer": "Да се изтрие ли сървърът „{{name}}“?",
   "exportedServerSPasswordsAndSsh": "Експортирани сървъри: {{total}} - паролите и SSH ключовете не са включени. Въведете ги отново след импорт.",
   "importedNewServerS": "Импортирани нови сървъри: {{number}}",
   "importFailed": "Импортът се провали: {{msg}}",

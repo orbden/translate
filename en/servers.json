@@ -163,7 +163,7 @@
   "connectionFailed": "Connection failed: {{msg}}",
   "publicKeyDeployedTo": "Public key deployed to {{host}}",
   "deployFailed": "Deploy failed: {{msg}}",
-  "deleteThisServer": "Delete this server?",
+  "deleteThisServer": "Delete server \"{{name}}\"?",
   "exportedServerSPasswordsAndSsh": "Exported {{total}} server(s) - passwords and SSH keys are not included. Re-enter credentials after import.",
   "importedNewServerS": "Imported {{number}} new server(s)",
   "importFailed": "Import failed: {{msg}}",
