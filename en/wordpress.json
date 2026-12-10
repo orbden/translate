@@ -358,6 +358,8 @@
   "wordpressSitesCount_other": "{{count}} WordPress sites",
   "serversCount_one": "{{count}} server",
   "serversCount_other": "{{count}} servers",
+  "serversNotFullyReadCount_one": "{{count}} server could not be fully read",
+  "serversNotFullyReadCount_other": "{{count}} servers could not be fully read",
   "themesHeading": "Themes",
   "debugLog": "debug.log -",
   "empty": "(empty)",
