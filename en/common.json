@@ -242,5 +242,12 @@
   "security": "Security",
   "uptimeDays": "{{n}}d",
   "uptimeHours": "{{n}}h",
-  "uptimeMinutes": "{{n}}m"
+  "uptimeMinutes": "{{n}}m",
+  "enterAValidEmail": "Enter a valid email address.",
+  "enterAPositiveNumber": "Enter a positive number.",
+  "enterANonNegativeNumber": "Enter a non-negative number.",
+  "enterAValidHttpUrl": "Enter a valid HTTP or HTTPS URL.",
+  "enterAValidCron": "Enter a valid five-field cron schedule or supported @ shortcut.",
+  "enterAValidDomain": "Enter a valid domain name.",
+  "enterAnAbsolutePath": "Enter an absolute path without line breaks."
 }

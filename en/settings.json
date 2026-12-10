@@ -174,5 +174,7 @@
   "accent_blue": "Blue",
   "accent_violet": "Violet",
   "accent_teal": "Teal",
-  "accent_pink": "Pink"
+  "accent_pink": "Pink",
+  "secretConfigured": "•••••••• (configured)",
+  "mcpNever": "never"
 }

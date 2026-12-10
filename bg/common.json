@@ -242,5 +242,12 @@
   "security": "Сигурност",
   "uptimeDays": "{{n}}д",
   "uptimeHours": "{{n}}ч",
-  "uptimeMinutes": "{{n}}мин"
+  "uptimeMinutes": "{{n}}мин",
+  "enterAValidEmail": "Въведете валиден имейл адрес.",
+  "enterAPositiveNumber": "Въведете положително число.",
+  "enterANonNegativeNumber": "Въведете неотрицателно число.",
+  "enterAValidHttpUrl": "Въведете валиден HTTP или HTTPS адрес.",
+  "enterAValidCron": "Въведете валиден cron график с пет полета или поддържано съкращение с @.",
+  "enterAValidDomain": "Въведете валидно име на домейн.",
+  "enterAnAbsolutePath": "Въведете абсолютен път без нови редове."
 }

@@ -230,11 +230,16 @@
   "pgLineStatsUnknown": "Usage could not be read.",
   "pgLineHealthy": "Healthy (confirmed at start)",
   "pgLineRunning": "Running; health unknown",
+  "pgLineReportedHealthy": "Running; healthy",
+  "pgLineReportedUnhealthy": "Running; unhealthy",
+  "pgLineReportedStarting": "Running; health check starting",
   "pgLineNotCreated": "Not created",
   "pgLineStopped": "Stopped",
   "pgLineUnknown": "Unknown",
   "pgLineStart": "Start line",
   "pgLineStop": "Stop line",
   "usedOfLimit": "{{used}} of {{limit}}",
-  "pgCpu": "CPU: {{value}}"
+  "pgCpu": "CPU: {{value}}",
+  "slowLogOn": "ON",
+  "slowLogOff": "OFF"
 }

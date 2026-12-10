@@ -275,5 +275,6 @@
   "uploadingFile": "Качване на {{filename}}…",
   "restoredFileInto": "{{file}} е възстановен → {{db}}",
   "retentionDays_one": "{{count}} ден",
-  "retentionDays_other": "{{count}} дни"
+  "retentionDays_other": "{{count}} дни",
+  "allDatabasesPlaceholder": "* (всички)"
 }

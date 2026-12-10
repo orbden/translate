@@ -230,11 +230,16 @@
   "pgLineStatsUnknown": "Използването не можа да се прочете.",
   "pgLineHealthy": "Здрава (потвърдено при старта)",
   "pgLineRunning": "Работи; здравето е неизвестно",
+  "pgLineReportedHealthy": "Работи; здрава",
+  "pgLineReportedUnhealthy": "Работи; не е здрава",
+  "pgLineReportedStarting": "Работи; проверката на здравето започва",
   "pgLineNotCreated": "Не е създадена",
   "pgLineStopped": "Спряна",
   "pgLineUnknown": "Неизвестно",
   "pgLineStart": "Стартирай линията",
   "pgLineStop": "Спри линията",
   "usedOfLimit": "{{used}} от {{limit}}",
-  "pgCpu": "CPU: {{value}}"
+  "pgCpu": "CPU: {{value}}",
+  "slowLogOn": "ВКЛ.",
+  "slowLogOff": "ИЗКЛ."
 }

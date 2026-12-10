@@ -358,6 +358,8 @@
   "wordpressSitesCount_other": "{{count}} WordPress сайта",
   "serversCount_one": "{{count}} сървър",
   "serversCount_other": "{{count}} сървъра",
+  "serversNotFullyReadCount_one": "{{count}} сървър не можа да бъде прочетен изцяло",
+  "serversNotFullyReadCount_other": "{{count}} сървъра не можаха да бъдат прочетени изцяло",
   "themesHeading": "Теми",
   "debugLog": "debug.log -",
   "empty": "(празно)",
@@ -400,5 +402,6 @@
   "name": "Име",
   "size": "Размер",
   "securityChecksumUnknown": "Резултатът от контролните суми не можа да се провери.",
-  "issuesFound": "Намерени проблеми: {{number}}."
+  "issuesFound": "Намерени проблеми: {{number}}.",
+  "smtpInvalidRecipient": "Въведете валиден получател за теста."
 }
