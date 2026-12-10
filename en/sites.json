@@ -1242,7 +1242,6 @@
   "allUnknown": "Sites on {{server}} are unknown: it is not connected or could not be read.",
   "allOpenServer": "Open server",
   "allNoServers": "Add a server to see its sites here.",
-  "allAddServer": "Add a server",
   "allNoSites": "No sites found.",
   "deleteSiteTypeName": "Type {{name}} to confirm",
   "dangerZoneTitle": "Danger zone",
