@@ -174,5 +174,7 @@
   "accent_blue": "Син",
   "accent_violet": "Лилав",
   "accent_teal": "Тюркоаз",
-  "accent_pink": "Розов"
+  "accent_pink": "Розов",
+  "secretConfigured": "•••••••• (зададен)",
+  "mcpNever": "никога"
 }

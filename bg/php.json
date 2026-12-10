@@ -73,5 +73,6 @@
   "filterExtensions": "Филтър на разширенията…",
   "left": "остават {{value}}:{{value2}}",
   "lastRestartAt": "Последен: {{time}}",
-  "percentOfTotal": "{{percent}}% от общото"
+  "percentOfTotal": "{{percent}}% от общото",
+  "opcacheHitsMisses": "{{hits}} попадения / {{misses}} пропуска"
 }

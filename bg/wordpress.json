@@ -402,5 +402,6 @@
   "name": "Име",
   "size": "Размер",
   "securityChecksumUnknown": "Резултатът от контролните суми не можа да се провери.",
-  "issuesFound": "Намерени проблеми: {{number}}."
+  "issuesFound": "Намерени проблеми: {{number}}.",
+  "smtpInvalidRecipient": "Въведете валиден получател за теста."
 }

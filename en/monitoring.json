@@ -456,5 +456,12 @@
   "systemSummaryStale": "not checked recently",
   "systemSummaryChecked": "checked {{ago}}",
   "systemSummaryUpToDate": "up to date",
-  "systemSummaryOpen": "Open updates"
+  "systemSummaryOpen": "Open updates",
+  "tcpHostPort": "Host:Port",
+  "tcpUptime24h": "24h Uptime",
+  "chartUptime": "Uptime",
+  "chartResponse": "Response",
+  "connectedCount": "{{connected}}/{{total}} connected",
+  "jailEnabled": "{{name}} enabled",
+  "jailDisabled": "{{name}} disabled"
 }

@@ -402,5 +402,6 @@
   "name": "Name",
   "size": "Size",
   "securityChecksumUnknown": "Checksum result could not be verified.",
-  "issuesFound": "{{number}} issue(s) found."
+  "issuesFound": "{{number}} issue(s) found.",
+  "smtpInvalidRecipient": "Enter a valid test recipient."
 }

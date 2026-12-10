@@ -183,5 +183,6 @@
   "fleetBadgeOk": "Up to date",
   "fleetNever": "never",
   "fleetEmpty": "No servers yet.",
-  "fleetNotConnected": "Not connected"
+  "fleetNotConnected": "Not connected",
+  "ipAclPlaceholder": "203.0.113.4 or 10.0.0.0/8"
 }

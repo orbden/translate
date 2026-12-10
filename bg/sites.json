@@ -1691,5 +1691,15 @@
   "siteTabDesc_caddyfile": "Конфигурацията на уеб сървъра за сайта, за напреднали.",
   "siteTabDesc_logs": "Заявките към сайта и грешките му.",
   "siteTabDesc_audit": "Проверява сайта за проблеми.",
-  "siteTabDesc_history": "Кой какво е променил по този сайт."
+  "siteTabDesc_history": "Кой какво е променил по този сайт.",
+  "staticStatusActive": "{{status}} · активна",
+  "chooseADatabase": "Изберете база данни.",
+  "watchdogSeverity_Emergency": "Авария",
+  "watchdogSeverity_Alert": "Тревога",
+  "watchdogSeverity_Critical": "Критично",
+  "watchdogSeverity_Error": "Грешка",
+  "watchdogSeverity_Warning": "Предупреждение",
+  "watchdogSeverity_Notice": "Бележка",
+  "watchdogSeverity_Info": "Информация",
+  "watchdogSeverity_Debug": "Дебъг"
 }

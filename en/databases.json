@@ -239,5 +239,7 @@
   "pgLineStart": "Start line",
   "pgLineStop": "Stop line",
   "usedOfLimit": "{{used}} of {{limit}}",
-  "pgCpu": "CPU: {{value}}"
+  "pgCpu": "CPU: {{value}}",
+  "slowLogOn": "ON",
+  "slowLogOff": "OFF"
 }

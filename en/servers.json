@@ -286,5 +286,6 @@
   "tabDescSsl": "The certificates of this server's sites and when they expire.",
   "tabDescStack": "The services that run the sites: web server, PHP and databases.",
   "tabDescVolumes": "The Docker volumes where containers keep their data.",
-  "tabDescChanges": "Who changed what on this server."
+  "tabDescChanges": "Who changed what on this server.",
+  "supportedReleases": "Debian 12/13 or Ubuntu 22.04/24.04 (amd64/arm64)"
 }

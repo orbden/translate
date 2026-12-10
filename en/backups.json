@@ -275,5 +275,6 @@
   "uploadingFile": "Uploading {{filename}}…",
   "restoredFileInto": "Restored {{file}} → {{db}}",
   "retentionDays_one": "{{count}} day",
-  "retentionDays_other": "{{count}} days"
+  "retentionDays_other": "{{count}} days",
+  "allDatabasesPlaceholder": "* (all)"
 }

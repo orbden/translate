@@ -22,5 +22,6 @@
   "secretRedacted": "Паролата в този ред от crontab е скрита. Това е стар график за копие на база данни: запазете го отново в „Копия“, за да се мигрира и паролата да се махне от crontab.",
   "removeCronJob": "Да се премахне ли cron задачата?\n{{schedule}} {{command}}",
   "eGDailyBackup": "напр. Ежедневно копие",
-  "usrLocalBinBackupShVar": "/usr/local/bin/backup.sh >> /var/log/backup.log 2>&1"
+  "usrLocalBinBackupShVar": "/usr/local/bin/backup.sh >> /var/log/backup.log 2>&1",
+  "jobsSummary": "{{active}} активни / {{total}} общо"
 }
