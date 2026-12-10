@@ -22,5 +22,6 @@
   "secretRedacted": "A password stored in this crontab line is hidden. This is a legacy database backup schedule: re-save it in Backups to migrate it and remove the password from the crontab.",
   "removeCronJob": "Remove cron job?\n{{schedule}} {{command}}",
   "eGDailyBackup": "e.g. Daily backup",
-  "usrLocalBinBackupShVar": "/usr/local/bin/backup.sh >> /var/log/backup.log 2>&1"
+  "usrLocalBinBackupShVar": "/usr/local/bin/backup.sh >> /var/log/backup.log 2>&1",
+  "jobsSummary": "{{active}} active / {{total}} total"
 }

@@ -73,5 +73,6 @@
   "filterExtensions": "Filter extensions…",
   "left": "{{value}}:{{value2}} left",
   "lastRestartAt": "Last: {{time}}",
-  "percentOfTotal": "{{percent}}% of total"
+  "percentOfTotal": "{{percent}}% of total",
+  "opcacheHitsMisses": "{{hits}} hits / {{misses}} misses"
 }

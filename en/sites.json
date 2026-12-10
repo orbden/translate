@@ -1682,5 +1682,15 @@
   "siteTabDesc_caddyfile": "The web server configuration of this site, for advanced use.",
   "siteTabDesc_logs": "The requests to the site and its errors.",
   "siteTabDesc_audit": "Checks the site for problems.",
-  "siteTabDesc_history": "Who changed what on this site."
+  "siteTabDesc_history": "Who changed what on this site.",
+  "staticStatusActive": "{{status}} · active",
+  "chooseADatabase": "Choose a database.",
+  "watchdogSeverity_Emergency": "Emergency",
+  "watchdogSeverity_Alert": "Alert",
+  "watchdogSeverity_Critical": "Critical",
+  "watchdogSeverity_Error": "Error",
+  "watchdogSeverity_Warning": "Warning",
+  "watchdogSeverity_Notice": "Notice",
+  "watchdogSeverity_Info": "Info",
+  "watchdogSeverity_Debug": "Debug"
 }

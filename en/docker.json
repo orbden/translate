@@ -178,5 +178,9 @@
   "thisImageIsUsedByA": "This image is used by a container. Force remove?",
   "removeImageThisCannotBeUndone": "Remove image \"{{imageId}}\"? This cannot be undone.",
   "runningContainersThatDependOnIt": " Running containers that depend on it: {{value}}.",
-  "sizeTotal": "{{size}} total"
+  "sizeTotal": "{{size}} total",
+  "composeStackRemoved": "Stack \"{{name}}\" removed",
+  "serverNamePlaceholder": ":80 or example.com",
+  "workersAutoPlaceholder": "auto (nproc)",
+  "memoryAutoPlaceholder": "auto (40% RAM)"
 }

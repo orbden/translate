@@ -178,5 +178,9 @@
   "thisImageIsUsedByA": "Този image се ползва от container. Да се премахне ли принудително?",
   "removeImageThisCannotBeUndone": "Да се премахне ли image „{{imageId}}“? Действието е необратимо.",
   "runningContainersThatDependOnIt": " Работещи containers, които зависят от него: {{value}}.",
-  "sizeTotal": "{{size}} общо"
+  "sizeTotal": "{{size}} общо",
+  "composeStackRemoved": "Стекът „{{name}}“ е премахнат",
+  "serverNamePlaceholder": ":80 или example.com",
+  "workersAutoPlaceholder": "авто (nproc)",
+  "memoryAutoPlaceholder": "авто (40% RAM)"
 }

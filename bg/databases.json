@@ -236,5 +236,7 @@
   "pgLineStart": "Стартирай линията",
   "pgLineStop": "Спри линията",
   "usedOfLimit": "{{used}} от {{limit}}",
-  "pgCpu": "CPU: {{value}}"
+  "pgCpu": "CPU: {{value}}",
+  "slowLogOn": "ВКЛ.",
+  "slowLogOff": "ИЗКЛ."
 }

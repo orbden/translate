@@ -456,5 +456,12 @@
   "systemSummaryStale": "не е проверявано скоро",
   "systemSummaryChecked": "проверено {{ago}}",
   "systemSummaryUpToDate": "обновен",
-  "systemSummaryOpen": "Към обновяванията"
+  "systemSummaryOpen": "Към обновяванията",
+  "tcpHostPort": "Хост:порт",
+  "tcpUptime24h": "Достъпност за 24 ч",
+  "chartUptime": "Достъпност",
+  "chartResponse": "Отговор",
+  "connectedCount": "свързани: {{connected}}/{{total}}",
+  "jailEnabled": "{{name}}: включено",
+  "jailDisabled": "{{name}}: изключено"
 }
