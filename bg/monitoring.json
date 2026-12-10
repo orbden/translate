@@ -443,5 +443,18 @@
   "coresCount": "{{cores}} ядра",
   "serverUpdatesUnreadable": "Състоянието на обновяванията на сървъра не може да се прочете ({{reason}}). Не се знае нищо за рестарта, ядрото, чакащите ъпдейти и историята на обновяванията.",
   "serverToolsNone": "Engine-ът на този сървър още не предлага инструменти за инсталиране.",
-  "metricsSubtitle": "Как се справят сървърите и сайтовете ви във времето: натоварване, достъпност и TCP проверки."
+  "metricsSubtitle": "Как се справят сървърите и сайтовете ви във времето: натоварване, достъпност и TCP проверки.",
+  "systemTabServer": "Сървър",
+  "systemTabUpdates": "Обновявания",
+  "systemTabSecurity": "Сигурност",
+  "systemTabServices": "Услуги и инструменти",
+  "systemSummaryUnreadable": "Състоянието на обновяванията на сървъра не може да се прочете",
+  "systemSummaryPending_one": "{{count}} чакащ ъпдейт на пакет",
+  "systemSummaryPending_other": "{{count}} чакащи ъпдейта на пакети",
+  "systemSummaryReboot": "нужен е рестарт",
+  "systemSummaryRebootUnknown": "не се знае дали е нужен рестарт",
+  "systemSummaryStale": "не е проверявано скоро",
+  "systemSummaryChecked": "проверено {{ago}}",
+  "systemSummaryUpToDate": "обновен",
+  "systemSummaryOpen": "Към обновяванията"
 }

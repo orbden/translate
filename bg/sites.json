@@ -1650,5 +1650,17 @@
   "allCheckUpdates": "Провери обновленията на приложенията",
   "allCheckUpdatesHint": "Пита сайтовете с WordPress, Joomla, Drupal и Nextcloud какво могат да обновят. Свързва се със сървърите им за обновления, затова тръгва само когато го поискате.",
   "siteNotFound": "На този сървър няма сайт {{domain}}.",
-  "siteBackToList": "Към сайтовете"
+  "siteBackToList": "Към сайтовете",
+  "firstRunTitle": "Започнете",
+  "firstRun_server": "Добавете сървър",
+  "firstRun_connect": "Свържете се с него",
+  "firstRun_prepare": "Подгответе го (Docker и стекът)",
+  "firstRun_site": "Създайте сайт",
+  "firstRun_backup": "Включете резервно копие",
+  "firstRunGo_server": "Добави сървър",
+  "firstRunGo_connect": "Свържи",
+  "firstRunGo_prepare": "Подготви",
+  "firstRunGo_site": "Нов сайт",
+  "firstRunGo_backup": "Включи",
+  "firstRunUnknown": "Не може да се прочете."
 }
