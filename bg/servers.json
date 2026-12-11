@@ -289,5 +289,6 @@
   "tabDescChanges": "Кой какво е променил на този сървър.",
   "supportedReleases": "Debian 12/13 или Ubuntu 22.04/24.04 (amd64/arm64)",
   "noticesAttention_one": "{{count}} изисква внимание",
-  "noticesAttention_other": "{{count}} изискват внимание"
+  "noticesAttention_other": "{{count}} изискват внимание",
+  "fileSavesUnread": "Прекъснатите файлови операции не можаха да се проверят, затова не се знае дали има останали."
 }
