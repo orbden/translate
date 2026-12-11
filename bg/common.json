@@ -258,5 +258,6 @@
   "whatResourceAlerts": "известията за ресурси",
   "whatErrorPages": "страниците за грешки",
   "whatHostname": "името на хоста",
-  "whatTimeZone": "часовата зона"
+  "whatTimeZone": "часовата зона",
+  "unsavedChanges": "Има незаписани промени"
 }

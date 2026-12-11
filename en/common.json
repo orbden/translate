@@ -258,5 +258,6 @@
   "whatResourceAlerts": "resource alerts",
   "whatErrorPages": "error pages",
   "whatHostname": "hostname",
-  "whatTimeZone": "time zone"
+  "whatTimeZone": "time zone",
+  "unsavedChanges": "Unsaved changes"
 }
