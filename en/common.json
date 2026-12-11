@@ -276,5 +276,6 @@
   "whatSmtpRelay": "SMTP relay",
   "whatAdminPaths": "admin path restriction",
   "whatSmokePaths": "smoke check paths",
-  "whatMetricsSettings": "metrics settings"
+  "whatMetricsSettings": "metrics settings",
+  "smokeSummary": "Failing pages before → after the update: {{runs}}"
 }
