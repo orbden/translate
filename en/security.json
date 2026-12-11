@@ -184,5 +184,6 @@
   "fleetNever": "never",
   "fleetEmpty": "No servers yet.",
   "fleetNotConnected": "Not connected",
-  "ipAclPlaceholder": "203.0.113.4 or 10.0.0.0/8"
+  "ipAclPlaceholder": "203.0.113.4 or 10.0.0.0/8",
+  "removeKeyConfirm": "Remove the key \"{{comment}}\" from {{server}}? Whoever signs in with it will be locked out."
 }

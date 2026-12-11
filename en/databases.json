@@ -241,5 +241,6 @@
   "usedOfLimit": "{{used}} of {{limit}}",
   "pgCpu": "CPU: {{value}}",
   "slowLogOn": "ON",
-  "slowLogOff": "OFF"
+  "slowLogOff": "OFF",
+  "noDatabaseUsers": "No database users."
 }

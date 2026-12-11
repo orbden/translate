@@ -54,8 +54,6 @@
   "aiAnalysis": "AI анализ",
   "loadingAvailableLocalTools": "Зареждане на локалните инструменти…",
   "couldNotLoadServers": "Сървърите не можаха да се заредят.",
-  "couldNotLoadRecurringIssues": "Повтарящите се проблеми не можаха да се заредят.",
-  "couldNotClearRecurringIssues": "Повтарящите се проблеми не можаха да се изчистят.",
   "recurringIssues": "Повтарящи се проблеми",
   "storedLocallyFromDiagnosticPreviewsEvidence": "Пазят се локално от диагностичните прегледи. Доказателствата са със скрити тайни, а старите случаи следват срока за пазене на сървъра.",
   "clearHistory": "Изчисти историята",
@@ -79,7 +77,6 @@
   "noClientsYet": "Още няма клиенти.",
   "revoked": "· отнет",
   "noServers": "няма сървъри",
-  "revoke": "Отнеми {{name}}",
   "newClient": "Нов клиент",
   "nameForExampleClaudeCode": "Име, например claude-code",
   "createClient": "Създай клиент",
@@ -176,5 +173,7 @@
   "accent_teal": "Тюркоаз",
   "accent_pink": "Розов",
   "secretConfigured": "•••••••• (зададен)",
-  "mcpNever": "никога"
+  "mcpNever": "никога",
+  "revokeAction": "Отнеми",
+  "clearHistoryConfirm": "Да се изчисти ли запазената история на повтарящите се проблеми за този сървър?"
 }

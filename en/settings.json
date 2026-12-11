@@ -54,8 +54,6 @@
   "aiAnalysis": "AI analysis",
   "loadingAvailableLocalTools": "Loading available local tools…",
   "couldNotLoadServers": "Could not load servers.",
-  "couldNotLoadRecurringIssues": "Could not load recurring issues.",
-  "couldNotClearRecurringIssues": "Could not clear recurring issues.",
   "recurringIssues": "Recurring issues",
   "storedLocallyFromDiagnosticPreviewsEvidence": "Stored locally from diagnostic previews. Evidence is redacted and old incidents follow this server's retention setting.",
   "clearHistory": "Clear history",
@@ -79,7 +77,6 @@
   "noClientsYet": "No clients yet.",
   "revoked": "· revoked",
   "noServers": "no servers",
-  "revoke": "Revoke {{name}}",
   "newClient": "New client",
   "nameForExampleClaudeCode": "Name, for example claude-code",
   "createClient": "Create client",
@@ -176,5 +173,7 @@
   "accent_teal": "Teal",
   "accent_pink": "Pink",
   "secretConfigured": "•••••••• (configured)",
-  "mcpNever": "never"
+  "mcpNever": "never",
+  "revokeAction": "Revoke",
+  "clearHistoryConfirm": "Clear the stored history of recurring issues for this server?"
 }

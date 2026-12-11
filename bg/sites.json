@@ -1701,5 +1701,6 @@
   "watchdogSeverity_Warning": "Предупреждение",
   "watchdogSeverity_Notice": "Бележка",
   "watchdogSeverity_Info": "Информация",
-  "watchdogSeverity_Debug": "Дебъг"
+  "watchdogSeverity_Debug": "Дебъг",
+  "agentsInstalledUnknown": "неизвестно дали е инсталиран"
 }

@@ -241,5 +241,6 @@
   "usedOfLimit": "{{used}} от {{limit}}",
   "pgCpu": "CPU: {{value}}",
   "slowLogOn": "ВКЛ.",
-  "slowLogOff": "ИЗКЛ."
+  "slowLogOff": "ИЗКЛ.",
+  "noDatabaseUsers": "Няма потребители на бази данни."
 }
