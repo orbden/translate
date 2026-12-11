@@ -22,7 +22,6 @@
   "envNoEnvFiles": "Няма .env файлове",
   "envNoStacks": "Няма Compose стекове.",
   "envSaveChanges": "Запази промените",
-  "envSelectFile": "Изберете файл за редактиране",
   "envStacks": "Стекове",
   "imagePrune": "Изчисти dangling",
   "imagePullCard": "Изтегляне на image",

@@ -462,5 +462,15 @@
   "updateEllipsis": "Update…",
   "checkingLower": "checking…",
   "updatesAvailableCount_one": "{{count}} update available",
-  "updatesAvailableCount_other": "{{count}} updates available"
+  "updatesAvailableCount_other": "{{count}} updates available",
+  "couldNotReachServer": "could not reach server",
+  "postgresqlIsNotRunningItIs": "PostgreSQL {{majorLine}} is not running; it is started first. ",
+  "whetherPostgresqlIsRunningCouldNot": "Whether PostgreSQL {{majorLine}} is running could not be read; it is started if needed. ",
+  "theVersionCannotBeChangedLater": "The version cannot be changed later: no data is migrated between versions.",
+  "usageCouldNotBeRead": "Usage could not be read.",
+  "selectFileToEdit": "Select a file to edit",
+  "noEntriesMatchTheCurrentFilters": "No entries match the current filters.",
+  "cloneHintRootDb": "Root: /var/www/{{domain}} · DB: {{dbName}}",
+  "cloneSafetyTitle": "Make the copy safe",
+  "cloneSafetyDesc": "Applied to the copy only, never to the original. On by default for staging and development."
 }

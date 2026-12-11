@@ -235,7 +235,6 @@
   "uploadSqlFiles": "Upload <mono>.sql</mono> or <mono>.sql.gz</mono> files to the server, then restore them into any database.",
   "targetDatabaseName": "target database name",
   "couldNotDisconnect": "could not disconnect",
-  "couldNotReachServer": "could not reach server",
   "failedToCheckRestoreStatus": "Failed to check restore status",
   "failedToCheckBackupStatus": "Failed to check backup status",
   "restoreRemoteBackupIntoDatabase": "Restore remote backup \"{{file}}\" into {{dbType}} database \"{{database}}\" used by {{domain}}?\n\nExisting data will be overwritten. A local safety backup will be created first.\n\n{{confirmation}}",

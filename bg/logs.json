@@ -18,7 +18,6 @@
   "filterByUri": "Филтър по URI…",
   "clearFilters": "Изчисти филтрите",
   "noLogEntriesYetRequestsWill": "Още няма записи - заявките ще се появят тук, щом дойде трафик.",
-  "noEntriesMatchTheCurrentFilters": "Няма записи, отговарящи на филтрите.",
   "method": "Метод",
   "dur": "Прод.",
   "errorFetchingLogs": "Грешка при четене на логовете: {{value}}",

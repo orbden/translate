@@ -342,7 +342,6 @@
   "imageReason_imageUnreadable": "the image could not be inspected",
   "imageReason_notManagedImage": "not an image the panel installs",
   "imageReason_differentLine": "another minor or major line",
-  "usageCouldNotBeRead": "Usage could not be read.",
   "patchAvailableSameMinor": "Patch {{version}} is available in the same minor.",
   "versionOtherLine": "Version {{version}} is another minor or major line. It is not installed as a patch.",
   "newerImageCatalog": "A newer image catalog was published on {{published}} (this app has {{current}}). Update the app if you can, then update the containers below. See the <repo>images repository</repo> and the <docs>documentation</docs>.",
