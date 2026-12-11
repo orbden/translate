@@ -42,8 +42,6 @@
   "headingPlugins": "Plugins",
   "msgNoPluginsFound": "No plugins found (WP-CLI may not be installed)",
   "headingThemes": "Themes",
-  "cacheExternal": "External (Redis/Valkey)",
-  "cacheDb": "DB",
   "fieldTransientsInDb": "Transients in database",
   "msgDone": "Done.",
   "headingSearchReplace": "Search & Replace",

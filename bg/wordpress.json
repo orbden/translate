@@ -42,8 +42,6 @@
   "headingPlugins": "Plugins",
   "msgNoPluginsFound": "Няма plugins (WP-CLI може да не е инсталиран)",
   "headingThemes": "Теми",
-  "cacheExternal": "Външен (Redis/Valkey)",
-  "cacheDb": "База",
   "fieldTransientsInDb": "Transients в базата",
   "msgDone": "Готово.",
   "headingSearchReplace": "Търсене и замяна",
