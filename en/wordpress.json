@@ -161,7 +161,6 @@
   "toolsSmtpEncryptionTls": "TLS",
   "toolsSmtpEncryptionSsl": "SSL",
   "toolsSmtpEncryptionNone": "None",
-  "toolsBtnSaveSmtp": "Save Relay",
   "toolsMsgSmtpSaved": "SMTP relay saved.",
   "toolsSmtpMsgHostRequired": "SMTP host is required.",
   "toolsSmtpMsgInvalidPort": "Port must be a number between 1 and 65535.",

@@ -3,7 +3,6 @@
   "addIpLabel": "Add IP / CIDR",
   "adminPathsAdminArea": "Admin area",
   "adminPathsApplied": "Restriction applied.",
-  "adminPathsApply": "Apply restriction",
   "adminPathsCombinedHint": "With both, an address outside the list gets a 403 before it is asked for a password.",
   "adminPathsCurrent": "Current setting on the server",
   "adminPathsDesc": "Restrict the sign-in and admin pages of this site to chosen addresses or to a password. The rest of the site stays public.",

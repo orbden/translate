@@ -259,5 +259,11 @@
   "whatErrorPages": "страниците за грешки",
   "whatHostname": "името на хоста",
   "whatTimeZone": "часовата зона",
-  "unsavedChanges": "Има незаписани промени"
+  "unsavedChanges": "Има незаписани промени",
+  "whatDatabaseAssociation": "връзката с базата данни",
+  "whatSlowQueryThreshold": "прага за бавни заявки",
+  "whatSmtpRelay": "SMTP релето",
+  "whatAdminPaths": "ограничението на админ пътищата",
+  "whatSmokePaths": "пътищата за проверка",
+  "whatMetricsSettings": "настройките за показатели"
 }

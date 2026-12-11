@@ -161,7 +161,6 @@
   "toolsSmtpEncryptionTls": "TLS",
   "toolsSmtpEncryptionSsl": "SSL",
   "toolsSmtpEncryptionNone": "Без",
-  "toolsBtnSaveSmtp": "Запази relay",
   "toolsMsgSmtpSaved": "SMTP relay е запазен.",
   "toolsSmtpMsgHostRequired": "Въведете SMTP хост.",
   "toolsSmtpMsgInvalidPort": "Портът трябва да е число от 1 до 65535.",

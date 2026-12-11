@@ -64,7 +64,6 @@
   "triggerWarningWhenRamUsageExceeds": "Trigger warning when RAM usage exceeds this",
   "diskAlertThreshold": "Disk alert threshold",
   "triggerWarningWhenDiskUsageExceeds": "Trigger warning when disk usage exceeds this",
-  "saveMetricsSettings": "Save metrics settings",
   "noServersConfigured": "No servers configured",
   "avgCpu": "Avg CPU",
   "ramUsed": "RAM Used",

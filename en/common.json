@@ -259,5 +259,11 @@
   "whatErrorPages": "error pages",
   "whatHostname": "hostname",
   "whatTimeZone": "time zone",
-  "unsavedChanges": "Unsaved changes"
+  "unsavedChanges": "Unsaved changes",
+  "whatDatabaseAssociation": "database association",
+  "whatSlowQueryThreshold": "slow query threshold",
+  "whatSmtpRelay": "SMTP relay",
+  "whatAdminPaths": "admin path restriction",
+  "whatSmokePaths": "smoke check paths",
+  "whatMetricsSettings": "metrics settings"
 }
