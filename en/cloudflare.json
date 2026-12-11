@@ -75,5 +75,6 @@
   "cloudflareApiToken": "Cloudflare API Token",
   "deleteDnsRecord": "Delete DNS record \"{{name}}\" ({{type}})?",
   "deleteFirewallRule": "Delete firewall rule \"{{description}}\"?",
-  "purgeTheEntireZoneCacheThis": "Purge the entire zone cache? This will temporarily increase load on the origin server."
+  "purgeTheEntireZoneCacheThis": "Purge the entire zone cache? This will temporarily increase load on the origin server.",
+  "setupClearConfirm": "Remove the saved Cloudflare token and zone for this server?"
 }

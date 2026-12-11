@@ -15,5 +15,7 @@
   "directoryAndAllItsContents": "папката с цялото ѝ съдържание",
   "downloaded": "{{name}} е изтеглен",
   "folderName": "име на папка",
-  "localReadOnly": "Този компютър тук е само за четене."
+  "localReadOnly": "Този компютър тук е само за четене.",
+  "fileLabel": "файла",
+  "emptyFolder": "Тази папка е празна."
 }

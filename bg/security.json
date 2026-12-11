@@ -22,12 +22,12 @@
   "adminPathsRateWindow": "За (минути)",
   "adminPathsRemove": "Премахни ограничението",
   "adminPathsRemoved": "Ограничението е премахнато. Достъпът отново е нормален.",
-  "adminPathsSingleHint": "Operations Engine на този сървър поддържа само една защита наведнъж. Обновете го, за да ги комбинирате или да добавите лимит на заявките.",
+  "adminPathsSingleHint": "Engine на този сървър поддържа само една защита наведнъж. Обновете го, за да ги комбинирате или да добавите лимит на заявките.",
   "adminPathsStateNone": "Без ограничение",
   "adminPathsStateRate": "Лимит: {{max}} заявки за {{window}} мин, после блокиране за {{ban}} мин",
   "adminPathsStateRestricted": "Ограничено",
   "adminPathsStateUnknown": "Неизвестно: текущата настройка не можа да се прочете от сървъра.",
-  "adminPathsUnsupported": "Operations Engine на този сървър още не може да ограничава админ пътища. Първо обновете engine.",
+  "adminPathsUnsupported": "Engine на този сървър още не може да ограничава админ пътища. Първо обновете engine.",
   "adminPathsUnsupportedKind": "За този вид сайт не са известни админ пътища.",
   "adminPathsUseAllowlist": "Само тези адреси могат да ги отварят",
   "adminPathsUseAuth": "Искане на парола (Basic auth)",
@@ -184,5 +184,8 @@
   "fleetNever": "никога",
   "fleetEmpty": "Още няма сървъри.",
   "fleetNotConnected": "Няма връзка",
-  "ipAclPlaceholder": "203.0.113.4 или 10.0.0.0/8"
+  "ipAclPlaceholder": "203.0.113.4 или 10.0.0.0/8",
+  "confirmRemoveIp": "Да се премахне ли {{ip}} от списъка?",
+  "adminPathsRemoveConfirm": "Да се премахне ли ограничението на админ пътищата за {{domain}}?",
+  "removeKeyConfirm": "Да се премахне ли ключът „{{comment}}“ от {{server}}? Който влиза с него, губи достъпа си."
 }

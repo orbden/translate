@@ -107,7 +107,6 @@
   "checkedFromTheServerEveryFew": "Проверява се от сървъра на всеки няколко минути; недостъпен значи, че портът не прие връзка за 3 секунди.",
   "noTcpChecksForThisServer": "Още няма TCP проверки за този сървър",
   "check": "Проверка {{label}}",
-  "deleteItsHistoryIsDeletedToo": "Изтриване (трие се и историята)",
   "uptimePerPeriod": "{{label}} - достъпност по периоди ({{rangeLabel}})",
   "label": "Етикет",
   "host": "Хост",
@@ -463,5 +462,8 @@
   "chartResponse": "Отговор",
   "connectedCount": "свързани: {{connected}}/{{total}}",
   "jailEnabled": "{{name}}: включено",
-  "jailDisabled": "{{name}}: изключено"
+  "jailDisabled": "{{name}}: изключено",
+  "swapRemoveConfirm": "Да се премахне ли swap файлът от този сървър?",
+  "serverToolRemoveConfirm": "Да се премахне ли {{name}} от този сървър?",
+  "deleteTcpCheckConfirm": "Да се изтрие ли TCP проверката „{{label}}“? Историята ѝ също се изтрива."
 }

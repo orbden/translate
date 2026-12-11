@@ -22,12 +22,12 @@
   "adminPathsRateWindow": "Within (minutes)",
   "adminPathsRemove": "Remove restriction",
   "adminPathsRemoved": "Restriction removed. Normal access is restored.",
-  "adminPathsSingleHint": "This server's Operations Engine supports one protection at a time. Update it to combine them or to add a request limit.",
+  "adminPathsSingleHint": "The engine on this server supports one protection at a time. Update it to combine them or to add a request limit.",
   "adminPathsStateNone": "Not restricted",
   "adminPathsStateRate": "Request limit: {{max}} per {{window}} min, then a {{ban}} min ban",
   "adminPathsStateRestricted": "Restricted",
   "adminPathsStateUnknown": "Unknown: the current setting could not be read from the server.",
-  "adminPathsUnsupported": "This server's Operations Engine cannot restrict admin paths yet. Update the engine first.",
+  "adminPathsUnsupported": "The engine on this server cannot restrict admin paths yet. Update the engine first.",
   "adminPathsUnsupportedKind": "No admin paths are known for this kind of site.",
   "adminPathsUseAllowlist": "Only these addresses may open them",
   "adminPathsUseAuth": "Ask for a password (Basic auth)",
@@ -184,5 +184,8 @@
   "fleetNever": "never",
   "fleetEmpty": "No servers yet.",
   "fleetNotConnected": "Not connected",
-  "ipAclPlaceholder": "203.0.113.4 or 10.0.0.0/8"
+  "ipAclPlaceholder": "203.0.113.4 or 10.0.0.0/8",
+  "confirmRemoveIp": "Remove {{ip}} from the list?",
+  "adminPathsRemoveConfirm": "Remove the admin path restriction for {{domain}}?",
+  "removeKeyConfirm": "Remove the key \"{{comment}}\" from {{server}}? Whoever signs in with it will be locked out."
 }

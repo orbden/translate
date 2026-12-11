@@ -153,7 +153,7 @@
   "removeVolumeThisIsIrreversible": "Да се премахне ли volume „{{name}}“? Действието е необратимо.",
   "removeAllUnusedVolumesThisCannot": "Да се премахнат ли всички неползвани volumes? Действието е необратимо.",
   "unusedVolumesPruned": "Неползваните volumes са изчистени",
-  "pinned": "{{label}} {{version}} (фиксирана)",
+  "pinned": "{{label}} {{version}} (версията на панела)",
   "webServerPhpRuntimeWithWorker": "Уеб сървър + PHP runtime с worker режим. Версията на PHP се избира за всеки сайт.",
   "mysqlCompatibleRelationalDatabase": "Релационна база данни, съвместима с MySQL",
   "advancedOpenSourceRelationalDatabase": "Усъвършенствана релационна база данни с отворен код",
