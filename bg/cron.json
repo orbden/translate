@@ -1,7 +1,5 @@
 {
-  "addJobBtn": "Добави задача",
   "addJobToggle": "+ Добави задача",
-  "command": "Команда",
   "comment": "Коментар",
   "executionHistory": "История на изпълненията",
   "failedLogs": "Системните логове не можаха да се прочетат.",
@@ -10,7 +8,6 @@
   "noRecentRuns": "Няма скорошни изпълнения в системните логове.",
   "noRecentRunsNote": "(journalctl / syslog може да нямат записи за тази команда)",
   "notConnected": "Свържете се със сървъра, за да управлявате cron задачите.",
-  "presetDailyAt2am": "Всеки ден в 2:00",
   "presetEvery15min": "На всеки 15 мин",
   "presetEvery5min": "На всеки 5 мин",
   "presetEveryHour": "Всеки час",
