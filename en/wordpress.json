@@ -120,12 +120,10 @@
   "toolsCleanupPaymentTransients": "Clean payment transients",
   "toolsCleanupPaymentTransientsDesc": "Removes cached transients left by Stripe, PayPal, and other payment gateways",
   "toolsHeadingWorkers": "FrankenPHP Workers",
-  "toolsWorkerDescBefore": "Worker mode keeps PHP loaded in RAM. After activating/deactivating a plugin or updating a theme, send ",
-  "toolsWorkerDescAfter": " for a graceful reload without downtime.",
   "toolsMsgWorkersReloaded": "Workers reloaded - new PHP files are now active.",
   "toolsBtnReloadWorkers": "Reload PHP Workers",
-  "toolsHeadingFpc": "Full-Page Cache (Souin)",
-  "toolsFpcDesc": "Sends a PURGE request to Caddy/Souin and removes the on-disk cache store. Use after deploying content changes that must be visible immediately.",
+  "toolsHeadingFpc": "Full-Page Cache",
+  "toolsFpcDesc": "Sends a PURGE request to Caddy and removes the on-disk cache store. Use after deploying content changes that must be visible immediately.",
   "toolsMsgFpcPurged": "Full-page cache purged.",
   "toolsBtnFlushFpc": "Flush Full-Page Cache",
   "toolsHeadingMaintenance": "Maintenance Mode",
@@ -404,5 +402,6 @@
   "securityChecksumUnknown": "Checksum result could not be verified.",
   "issuesFound": "{{number}} issue(s) found.",
   "smtpInvalidRecipient": "Enter a valid test recipient.",
-  "toolsConfirmRevisions": "Delete all stored post revisions? This cannot be undone."
+  "toolsConfirmRevisions": "Delete all stored post revisions? This cannot be undone.",
+  "toolsWorkerDesc": "Worker mode keeps PHP loaded in RAM. After activating or deactivating a plugin or updating a theme, restart the workers so the change loads, without downtime."
 }

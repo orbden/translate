@@ -99,7 +99,7 @@
   "mariaMigrateOption": "MariaDB {{version}}",
   "mariaMigrateBtn": "Мигрирай към друга версия на MariaDB",
   "mariaMigrateNoTargets": "Не се предлага друга версия на MariaDB.",
-  "mariaMigrateNoEngineOp": "Operations engine на този сървър още не може да мигрира версии на MariaDB. Първо обновете engine.",
+  "mariaMigrateNoEngineOp": "Engine на този сървър още не може да мигрира версии на MariaDB. Първо обновете engine.",
   "mariaMigrateConfirmTitle": "Мигриране към MariaDB {{version}}?",
   "mariaMigrateWarnDowntime": "Прекъсване: докато базите се копират, те са само за четене и сайтовете не могат да пишат в тях. Изберете спокоен момент.",
   "mariaMigrateWarnAll": "Всички бази и потребители на бази на този сървър се местят от MariaDB {{from}} към MariaDB {{to}}.",

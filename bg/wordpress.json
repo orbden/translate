@@ -120,12 +120,10 @@
   "toolsCleanupPaymentTransients": "Изчисти платежните transients",
   "toolsCleanupPaymentTransientsDesc": "Премахва кешираните transients от Stripe, PayPal и други разплащания",
   "toolsHeadingWorkers": "FrankenPHP workers",
-  "toolsWorkerDescBefore": "Worker режимът държи PHP зареден в RAM. След активиране/деактивиране на plugin или обновяване на тема изпратете",
-  "toolsWorkerDescAfter": " за плавно презареждане без прекъсване.",
   "toolsMsgWorkersReloaded": "Workers са презаредени - новите PHP файлове вече действат.",
   "toolsBtnReloadWorkers": "Презареди PHP workers",
-  "toolsHeadingFpc": "Кеш на цели страници (Souin)",
-  "toolsFpcDesc": "Изпраща PURGE заявка към Caddy/Souin и изтрива кеша на диска. Ползвайте след промени в съдържанието, които трябва да се видят веднага.",
+  "toolsHeadingFpc": "Кеш на цели страници",
+  "toolsFpcDesc": "Изпраща PURGE заявка към Caddy и изтрива кеша на диска. Ползвайте след промени в съдържанието, които трябва да се видят веднага.",
   "toolsMsgFpcPurged": "Кешът на страниците е изчистен.",
   "toolsBtnFlushFpc": "Изчисти кеша на страниците",
   "toolsHeadingMaintenance": "Режим на поддръжка",
@@ -404,5 +402,6 @@
   "securityChecksumUnknown": "Резултатът от контролните суми не можа да се провери.",
   "issuesFound": "Намерени проблеми: {{number}}.",
   "smtpInvalidRecipient": "Въведете валиден получател за теста.",
-  "toolsConfirmRevisions": "Да се изтрият ли всички запазени ревизии на публикации? Това не може да се отмени."
+  "toolsConfirmRevisions": "Да се изтрият ли всички запазени ревизии на публикации? Това не може да се отмени.",
+  "toolsWorkerDesc": "Worker режимът държи PHP зареден в RAM. След активиране или деактивиране на plugin или обновяване на тема презаредете workers, за да влезе промяната, без прекъсване."
 }
