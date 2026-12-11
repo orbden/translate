@@ -1704,5 +1704,17 @@
   "watchdogSeverity_Debug": "Дебъг",
   "confirmDeleteRedirect": "Да се изтрие ли пренасочването от {{from}}?",
   "confirmRemoveVariable": "Да се премахне ли променливата {{name}}?",
-  "agentsInstalledUnknown": "неизвестно дали е инсталиран"
+  "agentsInstalledUnknown": "неизвестно дали е инсталиран",
+  "diagWarn_drushUnavailable": "Drush не е наличен; диагностиката за Drupal е ограничена.",
+  "diagWarn_composerNotInstalled": "Composer не е наличен: управляваният Composer не е инсталиран на този сървър. Инсталирайте го от страницата „Инструменти“ на сървъра.",
+  "diagWarn_composerEngineUnsupported": "Composer не е наличен: Operations Engine на този сървър е твърде стар, за да управлява инструменти. Обновете engine, после инсталирайте Composer.",
+  "diagWarn_composerUpdates": "Проверката за обновявания с Composer не е налична или отне твърде дълго.",
+  "diagWarn_joomlaManifest": "Манифестът на ядрото на Joomla не можа да се прочете; няма данни за версията.",
+  "diagWarn_joomlaConfig": "configuration.php липсва, не се чете или в него няма разпознати настройки.",
+  "diagWarn_joomlaExtensionsCapped": "Показани са само първите {{shown}} манифеста на разширения.",
+  "diagWarn_joomlaNoExtensions": "Списъкът с разширения не е наличен.",
+  "diagWarn_joomlaExtensionState": "Състоянието на разширенията (включено/изключено) не се показва: то е в базата, а диагностиката само за четене не я пита.",
+  "diagWarn_wpSubfolder": "WordPress е открит в подпапка; действията пак използват корена на сайта.",
+  "diagWarn_conflictingCms": "Открити са противоречиви признаци за CMS; видът на приложението остава неизвестен.",
+  "diagWarn_conflictingFramework": "Открити са противоречиви признаци за framework; той остава неизвестен."
 }

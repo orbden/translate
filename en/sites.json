@@ -1704,5 +1704,17 @@
   "watchdogSeverity_Debug": "Debug",
   "confirmDeleteRedirect": "Delete the redirect from {{from}}?",
   "confirmRemoveVariable": "Remove the variable {{name}}?",
-  "agentsInstalledUnknown": "install state unknown"
+  "agentsInstalledUnknown": "install state unknown",
+  "diagWarn_drushUnavailable": "Drush is not available; Drupal-specific diagnostics are limited.",
+  "diagWarn_composerNotInstalled": "Composer is unavailable: the managed Composer is not installed on this server. Install it from the server's Tools page.",
+  "diagWarn_composerEngineUnsupported": "Composer is unavailable: the Operations Engine on this server is too old to manage tools. Update the engine, then install Composer.",
+  "diagWarn_composerUpdates": "Composer update discovery is unavailable or timed out.",
+  "diagWarn_joomlaManifest": "The Joomla core manifest could not be read; version details are unavailable.",
+  "diagWarn_joomlaConfig": "configuration.php is missing, unreadable or has no recognised settings.",
+  "diagWarn_joomlaExtensionsCapped": "Only the first {{shown}} extension manifests are listed.",
+  "diagWarn_joomlaNoExtensions": "The extension inventory is unavailable.",
+  "diagWarn_joomlaExtensionState": "Extension state (enabled/disabled) is not shown: it lives in the database, which read-only diagnostics do not query.",
+  "diagWarn_wpSubfolder": "WordPress was found in a subfolder; actions still use the site root.",
+  "diagWarn_conflictingCms": "Conflicting CMS signatures were found; application kind was left unknown.",
+  "diagWarn_conflictingFramework": "Conflicting project framework signatures were found; framework was left unknown."
 }

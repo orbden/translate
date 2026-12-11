@@ -85,7 +85,6 @@
   "error": "error",
   "settings": "Settings",
   "configureSshDefaultsAndConnectionBehaviour": "Configure SSH defaults and connection behaviour",
-  "saveChanges": "Save changes",
   "sshDefaults": "SSH Defaults",
   "preFilledValuesUsedWhenAdding": "Pre-filled values used when adding a new server",
   "defaultPort": "Default port",
@@ -175,5 +174,9 @@
   "secretConfigured": "•••••••• (configured)",
   "mcpNever": "never",
   "revokeAction": "Revoke",
-  "clearHistoryConfirm": "Clear the stored history of recurring issues for this server?"
+  "clearHistoryConfirm": "Clear the stored history of recurring issues for this server?",
+  "localLlmName": "Local HTTP LLM",
+  "localLlmNotice": "WCP sends the selected bundle only to the configured loopback endpoint on this computer.",
+  "cliToolNotice": "{{name}} runs on this computer, but may send the selected diagnostic data through the account configured in that tool.",
+  "cliVersionUnconfirmed": "Could not confirm the installed version supports the flags WCP uses - analysis may still work."
 }
