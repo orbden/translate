@@ -241,5 +241,6 @@
   "usedOfLimit": "{{used}} от {{limit}}",
   "pgCpu": "CPU: {{value}}",
   "slowLogOn": "ВКЛ.",
-  "slowLogOff": "ИЗКЛ."
+  "slowLogOff": "ИЗКЛ.",
+  "confirmClearSlowLog": "Да се изчисти ли журналът на бавните заявки на този сървър?"
 }

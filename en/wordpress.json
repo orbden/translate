@@ -403,5 +403,6 @@
   "size": "Size",
   "securityChecksumUnknown": "Checksum result could not be verified.",
   "issuesFound": "{{number}} issue(s) found.",
-  "smtpInvalidRecipient": "Enter a valid test recipient."
+  "smtpInvalidRecipient": "Enter a valid test recipient.",
+  "toolsConfirmRevisions": "Delete all stored post revisions? This cannot be undone."
 }

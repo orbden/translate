@@ -1701,5 +1701,7 @@
   "watchdogSeverity_Warning": "Предупреждение",
   "watchdogSeverity_Notice": "Бележка",
   "watchdogSeverity_Info": "Информация",
-  "watchdogSeverity_Debug": "Дебъг"
+  "watchdogSeverity_Debug": "Дебъг",
+  "confirmDeleteRedirect": "Да се изтрие ли пренасочването от {{from}}?",
+  "confirmRemoveVariable": "Да се премахне ли променливата {{name}}?"
 }

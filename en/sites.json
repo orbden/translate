@@ -1701,5 +1701,7 @@
   "watchdogSeverity_Warning": "Warning",
   "watchdogSeverity_Notice": "Notice",
   "watchdogSeverity_Info": "Info",
-  "watchdogSeverity_Debug": "Debug"
+  "watchdogSeverity_Debug": "Debug",
+  "confirmDeleteRedirect": "Delete the redirect from {{from}}?",
+  "confirmRemoveVariable": "Remove the variable {{name}}?"
 }
