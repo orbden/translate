@@ -258,5 +258,16 @@
   "whatResourceAlerts": "известията за ресурси",
   "whatErrorPages": "страниците за грешки",
   "whatHostname": "името на хоста",
-  "whatTimeZone": "часовата зона"
+  "whatTimeZone": "часовата зона",
+  "operationText_dispatching": "Заявката се изпраща",
+  "operationText_dbBackup": "Прави се бекъп на базата",
+  "operationText_dbRestore": "Прави се снимка на базата и тя се възстановява…",
+  "operationText_checking": "Проверява се изходът на сървъра",
+  "operationText_running": "Изпълнява се на сървъра",
+  "operationText_completed": "Завършена",
+  "operationText_failed": "Неуспешна",
+  "operationText_notDispatchedStep": "Неуспешна преди изпращане",
+  "operationText_recovery": "Нужно е възстановяване",
+  "operationText_notDispatched": "Заявката не е изпратена",
+  "operationText_remoteFailed": "Операцията на сървъра беше неуспешна; проверете резултата ѝ на сървъра"
 }
