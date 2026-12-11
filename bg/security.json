@@ -89,7 +89,6 @@
   "keysCount_one": "{{count}} ключ",
   "keysCount_other": "{{count}} ключа",
   "noAuthorizedKeys": "Няма разрешени ключове.",
-  "removeThisKey": "Премахни ключа",
   "pastePublicKeyToAddSsh": "Поставете публичен ключ (ssh-ed25519 AAAA… коментар)",
   "addKey": "Добави ключ",
   "managePublicKeys": "Управлявайте публичните ключове в <code>~/.ssh/authorized_keys</code> на всеки сървър.",

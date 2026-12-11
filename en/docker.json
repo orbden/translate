@@ -66,7 +66,6 @@
   "stackMariadbLineOptionDefault": "MariaDB {{version}} (default)",
   "stackMariadbLineHint": "The primary database of this server. The other version is not started. It cannot be changed after install, and no data is moved between versions.",
   "stackMariadbLineLocked": "This server's database runs on MariaDB {{version}}. The version cannot be changed and no data is moved between versions.",
-  "stackMariadbPinned": "MariaDB {{version}} (this server)",
   "cpus": "{{value}} CPUs",
   "publiclyExposedOn": "Publicly exposed on {{hostIp}}",
   "localOnly": "Local only ({{hostIp}})",

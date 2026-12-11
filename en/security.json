@@ -89,7 +89,6 @@
   "keysCount_one": "{{count}} key",
   "keysCount_other": "{{count}} keys",
   "noAuthorizedKeys": "No authorized keys.",
-  "removeThisKey": "Remove this key",
   "pastePublicKeyToAddSsh": "Paste public key to add (ssh-ed25519 AAAA… comment)",
   "addKey": "Add key",
   "managePublicKeys": "Manage public keys in <code>~/.ssh/authorized_keys</code> on each server.",

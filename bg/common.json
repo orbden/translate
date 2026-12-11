@@ -276,5 +276,6 @@
   "whatSmtpRelay": "SMTP релето",
   "whatAdminPaths": "ограничението на админ пътищата",
   "whatSmokePaths": "пътищата за проверка",
-  "whatMetricsSettings": "настройките за показатели"
+  "whatMetricsSettings": "настройките за показатели",
+  "smokeSummary": "Неработещи страници преди → след обновяването: {{runs}}"
 }
