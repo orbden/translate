@@ -72,6 +72,5 @@
   "from": "From",
   "entries": "{{total}} entries",
   "noCommandsRecordedYet": "No commands recorded yet.",
-  "noEntriesMatchTheCurrentFilters": "No entries match the current filters.",
   "to": "To"
 }

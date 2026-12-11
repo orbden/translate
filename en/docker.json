@@ -22,7 +22,6 @@
   "envNoEnvFiles": "No .env files",
   "envNoStacks": "No Compose stacks found.",
   "envSaveChanges": "Save changes",
-  "envSelectFile": "Select a file to edit",
   "envStacks": "Stacks",
   "imagePrune": "Prune Dangling",
   "imagePullCard": "Pull Image",

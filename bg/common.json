@@ -462,5 +462,15 @@
   "updateEllipsis": "Обнови…",
   "checkingLower": "проверка…",
   "updatesAvailableCount_one": "{{count}} налично обновление",
-  "updatesAvailableCount_other": "{{count}} налични обновления"
+  "updatesAvailableCount_other": "{{count}} налични обновления",
+  "couldNotReachServer": "сървърът не е достъпен",
+  "postgresqlIsNotRunningItIs": "PostgreSQL {{majorLine}} не работи; първо ще бъде стартиран.",
+  "whetherPostgresqlIsRunningCouldNot": "Не можа да се прочете дали PostgreSQL {{majorLine}} работи; ще бъде стартиран, ако е нужно.",
+  "theVersionCannotBeChangedLater": "Версията не може да се смени по-късно: данни не се мигрират между версии.",
+  "usageCouldNotBeRead": "Използването не можа да се прочете.",
+  "selectFileToEdit": "Изберете файл за редактиране",
+  "noEntriesMatchTheCurrentFilters": "Няма записи, отговарящи на филтрите.",
+  "cloneHintRootDb": "Root: /var/www/{{domain}} · DB: {{dbName}}",
+  "cloneSafetyTitle": "Обезопасяване на копието",
+  "cloneSafetyDesc": "Прилага се само върху копието, никога върху оригинала. Включено по подразбиране за staging и разработка."
 }

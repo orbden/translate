@@ -12,7 +12,6 @@
   "phpMyAdminInstall": "Инсталирай phpMyAdmin",
   "phpMyAdminDomain": "Домейн за phpMyAdmin",
   "phpMyAdminDomainPlaceholder": "phpmyadmin.example.com",
-  "phpMyAdminAuthPasswordPlaceholder": "Basic Auth парола (поне 12 знака)",
   "phpMyAdminLegacy": "Стара инсталация само на loopback. Премахнете я и я инсталирайте отново, за да има HTTPS и Basic Auth.",
   "phpMyAdminInstalled": "phpMyAdmin е инсталиран зад HTTPS и Basic Auth.",
   "phpMyAdminStarted": "phpMyAdmin е стартиран.",
@@ -27,7 +26,6 @@
   "adminerDomain": "Домейн за Adminer",
   "adminerDomainPlaceholder": "adminer.example.com",
   "adminerDatabaseType": "Тип база по подразбиране",
-  "adminerAuthPasswordPlaceholder": "Basic Auth парола (поне 12 знака)",
   "adminerInstall": "Инсталирай Adminer",
   "adminerInstalled": "Adminer е инсталиран зад HTTPS и Basic Auth.",
   "adminerRemoved": "Adminer е премахнат.",
@@ -113,9 +111,6 @@
   "grantsProxy": "proxy",
   "grantsUnrecognised": "непознато право",
   "newDatabase": "Нова база данни",
-  "postgresqlIsNotRunningItIs": "PostgreSQL {{majorLine}} не работи; първо ще бъде стартиран.",
-  "whetherPostgresqlIsRunningCouldNot": "Не можа да се прочете дали PostgreSQL {{majorLine}} работи; ще бъде стартиран, ако е нужно.",
-  "theVersionCannotBeChangedLater": "Версията не може да се смени по-късно: данни не се мигрират между версии.",
   "databaseUsers": "Потребители на бази данни",
   "newUser": "+ Нов потребител",
   "grantAccessToDatabase": "Дай достъп до база данни",
@@ -196,7 +191,6 @@
   "pgLineStopRefused": "Тази версия не беше спряна: съдържа собствени бази: {{databases}} и таблици: {{tables}}. Първо ги изтрийте.",
   "pgLinesUnknown": "Състоянието на версиите на PostgreSQL е неизвестно.",
   "pgLinesTitle": "Версии на PostgreSQL",
-  "pgLineStatsUnknown": "Използването не можа да се прочете.",
   "pgLineHealthy": "Здрава (потвърдено при старта)",
   "pgLineRunning": "Работи; здравето е неизвестно",
   "pgLineReportedHealthy": "Работи; здрава",
@@ -212,5 +206,6 @@
   "slowLogOn": "ВКЛ.",
   "slowLogOff": "ИЗКЛ.",
   "confirmClearSlowLog": "Да се изчисти ли журналът на бавните заявки на този сървър?",
-  "noDatabaseUsers": "Няма потребители на бази данни."
+  "noDatabaseUsers": "Няма потребители на бази данни.",
+  "basicAuthPasswordPlaceholder": "Basic Auth парола (поне 12 знака)"
 }

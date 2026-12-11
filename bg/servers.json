@@ -175,7 +175,6 @@
   "rebootServer": "Рестартирай сървъра",
   "bulkSummary": "{{ok}} успешни · {{failed}} неуспешни",
   "isBackOnline": "{{name}} отново е онлайн.",
-  "couldNotReachServer": "сървърът не е достъпен",
   "deployFailedFallback": "поставянето се провали",
   "invalidFormat": "Невалиден формат",
   "importFailedFallback": "импортът се провали",

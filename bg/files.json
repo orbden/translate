@@ -6,7 +6,6 @@
   "outsideConfigDirs": "⚠ извън обичайните конфигурационни папки",
   "parentDirTitle": "Горна папка",
   "renameTitle": "Преименуване",
-  "selectFile": "Изберете файл за редактиране",
   "toggleBrowserTitle": "Показване/скриване на файловете",
   "uploadFileTitle": "Качване на файл",
   "delete": "Да се изтрие ли {{label}} „{{name}}“?",

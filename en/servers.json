@@ -175,7 +175,6 @@
   "rebootServer": "Reboot server",
   "bulkSummary": "{{ok}} ok · {{failed}} failed",
   "isBackOnline": "{{name}} is back online.",
-  "couldNotReachServer": "could not reach server",
   "deployFailedFallback": "deploy failed",
   "invalidFormat": "Invalid format",
   "importFailedFallback": "import failed",

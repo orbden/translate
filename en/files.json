@@ -6,7 +6,6 @@
   "outsideConfigDirs": "⚠ outside typical config directories",
   "parentDirTitle": "Parent directory",
   "renameTitle": "Rename",
-  "selectFile": "Select a file to edit",
   "toggleBrowserTitle": "Toggle file browser",
   "uploadFileTitle": "Upload file",
   "delete": "Delete {{label}} \"{{name}}\"?",

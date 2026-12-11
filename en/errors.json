@@ -134,7 +134,6 @@
   "restoreFailed": "Restoring the database failed, so its current state may be partial. The state before it is saved at {{path}}. ({{detail}})",
   "providerRemoteNameRule": "The remote name is not valid: 1-64 letters, digits, '-' or '_', not starting with '-'.",
   "bucketNameRule": "The bucket name is not valid: 1-63 letters, digits, '-', '_' or '.'.",
-  "providerFieldType": "{{field}} must be text.",
   "savedNotRead": "It was saved, but could not be read back. Refresh the list.",
   "provisionDbRolledBack": "Creating the database failed, and what had been created was removed. {{cause}}",
   "provisionDbRollbackFailed": "Creating the database failed and removing what had been created also failed, so some of it may remain. Check the databases and users before trying again. {{cause}} ({{detail}})",

@@ -18,7 +18,6 @@
   "filterByUri": "Filter by URI…",
   "clearFilters": "Clear filters",
   "noLogEntriesYetRequestsWill": "No log entries yet - requests will appear here once traffic arrives.",
-  "noEntriesMatchTheCurrentFilters": "No entries match the current filters.",
   "method": "Method",
   "dur": "Dur.",
   "errorFetchingLogs": "Error fetching logs: {{value}}",

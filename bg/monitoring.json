@@ -342,7 +342,6 @@
   "imageReason_imageUnreadable": "image не можа да се провери",
   "imageReason_notManagedImage": "това не е image, който панелът инсталира",
   "imageReason_differentLine": "друга minor или major линия",
-  "usageCouldNotBeRead": "Използването не можа да се прочете.",
   "patchAvailableSameMinor": "Наличен е пач {{version}} в същата minor версия.",
   "versionOtherLine": "Версия {{version}} е от друга minor или major линия. Не се инсталира като пач.",
   "newerImageCatalog": "На {{published}} е публикуван по-нов каталог с images (това приложение има {{current}}). Ако можете, обновете приложението, а после containers по-долу. Вижте <repo>хранилището images</repo> и <docs>документацията</docs>.",

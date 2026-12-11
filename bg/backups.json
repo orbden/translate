@@ -235,7 +235,6 @@
   "uploadSqlFiles": "Качете файлове <mono>.sql</mono> или <mono>.sql.gz</mono> на сървъра и ги възстановете в която и да е база данни.",
   "targetDatabaseName": "име на целевата база",
   "couldNotDisconnect": "прекъсването на връзката не успя",
-  "couldNotReachServer": "сървърът не е достъпен",
   "failedToCheckRestoreStatus": "Състоянието на възстановяването не можа да се провери",
   "failedToCheckBackupStatus": "Състоянието на копието не можа да се провери",
   "restoreRemoteBackupIntoDatabase": "Да се възстанови ли отдалеченото копие „{{file}}“ в {{dbType}} базата „{{database}}“, ползвана от {{domain}}?\n\nСъществуващите данни ще бъдат презаписани. Първо ще се направи локално защитно копие.\n\n{{confirmation}}",

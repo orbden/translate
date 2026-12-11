@@ -12,7 +12,6 @@
   "phpMyAdminInstall": "Install phpMyAdmin",
   "phpMyAdminDomain": "phpMyAdmin domain",
   "phpMyAdminDomainPlaceholder": "phpmyadmin.example.com",
-  "phpMyAdminAuthPasswordPlaceholder": "Basic Auth password (12+ characters)",
   "phpMyAdminLegacy": "Legacy loopback installation. Remove and reinstall it to enable HTTPS and Basic Auth.",
   "phpMyAdminInstalled": "phpMyAdmin installed behind HTTPS and Basic Auth.",
   "phpMyAdminStarted": "phpMyAdmin started.",
@@ -27,7 +26,6 @@
   "adminerDomain": "Adminer domain",
   "adminerDomainPlaceholder": "adminer.example.com",
   "adminerDatabaseType": "Default database type",
-  "adminerAuthPasswordPlaceholder": "Basic Auth password (12+ characters)",
   "adminerInstall": "Install Adminer",
   "adminerInstalled": "Adminer installed behind HTTPS and Basic Auth.",
   "adminerRemoved": "Adminer removed.",
@@ -113,9 +111,6 @@
   "grantsProxy": "proxy",
   "grantsUnrecognised": "unrecognised grant",
   "newDatabase": "New Database",
-  "postgresqlIsNotRunningItIs": "PostgreSQL {{majorLine}} is not running; it is started first. ",
-  "whetherPostgresqlIsRunningCouldNot": "Whether PostgreSQL {{majorLine}} is running could not be read; it is started if needed. ",
-  "theVersionCannotBeChangedLater": "The version cannot be changed later: no data is migrated between versions.",
   "databaseUsers": "Database Users",
   "newUser": "+ New User",
   "grantAccessToDatabase": "Grant access to database",
@@ -196,7 +191,6 @@
   "pgLineStopRefused": "This version was not stopped: it holds {{databases}} database(s) and {{tables}} table(s) of its own. Drop them first.",
   "pgLinesUnknown": "The status of the PostgreSQL versions is unknown.",
   "pgLinesTitle": "PostgreSQL versions",
-  "pgLineStatsUnknown": "Usage could not be read.",
   "pgLineHealthy": "Healthy (confirmed at start)",
   "pgLineRunning": "Running; health unknown",
   "pgLineReportedHealthy": "Running; healthy",
@@ -212,5 +206,6 @@
   "slowLogOn": "ON",
   "slowLogOff": "OFF",
   "confirmClearSlowLog": "Clear the slow query log of this server?",
-  "noDatabaseUsers": "No database users."
+  "noDatabaseUsers": "No database users.",
+  "basicAuthPasswordPlaceholder": "Basic Auth password (12+ characters)"
 }
