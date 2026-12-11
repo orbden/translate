@@ -269,5 +269,12 @@
   "operationText_notDispatchedStep": "Failed before dispatch",
   "operationText_recovery": "Recovery required",
   "operationText_notDispatched": "The request was not dispatched",
-  "operationText_remoteFailed": "The remote operation failed; inspect its server-side result"
+  "operationText_remoteFailed": "The remote operation failed; inspect its server-side result",
+  "unsavedChanges": "Unsaved changes",
+  "whatDatabaseAssociation": "database association",
+  "whatSlowQueryThreshold": "slow query threshold",
+  "whatSmtpRelay": "SMTP relay",
+  "whatAdminPaths": "admin path restriction",
+  "whatSmokePaths": "smoke check paths",
+  "whatMetricsSettings": "metrics settings"
 }

@@ -64,7 +64,6 @@
   "triggerWarningWhenRamUsageExceeds": "Предупреждение, когато RAM го надхвърли",
   "diskAlertThreshold": "Праг за диска",
   "triggerWarningWhenDiskUsageExceeds": "Предупреждение, когато дискът го надхвърли",
-  "saveMetricsSettings": "Запази настройките за показатели",
   "noServersConfigured": "Няма настроени сървъри",
   "avgCpu": "Среден CPU",
   "ramUsed": "Заета RAM",

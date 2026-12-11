@@ -269,5 +269,12 @@
   "operationText_notDispatchedStep": "Неуспешна преди изпращане",
   "operationText_recovery": "Нужно е възстановяване",
   "operationText_notDispatched": "Заявката не е изпратена",
-  "operationText_remoteFailed": "Операцията на сървъра беше неуспешна; проверете резултата ѝ на сървъра"
+  "operationText_remoteFailed": "Операцията на сървъра беше неуспешна; проверете резултата ѝ на сървъра",
+  "unsavedChanges": "Има незаписани промени",
+  "whatDatabaseAssociation": "връзката с базата данни",
+  "whatSlowQueryThreshold": "прага за бавни заявки",
+  "whatSmtpRelay": "SMTP релето",
+  "whatAdminPaths": "ограничението на админ пътищата",
+  "whatSmokePaths": "пътищата за проверка",
+  "whatMetricsSettings": "настройките за показатели"
 }
