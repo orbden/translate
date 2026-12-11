@@ -186,5 +186,6 @@
   "fleetNotConnected": "Not connected",
   "ipAclPlaceholder": "203.0.113.4 or 10.0.0.0/8",
   "confirmRemoveIp": "Remove {{ip}} from the list?",
-  "adminPathsRemoveConfirm": "Remove the admin path restriction for {{domain}}?"
+  "adminPathsRemoveConfirm": "Remove the admin path restriction for {{domain}}?",
+  "removeKeyConfirm": "Remove the key \"{{comment}}\" from {{server}}? Whoever signs in with it will be locked out."
 }

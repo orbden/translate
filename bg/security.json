@@ -186,5 +186,6 @@
   "fleetNotConnected": "Няма връзка",
   "ipAclPlaceholder": "203.0.113.4 или 10.0.0.0/8",
   "confirmRemoveIp": "Да се премахне ли {{ip}} от списъка?",
-  "adminPathsRemoveConfirm": "Да се премахне ли ограничението на админ пътищата за {{domain}}?"
+  "adminPathsRemoveConfirm": "Да се премахне ли ограничението на админ пътищата за {{domain}}?",
+  "removeKeyConfirm": "Да се премахне ли ключът „{{comment}}“ от {{server}}? Който влиза с него, губи достъпа си."
 }

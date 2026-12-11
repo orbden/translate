@@ -1703,5 +1703,6 @@
   "watchdogSeverity_Info": "Информация",
   "watchdogSeverity_Debug": "Дебъг",
   "confirmDeleteRedirect": "Да се изтрие ли пренасочването от {{from}}?",
-  "confirmRemoveVariable": "Да се премахне ли променливата {{name}}?"
+  "confirmRemoveVariable": "Да се премахне ли променливата {{name}}?",
+  "agentsInstalledUnknown": "неизвестно дали е инсталиран"
 }

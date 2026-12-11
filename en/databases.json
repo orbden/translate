@@ -242,5 +242,6 @@
   "pgCpu": "CPU: {{value}}",
   "slowLogOn": "ON",
   "slowLogOff": "OFF",
-  "confirmClearSlowLog": "Clear the slow query log of this server?"
+  "confirmClearSlowLog": "Clear the slow query log of this server?",
+  "noDatabaseUsers": "No database users."
 }

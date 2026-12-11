@@ -107,7 +107,6 @@
   "checkedFromTheServerEveryFew": "Checked from the server every few minutes; unreachable means the port did not accept a connection within 3 seconds.",
   "noTcpChecksForThisServer": "No TCP checks for this server yet",
   "check": "Check {{label}}",
-  "deleteItsHistoryIsDeletedToo": "Delete (its history is deleted too)",
   "uptimePerPeriod": "{{label}} - uptime per period ({{rangeLabel}})",
   "label": "Label",
   "host": "Host",
@@ -463,5 +462,8 @@
   "chartResponse": "Response",
   "connectedCount": "{{connected}}/{{total}} connected",
   "jailEnabled": "{{name}} enabled",
-  "jailDisabled": "{{name}} disabled"
+  "jailDisabled": "{{name}} disabled",
+  "swapRemoveConfirm": "Remove the swap file from this server?",
+  "serverToolRemoveConfirm": "Remove {{name}} from this server?",
+  "deleteTcpCheckConfirm": "Delete the TCP check \"{{label}}\"? Its history is deleted too."
 }

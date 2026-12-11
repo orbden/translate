@@ -1703,5 +1703,6 @@
   "watchdogSeverity_Info": "Info",
   "watchdogSeverity_Debug": "Debug",
   "confirmDeleteRedirect": "Delete the redirect from {{from}}?",
-  "confirmRemoveVariable": "Remove the variable {{name}}?"
+  "confirmRemoveVariable": "Remove the variable {{name}}?",
+  "agentsInstalledUnknown": "install state unknown"
 }

@@ -242,5 +242,6 @@
   "pgCpu": "CPU: {{value}}",
   "slowLogOn": "ВКЛ.",
   "slowLogOff": "ИЗКЛ.",
-  "confirmClearSlowLog": "Да се изчисти ли журналът на бавните заявки на този сървър?"
+  "confirmClearSlowLog": "Да се изчисти ли журналът на бавните заявки на този сървър?",
+  "noDatabaseUsers": "Няма потребители на бази данни."
 }
