@@ -32,7 +32,6 @@
   "retry": "Опитай пак",
   "running": "работи",
   "save": "Запазване",
-  "saveAndApply": "Запази и приложи",
   "saved": "Запазено",
   "saving": "Запазване…",
   "scan": "Сканиране",
@@ -252,5 +251,12 @@
   "enterAValidHttpUrl": "Въведете валиден HTTP или HTTPS адрес.",
   "enterAValidCron": "Въведете валиден cron график с пет полета или поддържано съкращение с @.",
   "enterAValidDomain": "Въведете валидно име на домейн.",
-  "enterAnAbsolutePath": "Въведете абсолютен път без нови редове."
+  "enterAnAbsolutePath": "Въведете абсолютен път без нови редове.",
+  "whatSettings": "настройките",
+  "whatSettingsOf": "настройките на {{name}}",
+  "whatAutoUpdateSettings": "настройките за автоматични обновявания",
+  "whatResourceAlerts": "известията за ресурси",
+  "whatErrorPages": "страниците за грешки",
+  "whatHostname": "името на хоста",
+  "whatTimeZone": "часовата зона"
 }

@@ -287,5 +287,7 @@
   "tabDescStack": "The services that run the sites: web server, PHP and databases.",
   "tabDescVolumes": "The Docker volumes where containers keep their data.",
   "tabDescChanges": "Who changed what on this server.",
-  "supportedReleases": "Debian 12/13 or Ubuntu 22.04/24.04 (amd64/arm64)"
+  "supportedReleases": "Debian 12/13 or Ubuntu 22.04/24.04 (amd64/arm64)",
+  "noticesAttention_one": "{{count}} needs attention",
+  "noticesAttention_other": "{{count}} need attention"
 }

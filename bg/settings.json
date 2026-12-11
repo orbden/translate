@@ -85,7 +85,6 @@
   "error": "грешка",
   "settings": "Настройки",
   "configureSshDefaultsAndConnectionBehaviour": "SSH стойности по подразбиране и поведение на връзката",
-  "saveChanges": "Запази промените",
   "sshDefaults": "SSH по подразбиране",
   "preFilledValuesUsedWhenAdding": "Попълват се предварително при добавяне на нов сървър",
   "defaultPort": "Порт по подразбиране",

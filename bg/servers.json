@@ -287,5 +287,7 @@
   "tabDescStack": "Услугите, с които работят сайтовете: уеб сървър, PHP и бази данни.",
   "tabDescVolumes": "Docker volumes, в които контейнерите пазят данните си.",
   "tabDescChanges": "Кой какво е променил на този сървър.",
-  "supportedReleases": "Debian 12/13 или Ubuntu 22.04/24.04 (amd64/arm64)"
+  "supportedReleases": "Debian 12/13 или Ubuntu 22.04/24.04 (amd64/arm64)",
+  "noticesAttention_one": "{{count}} изисква внимание",
+  "noticesAttention_other": "{{count}} изискват внимание"
 }

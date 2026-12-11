@@ -85,7 +85,6 @@
   "error": "error",
   "settings": "Settings",
   "configureSshDefaultsAndConnectionBehaviour": "Configure SSH defaults and connection behaviour",
-  "saveChanges": "Save changes",
   "sshDefaults": "SSH Defaults",
   "preFilledValuesUsedWhenAdding": "Pre-filled values used when adding a new server",
   "defaultPort": "Default port",

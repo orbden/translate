@@ -32,7 +32,6 @@
   "retry": "Retry",
   "running": "running",
   "save": "Save",
-  "saveAndApply": "Save & Apply",
   "saved": "Saved",
   "saving": "Saving…",
   "scan": "Scan",
@@ -252,5 +251,12 @@
   "enterAValidHttpUrl": "Enter a valid HTTP or HTTPS URL.",
   "enterAValidCron": "Enter a valid five-field cron schedule or supported @ shortcut.",
   "enterAValidDomain": "Enter a valid domain name.",
-  "enterAnAbsolutePath": "Enter an absolute path without line breaks."
+  "enterAnAbsolutePath": "Enter an absolute path without line breaks.",
+  "whatSettings": "settings",
+  "whatSettingsOf": "{{name}} settings",
+  "whatAutoUpdateSettings": "auto-update settings",
+  "whatResourceAlerts": "resource alerts",
+  "whatErrorPages": "error pages",
+  "whatHostname": "hostname",
+  "whatTimeZone": "time zone"
 }
