@@ -276,5 +276,8 @@
   "restoredFileInto": "Restored {{file}} → {{db}}",
   "retentionDays_one": "{{count}} day",
   "retentionDays_other": "{{count}} days",
-  "allDatabasesPlaceholder": "* (all)"
+  "allDatabasesPlaceholder": "* (all)",
+  "googleDisconnect_revoked": "Access revoked at Google and the token was removed.",
+  "googleDisconnect_alreadyInvalid": "The token was already invalid at Google; it was removed locally.",
+  "googleDisconnect_failed": "The token was removed from the panel, but Google could not be told to revoke it ({{reason}}). Remove the app under https://myaccount.google.com/permissions to be sure."
 }

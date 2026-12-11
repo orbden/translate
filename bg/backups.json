@@ -276,5 +276,8 @@
   "restoredFileInto": "{{file}} е възстановен → {{db}}",
   "retentionDays_one": "{{count}} ден",
   "retentionDays_other": "{{count}} дни",
-  "allDatabasesPlaceholder": "* (всички)"
+  "allDatabasesPlaceholder": "* (всички)",
+  "googleDisconnect_revoked": "Достъпът е отнет в Google и токенът е премахнат.",
+  "googleDisconnect_alreadyInvalid": "Токенът вече беше невалиден в Google; премахнат е локално.",
+  "googleDisconnect_failed": "Токенът е премахнат от панела, но Google не можа да бъде уведомен да го отнеме ({{reason}}). За сигурност премахнете приложението от https://myaccount.google.com/permissions."
 }

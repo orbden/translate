@@ -573,5 +573,11 @@
   "nodeBlockerNoGoImage": "В каталога няма Go image.",
   "notCompiledApp": "Проектът не се разпознава като Go или Rust приложение: трябва go.mod или Cargo.toml без laravel-rust.",
   "compiledKindDiffers": "Проектът не е от вида приложение, който запазените настройки назовават.",
-  "goPackageRule": "Go пакетът е относителен път като . или ./cmd/web (букви, цифри, '_', '.', '-', '/'; без '..')."
+  "goPackageRule": "Go пакетът е относителен път като . или ./cmd/web (букви, цифри, '_', '.', '-', '/'; без '..').",
+  "deleteWarnEnrolment": "Сайтът е изтрит, но настройката му за git deploy не е премахната: {{cause}}",
+  "deleteWarnFiles": "Сайтът е изтрит, но {{path}} не е премахнат: {{cause}}",
+  "deleteWarnReadonlyUser": "Сайтът е изтрит, но потребителят само за четене на базата {{database}} не е премахнат: {{cause}}",
+  "deleteWarnDbUser": "Сайтът е изтрит, но потребителят на базата {{user}} не е премахнат: {{cause}}",
+  "deleteWarnDatabase": "Сайтът е изтрит, но базата {{database}} не е премахната: {{cause}}",
+  "installWarnPhpSettings": "Приложението е инсталирано, но PHP настройките му (лимити за качване, буфериране на изхода) не са приложени: {{cause}}"
 }

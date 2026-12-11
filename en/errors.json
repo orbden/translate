@@ -573,5 +573,11 @@
   "nodeBlockerNoGoImage": "The catalog has no Go image.",
   "notCompiledApp": "The project is not recognised as a Go or Rust application: it needs a go.mod, or a Cargo.toml without laravel-rust.",
   "compiledKindDiffers": "The project is not the kind of application the saved settings name.",
-  "goPackageRule": "The Go package is a relative path such as . or ./cmd/web (letters, digits, '_', '.', '-', '/'; no '..')."
+  "goPackageRule": "The Go package is a relative path such as . or ./cmd/web (letters, digits, '_', '.', '-', '/'; no '..').",
+  "deleteWarnEnrolment": "The site was deleted, but its git deploy setup was not removed: {{cause}}",
+  "deleteWarnFiles": "The site was deleted, but {{path}} was not removed: {{cause}}",
+  "deleteWarnReadonlyUser": "The site was deleted, but the read-only user of database {{database}} was not removed: {{cause}}",
+  "deleteWarnDbUser": "The site was deleted, but database user {{user}} was not removed: {{cause}}",
+  "deleteWarnDatabase": "The site was deleted, but database {{database}} was not removed: {{cause}}",
+  "installWarnPhpSettings": "The application is installed, but its PHP settings (upload limits, output buffering) were not applied: {{cause}}"
 }
