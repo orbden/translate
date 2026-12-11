@@ -75,5 +75,6 @@
   "cloudflareApiToken": "Cloudflare API токен",
   "deleteDnsRecord": "Да се изтрие ли DNS записът „{{name}}“ ({{type}})?",
   "deleteFirewallRule": "Да се изтрие ли правилото на защитната стена „{{description}}“?",
-  "purgeTheEntireZoneCacheThis": "Да се изчисти ли кешът на цялата зона? Това временно ще натовари повече origin сървъра."
+  "purgeTheEntireZoneCacheThis": "Да се изчисти ли кешът на цялата зона? Това временно ще натовари повече origin сървъра.",
+  "setupClearConfirm": "Да се махнат ли запазените Cloudflare токен и зона за този сървър?"
 }

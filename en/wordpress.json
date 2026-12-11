@@ -403,5 +403,6 @@
   "issuesFound": "{{number}} issue(s) found.",
   "smtpInvalidRecipient": "Enter a valid test recipient.",
   "toolsConfirmRevisions": "Delete all stored post revisions? This cannot be undone.",
-  "toolsWorkerDesc": "Worker mode keeps PHP loaded in RAM. After activating or deactivating a plugin or updating a theme, restart the workers so the change loads, without downtime."
+  "toolsWorkerDesc": "Worker mode keeps PHP loaded in RAM. After activating or deactivating a plugin or updating a theme, restart the workers so the change loads, without downtime.",
+  "toolsMsgReplaceNoCurrentUrl": "The current URL could not be read, so nothing was changed. Refresh, or turn off the search and replace."
 }
