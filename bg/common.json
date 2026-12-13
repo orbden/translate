@@ -472,5 +472,9 @@
   "noEntriesMatchTheCurrentFilters": "Няма записи, отговарящи на филтрите.",
   "cloneHintRootDb": "Root: /var/www/{{domain}} · DB: {{dbName}}",
   "cloneSafetyTitle": "Обезопасяване на копието",
-  "cloneSafetyDesc": "Прилага се само върху копието, никога върху оригинала. Включено по подразбиране за staging и разработка."
+  "cloneSafetyDesc": "Прилага се само върху копието, никога върху оригинала. Включено по подразбиране за staging и разработка.",
+  "leaveWithoutSavingTitle": "Напускане без запис?",
+  "leaveWithoutSavingBody": "На тази страница има незаписани промени. Ако излезете сега, те ще се загубят.",
+  "leaveWithoutSaving": "Напусни без запис",
+  "stayOnPage": "Остани на страницата"
 }

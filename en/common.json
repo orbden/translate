@@ -472,5 +472,9 @@
   "noEntriesMatchTheCurrentFilters": "No entries match the current filters.",
   "cloneHintRootDb": "Root: /var/www/{{domain}} · DB: {{dbName}}",
   "cloneSafetyTitle": "Make the copy safe",
-  "cloneSafetyDesc": "Applied to the copy only, never to the original. On by default for staging and development."
+  "cloneSafetyDesc": "Applied to the copy only, never to the original. On by default for staging and development.",
+  "leaveWithoutSavingTitle": "Leave without saving?",
+  "leaveWithoutSavingBody": "This page has changes that are not saved. If you leave now, they are lost.",
+  "leaveWithoutSaving": "Leave without saving",
+  "stayOnPage": "Stay on this page"
 }
