@@ -32,9 +32,5 @@
   "reasonSslExpiring": "SSL сертификат изтича скоро (-{{penalty}})",
   "reasonServicesDown": "Docker услуга не работи (-{{penalty}})",
   "unreadSources": "Непрочетено: {{sources}}",
-  "sourceCpu": "Процесор",
-  "sourceRam": "RAM",
-  "sourceDisk": "Диск",
-  "sourceSsl": "SSL",
   "sourceServices": "Услуги"
 }

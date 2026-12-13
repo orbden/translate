@@ -32,9 +32,5 @@
   "reasonSslExpiring": "SSL certificate expiring soon (-{{penalty}})",
   "reasonServicesDown": "A Docker service is not running (-{{penalty}})",
   "unreadSources": "Not read: {{sources}}",
-  "sourceCpu": "CPU",
-  "sourceRam": "RAM",
-  "sourceDisk": "Disk",
-  "sourceSsl": "SSL",
   "sourceServices": "Services"
 }
