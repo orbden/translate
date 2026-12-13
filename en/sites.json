@@ -1103,7 +1103,7 @@
   "removeAgentAndItsCronJob": "Remove agent \"{{name}}\" and its cron job?",
   "fromTheAgentsRepository": "From the agents repository",
   "loadingTheRegistry": "Loading the registry…",
-  "theRegistryHasNoAgentsYet": "The registry has no agents yet.",
+  "theRegistryHasNoAgentsYet": "The latest release of the agents repository lists no agents. Agents are small scripts that run on a server on a schedule and report what they find.",
   "reviewV": "Review {{name}} v{{version}}",
   "approveThisExactScriptAndInstall": "Approve this exact script and install",
   "thisScriptWillRunAsRoot": "This script will run as root on the server. SHA-256:",
@@ -1227,7 +1227,7 @@
   "tcpChecks": "TCP Checks",
   "bruteForce": "Brute-force",
   "loadingAgents": "Loading agents…",
-  "noBundledAgentsFound": "No bundled agents found.",
+  "noBundledAgentsFound": "This version of the panel has no bundled agents. Agents are small scripts that run on a server on a schedule and report what they find.",
   "thisActionOnlySupportsMariadbDatabase": "This action only supports MariaDB database deletion.",
   "nameMustStartWithALetter": "Name must start with a letter/underscore and contain only letters, numbers, underscores",
   "aVariableWithThisNameAlready": "A variable with this name already exists",
@@ -1466,5 +1466,7 @@
   "dataInsideSiteRoot": "Inside the site root.",
   "cloneInfoExisting": "If the staging site does not exist yet it is created with the same PHP runtime as the source. An existing staging site has its files and database replaced.",
   "cacheClearWarmupWarn": "Requests may be slower while caches warm up again.",
-  "allNoSitesYet": "No sites yet. A site is a website this panel hosts on one of your servers."
+  "allNoSitesYet": "No sites yet. A site is a website this panel hosts on one of your servers.",
+  "agentsRegistryUnreachable": "The agents repository could not be read, so which agents it offers is unknown. Agents are small scripts that run on a server on a schedule; check this computer's internet connection and try again.",
+  "agentsBundledReadFailed": "The bundled agents could not be read from the server, so which of them are installed is unknown."
 }
