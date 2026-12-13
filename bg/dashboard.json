@@ -28,5 +28,13 @@
   "subtitle": "Преглед на всички свързани сървъри",
   "unknown": "Неизвестно",
   "statsUnavailableRetry": "Няма статистика - опитай пак",
-  "ctr": "Контейнери: {{containersRunning}} работят, {{containersStopped}} спрени"
+  "ctr": "Контейнери: {{containersRunning}} работят, {{containersStopped}} спрени",
+  "reasonSslExpiring": "SSL сертификат изтича скоро (-{{penalty}})",
+  "reasonServicesDown": "Docker услуга не работи (-{{penalty}})",
+  "unreadSources": "Непрочетено: {{sources}}",
+  "sourceCpu": "Процесор",
+  "sourceRam": "RAM",
+  "sourceDisk": "Диск",
+  "sourceSsl": "SSL",
+  "sourceServices": "Услуги"
 }
