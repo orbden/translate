@@ -403,5 +403,8 @@
   "jailDisabled": "{{name}} disabled",
   "swapRemoveConfirm": "Remove the swap file from this server?",
   "serverToolRemoveConfirm": "Remove {{name}} from this server?",
-  "deleteTcpCheckConfirm": "Delete the TCP check \"{{label}}\"? Its history is deleted too."
+  "deleteTcpCheckConfirm": "Delete the TCP check \"{{label}}\"? Its history is deleted too.",
+  "unableToReadKernelInfo": "Unable to read the kernel and OS.",
+  "unableToReadSystemLimits": "Unable to read the system limits.",
+  "unableToReadFailedServices": "Unable to read the failed services."
 }
