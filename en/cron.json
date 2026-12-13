@@ -4,7 +4,7 @@
   "executionHistory": "Execution history",
   "failedLogs": "Failed to read system logs.",
   "heading": "Cron Jobs",
-  "noJobs": "No cron jobs found.",
+  "noJobs": "No cron jobs yet. Add one to run a command on a schedule.",
   "noRecentRuns": "No recent runs found in system logs.",
   "noRecentRunsNote": "(journalctl / syslog may not have entries for this command)",
   "notConnected": "Connect to the server to manage cron jobs.",
