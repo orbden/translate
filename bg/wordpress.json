@@ -280,6 +280,8 @@
   "serversCount_other": "{{count}} сървъра",
   "serversNotFullyReadCount_one": "{{count}} сървър не можа да бъде прочетен изцяло",
   "serversNotFullyReadCount_other": "{{count}} сървъра не можаха да бъдат прочетени изцяло",
+  "sitesNotCheckedCount_one": "{{count}} сайт не можа да бъде проверен, затова не се знае дали работи с WordPress",
+  "sitesNotCheckedCount_other": "{{count}} сайта не можаха да бъдат проверени, затова не се знае дали работят с WordPress",
   "debugLog": "debug.log -",
   "newSiteUrlEGHttps": "Нов URL на сайта (напр. https://newdomain.com)",
   "testRecipientEmail": "Имейл на получателя за теста",
