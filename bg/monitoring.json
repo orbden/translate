@@ -403,5 +403,8 @@
   "jailDisabled": "{{name}}: изключено",
   "swapRemoveConfirm": "Да се премахне ли swap файлът от този сървър?",
   "serverToolRemoveConfirm": "Да се премахне ли {{name}} от този сървър?",
-  "deleteTcpCheckConfirm": "Да се изтрие ли TCP проверката „{{label}}“? Историята ѝ също се изтрива."
+  "deleteTcpCheckConfirm": "Да се изтрие ли TCP проверката „{{label}}“? Историята ѝ също се изтрива.",
+  "unableToReadKernelInfo": "Ядрото и операционната система не можаха да се прочетат.",
+  "unableToReadSystemLimits": "Системните ограничения не можаха да се прочетат.",
+  "unableToReadFailedServices": "Неуспешните услуги не можаха да се прочетат."
 }
