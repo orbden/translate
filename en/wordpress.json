@@ -280,6 +280,8 @@
   "serversCount_other": "{{count}} servers",
   "serversNotFullyReadCount_one": "{{count}} server could not be fully read",
   "serversNotFullyReadCount_other": "{{count}} servers could not be fully read",
+  "sitesNotCheckedCount_one": "{{count}} site could not be checked, so it is unknown whether it runs WordPress",
+  "sitesNotCheckedCount_other": "{{count}} sites could not be checked, so it is unknown whether they run WordPress",
   "debugLog": "debug.log -",
   "newSiteUrlEGHttps": "New site URL (e.g. https://newdomain.com)",
   "testRecipientEmail": "Test recipient email",
