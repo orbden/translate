@@ -1463,5 +1463,6 @@
   "dataOutsideSiteRoot": "Outside the site root: not covered by this panel's file view, backups or permissions.",
   "dataInsideSiteRoot": "Inside the site root.",
   "cloneInfoExisting": "If the staging site does not exist yet it is created with the same PHP runtime as the source. An existing staging site has its files and database replaced.",
-  "cacheClearWarmupWarn": "Requests may be slower while caches warm up again."
+  "cacheClearWarmupWarn": "Requests may be slower while caches warm up again.",
+  "allNoSitesYet": "No sites yet. A site is a website this panel hosts on one of your servers."
 }
