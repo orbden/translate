@@ -163,5 +163,14 @@
   "ipAclPlaceholder": "203.0.113.4 or 10.0.0.0/8",
   "confirmRemoveIp": "Remove {{ip}} from the list?",
   "adminPathsRemoveConfirm": "Remove the admin path restriction for {{domain}}?",
-  "removeKeyConfirm": "Remove the key \"{{comment}}\" from {{server}}? Whoever signs in with it will be locked out."
+  "removeKeyConfirm": "Remove the key \"{{comment}}\" from {{server}}? Whoever signs in with it will be locked out.",
+  "sshKexTitle": "SSH connection: key exchange",
+  "sshKexMethod": "Key exchange",
+  "sshKexPostQuantum": "Post-quantum",
+  "sshKexServer": "Server software",
+  "sshKexUnknown": "The key exchange could not be read.",
+  "sshKexVerdict_postQuantum": "The connection uses a hybrid post-quantum key exchange: a recording of it cannot be decrypted later by a quantum computer.",
+  "sshKexVerdict_serverTooOld": "The server's OpenSSH is too old for the exchange the panel offers (ML-KEM needs OpenSSH {{needs}} or newer). The connection is safe today, but a recording of it could be decrypted later. To change it: update OpenSSH to {{needs}} or newer, which usually means a newer system release (for example Debian 13 or Ubuntu 25.04 and later). The panel needs no change.",
+  "sshKexVerdict_serverClassical": "The server's OpenSSH is new enough, yet a classical exchange was chosen. A KexAlgorithms line in /etc/ssh/sshd_config may be limiting the methods: remove it, or add mlkem768x25519-sha256 first, then reload sshd.",
+  "sshKexVerdict_serverUnknown": "The server does not say it runs OpenSSH, so the panel cannot tell whether it supports a post-quantum exchange."
 }
