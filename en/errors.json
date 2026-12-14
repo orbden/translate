@@ -533,6 +533,9 @@
   "composerUnavailable": "Composer is not available for this site. ({{detail}})",
   "phpTooOld": "{{application}} needs a newer PHP than {{version}}. Change the site's PHP version first.",
   "dockerAutoInstall": "Docker cannot be installed automatically on this system. Download Docker Desktop from https://docker.com/get-started",
+  "hostNoApt": "This feature works with apt (Debian and Ubuntu). This server uses {{manager}}, which is not supported here.",
+  "hostNoAptNone": "This feature works with apt (Debian and Ubuntu). This server has no apt, so it is not supported here.",
+  "setupDistroNoApt": "Setting up a server (Docker and the base packages) needs Debian or Ubuntu. This distribution is not supported yet.",
   "errorPageRestoreFailed": "The change failed and the error page files were not restored. Check them on the server. ({{detail}})",
   "deleteRolledBack": "Deleting the site failed, and its configuration was restored. {{cause}}",
   "deleteRollbackFailed": "Deleting the site failed and restoring it also failed, so it may be left partly deleted. Check it on the server. {{cause}} ({{detail}})",
@@ -582,6 +585,7 @@
   "sshKexUnknown": "The server answered, but the agreed key exchange could not be read.",
   "sshLocalNoConnection": "This is the local computer: it has no SSH connection to inspect.",
   "sshHardeningNeedsKey": "The panel signs in to this server with a password. Switch it to a key in the server's settings first, or this change would lock the panel out.",
+  "sshHardeningOpensshOld": "This server runs OpenSSH {{version}}, which is too old to switch off password login from here (it needs {{min}} or newer). Update OpenSSH on the server, or set it in sshd_config yourself.",
   "sshHardeningLoginFailed": "A new sign-in failed after the change, so it was taken back. Nothing is different on the server.",
   "sshHardeningRevertFailed": "A new sign-in failed after the change and it could not be taken back. Check /etc/ssh/sshd_config.d/00-orbden-hardening.conf on the server."
 }
