@@ -580,5 +580,8 @@
   "deleteWarnDatabase": "The site was deleted, but database {{database}} was not removed: {{cause}}",
   "installWarnPhpSettings": "The application is installed, but its PHP settings (upload limits, output buffering) were not applied: {{cause}}",
   "sshKexUnknown": "The server answered, but the agreed key exchange could not be read.",
-  "sshLocalNoConnection": "This is the local computer: it has no SSH connection to inspect."
+  "sshLocalNoConnection": "This is the local computer: it has no SSH connection to inspect.",
+  "sshHardeningNeedsKey": "The panel signs in to this server with a password. Switch it to a key in the server's settings first, or this change would lock the panel out.",
+  "sshHardeningLoginFailed": "A new sign-in failed after the change, so it was taken back. Nothing is different on the server.",
+  "sshHardeningRevertFailed": "A new sign-in failed after the change and it could not be taken back. Check /etc/ssh/sshd_config.d/00-orbden-hardening.conf on the server."
 }
