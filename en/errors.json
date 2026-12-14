@@ -548,7 +548,7 @@
   "pinTooMany": "Too many wrong PIN attempts. Try again later.",
   "pinBroken": "The stored PIN data is damaged.",
   "vaultKeyBroken": "The key that protects the saved passwords is damaged. Restore the original .vault_key.",
-  "vaultKeyMissing": "The key for the saved passwords is missing. Restore the original .vault_key; no new key was made.",
+  "vaultKeyMissing": "The key for the saved passwords is missing from the system keychain; no new key was made.",
   "hostRequired": "Enter the server's host.",
   "hostLength": "The host is 1 to 255 characters.",
   "syncDocumentGone": "The shared settings on the server disappeared. Sync again.",
