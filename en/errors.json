@@ -578,5 +578,7 @@
   "deleteWarnReadonlyUser": "The site was deleted, but the read-only user of database {{database}} was not removed: {{cause}}",
   "deleteWarnDbUser": "The site was deleted, but database user {{user}} was not removed: {{cause}}",
   "deleteWarnDatabase": "The site was deleted, but database {{database}} was not removed: {{cause}}",
-  "installWarnPhpSettings": "The application is installed, but its PHP settings (upload limits, output buffering) were not applied: {{cause}}"
+  "installWarnPhpSettings": "The application is installed, but its PHP settings (upload limits, output buffering) were not applied: {{cause}}",
+  "sshKexUnknown": "The server answered, but the agreed key exchange could not be read.",
+  "sshLocalNoConnection": "This is the local computer: it has no SSH connection to inspect."
 }
