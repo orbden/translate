@@ -197,5 +197,12 @@
   "sshHardState_allowed_list": "{{value}}",
   "sshHardState_firewall_on": "Включена ({{value}})",
   "sshHardState_firewall_off": "Изключена ({{value}})",
-  "sshHardState_firewall_none": "Няма ufw или firewalld"
+  "sshHardState_firewall_none": "Няма ufw или firewalld",
+  "sshHardDone": "Готово. Настройките на SSH на сървъра са променени и нов вход мина успешно.",
+  "sshHardActionPasswords": "Изключи входа с парола",
+  "sshHardActionRoot": "Root: само с ключ",
+  "sshHardActionUndo": "Върни промените на OrbDen",
+  "sshHardConfirmPasswords": "Да изключа ли входа с парола на този сървър? Всеки, който влиза с парола, ще бъде заключен, затова проверете, че всеки профил, който трябва да влиза, има ключ. Панелът влиза отново със своя ключ, за да види, че работи, и връща промяната, ако не работи.",
+  "sshHardConfirmRoot": "Да позволя ли на root да влиза само с ключ? Root с парола ще спре да работи. Панелът проверява, че пак може да влезе, и връща промяната, ако не може.",
+  "sshHardConfirmUndo": "Да махна ли промените на OrbDen в SSH? Сървърът се връща към настройките, които системата му носи."
 }
