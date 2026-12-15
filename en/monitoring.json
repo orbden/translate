@@ -406,5 +406,9 @@
   "deleteTcpCheckConfirm": "Delete the TCP check \"{{label}}\"? Its history is deleted too.",
   "unableToReadKernelInfo": "Unable to read the kernel and OS.",
   "unableToReadSystemLimits": "Unable to read the system limits.",
-  "unableToReadFailedServices": "Unable to read the failed services."
+  "unableToReadFailedServices": "Unable to read the failed services.",
+  "noAptHostUpdates": "Host updates",
+  "noAptAutoUpdates": "Automatic updates",
+  "noAptOther": "This works with apt (Debian and Ubuntu). This server uses {{manager}}, so it is not offered here.",
+  "noAptNone": "This works with apt (Debian and Ubuntu). This server has no apt, so it is not offered here."
 }
