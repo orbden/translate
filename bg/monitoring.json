@@ -410,5 +410,6 @@
   "noAptHostUpdates": "Обновявания на сървъра",
   "noAptAutoUpdates": "Автоматични обновявания",
   "noAptOther": "Това работи с apt (Debian и Ubuntu). Този сървър ползва {{manager}}, затова не се предлага тук.",
-  "noAptNone": "Това работи с apt (Debian и Ubuntu). На този сървър няма apt, затова не се предлага тук."
+  "noAptNone": "Това работи с apt (Debian и Ubuntu). На този сървър няма apt, затова не се предлага тук.",
+  "hostRebootNoApt": "Не е налично: този сървър няма apt."
 }
