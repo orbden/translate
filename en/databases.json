@@ -1,4 +1,8 @@
 {
+  "poolRestartHint": "The selected application's current release will restart with its saved DATABASE_URL. The panel switches to the pool after a successful SQL query.",
+  "poolSize": "PostgreSQL connections",
+  "poolUse": "Start, verify and use pool",
+  "poolDirect": "Restore direct connection",
   "configBtnTitle": "Configure MariaDB container & credentials",
   "dbNoDatabases": "No databases found.",
   "dbNoTables": "No tables found.",

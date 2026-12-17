@@ -1,4 +1,5 @@
 {
+  "cloneMailpit": "Capture wp_mail messages in a separate Mailpit inbox. Plugins that send through an external API use their own settings.",
   "tabQuickInstall": "Quick Install",
   "cliRegenerateUrls": "Regenerate URLs",
   "cliCheckUpdates": "Check updates",
