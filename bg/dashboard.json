@@ -31,6 +31,5 @@
   "ctr": "Контейнери: {{containersRunning}} работят, {{containersStopped}} спрени",
   "reasonSslExpiring": "SSL сертификат изтича скоро (-{{penalty}})",
   "reasonServicesDown": "Docker услуга не работи (-{{penalty}})",
-  "unreadSources": "Непрочетено: {{sources}}",
-  "sourceServices": "Услуги"
+  "unreadSources": "Непрочетено: {{sources}}"
 }

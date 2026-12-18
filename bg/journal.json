@@ -69,7 +69,6 @@
   "unableToCopyCommand": "Командата не можа да се копира",
   "clearAllAuditLogEntriesFor": "Да се изчистят ли всички записи в одитния лог за всички сървъри?",
   "filterByCommandOrOperation": "Филтър по команда или операция…",
-  "from": "От",
   "entries": "{{total}} записа",
   "noCommandsRecordedYet": "Още няма записани команди.",
   "to": "До"

@@ -300,7 +300,7 @@
   "checkRemoteStatus": "Провери отдалеченото състояние",
   "checkStatus": "Провери състоянието",
   "checkedWhen": "Проверено {{when}}",
-  "checking": "Проверка...",
+  "checking": "Проверка…",
   "cloneToStaging": "Клонирай в staging",
   "cloning": "Клониране…",
   "connected": "Свързан",
@@ -477,5 +477,7 @@
   "leaveWithoutSavingTitle": "Напускане без запис?",
   "leaveWithoutSavingBody": "На тази страница има незаписани промени. Ако излезете сега, те ще се загубят.",
   "leaveWithoutSaving": "Напусни без запис",
-  "stayOnPage": "Остани на страницата"
+  "stayOnPage": "Остани на страницата",
+  "services": "Услуги",
+  "from": "От"
 }

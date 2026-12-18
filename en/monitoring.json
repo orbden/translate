@@ -299,7 +299,7 @@
   "affected": "Affected",
   "patched": "Patched",
   "noFixPublished": "No fix published",
-  "loadingSites": "Loading sites...",
+  "loadingSites": "Loading sites…",
   "noRegisteredSites": "No registered sites",
   "fix": "{{service}}: fix {{value}}",
   "reviewThisFix": "Review this fix",
