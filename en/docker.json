@@ -145,7 +145,7 @@
   "mariadbUser": "MariaDB User",
   "mariadbUserPassword": "MariaDB User Password",
   "postgresqlPassword": "PostgreSQL Password",
-  "innodbBufferPool": "InnoDB Buffer Pool",
+  "innodbBufferPool": "InnoDB buffer pool",
   "deploying": "Deploying…",
   "frankenphp": "FrankenPHP",
   "version": "version",
