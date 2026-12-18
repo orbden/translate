@@ -486,5 +486,14 @@
   "dbName": "Име на базата",
   "dbUser": "Потребител на базата",
   "activePlugins": "Активни plugins",
-  "tcpChecks": "TCP проверки"
+  "tcpChecks": "TCP проверки",
+  "addFavorite": "Добави страницата в любими",
+  "check": "Провери конфигурацията",
+  "compare": "Сравни",
+  "couldNotRead": "Използването на диска от Docker не може да се прочете",
+  "favoritePages": "Любими",
+  "recentPages": "Скоро отваряни",
+  "removeFavorite": "Махни страницата от любими",
+  "reset": "Нулирай",
+  "last24Hours": "Последните 24 часа"
 }

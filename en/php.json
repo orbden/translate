@@ -68,5 +68,7 @@
   "percentOfTotal": "{{percent}}% of total",
   "opcacheHitsMisses": "{{hits}} hits / {{misses}} misses",
   "phpProfileBlog": "Blog",
-  "phpProfilePortal": "Portal"
+  "phpProfilePortal": "Portal",
+  "phpPerformanceProfiles": "PHP performance profiles",
+  "phpProfilePreview": "Suggested starting values. Review the fields and save to apply through the site PHP runtime."
 }

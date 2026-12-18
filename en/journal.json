@@ -47,7 +47,6 @@
   "outcomeOk": "Succeeded",
   "serverChange": "Engine",
   "sinceAny": "Any time",
-  "sinceDay": "Last 24 hours",
   "sinceMonth": "Last 30 days",
   "sinceWeek": "Last 7 days",
   "skippedNotice_one": "{{count}} stored line could not be read and was skipped.",

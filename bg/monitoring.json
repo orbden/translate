@@ -407,5 +407,8 @@
   "noAptHostUpdates": "Обновявания на сървъра",
   "noAptOther": "Това работи с apt (Debian и Ubuntu). Този сървър ползва {{manager}}, затова не се предлага тук.",
   "noAptNone": "Това работи с apt (Debian и Ubuntu). На този сървър няма apt, затова не се предлага тук.",
-  "hostRebootNoApt": "Не е налично: този сървър няма apt."
+  "hostRebootNoApt": "Не е налично: този сървър няма apt.",
+  "diskCategoryScan": "Измери папките на хостинга",
+  "updateChecks": "Проверки след обновяването",
+  "updateChecksIncomplete": "Някои проверки не могат да се прочетат."
 }

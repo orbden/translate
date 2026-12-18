@@ -271,5 +271,9 @@
   "fileSavesUnread": "Interrupted file operations could not be checked, so it is unknown whether any are left.",
   "containerTerminal": "Open container terminal",
   "favoriteCommand": "Favorite command (without credentials)",
-  "savedCommands": "Saved commands"
+  "savedCommands": "Saved commands",
+  "insertTerminalCommand": "Insert into terminal",
+  "deployResourceReview": "Host-level measurements before deploy. Required build space and application-specific capacity may vary. Continue?",
+  "compareSelected": "Compare selected servers",
+  "duplicateServerOptions": "Create server from these options"
 }

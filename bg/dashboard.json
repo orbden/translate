@@ -31,5 +31,8 @@
   "ctr": "Контейнери: {{containersRunning}} работят, {{containersStopped}} спрени",
   "reasonSslExpiring": "SSL сертификат изтича скоро (-{{penalty}})",
   "reasonServicesDown": "Docker услуга не работи (-{{penalty}})",
-  "unreadSources": "Непрочетено: {{sources}}"
+  "unreadSources": "Непрочетено: {{sources}}",
+  "customizeDashboard": "Настрой таблото",
+  "dashboardMoveFirst": "Премести най-горе",
+  "maintenanceAgenda": "График за поддръжка"
 }

@@ -47,7 +47,6 @@
   "outcomeOk": "Успешно",
   "serverChange": "Engine",
   "sinceAny": "По всяко време",
-  "sinceDay": "Последните 24 часа",
   "sinceMonth": "Последните 30 дни",
   "sinceWeek": "Последните 7 дни",
   "skippedNotice_one": "{{count}} записан ред не можа да се прочете и е пропуснат.",

@@ -307,5 +307,10 @@
   "smtpInvalidRecipient": "Enter a valid test recipient.",
   "toolsConfirmRevisions": "Delete all stored post revisions? This cannot be undone.",
   "toolsWorkerDesc": "Worker mode keeps PHP loaded in RAM. After activating or deactivating a plugin or updating a theme, restart the workers so the change loads, without downtime.",
-  "toolsMsgReplaceNoCurrentUrl": "The current URL could not be read, so nothing was changed. Refresh, or turn off the search and replace."
+  "toolsMsgReplaceNoCurrentUrl": "The current URL could not be read, so nothing was changed. Refresh, or turn off the search and replace.",
+  "migrateCopyReview": "Create a point-in-time copy. Keep public traffic on the source until the destination has been verified. Writes made later on the source are outside this migration.",
+  "migrateConnectDestination": "Connect to the destination server before starting the copy.",
+  "migrateOpenDestination": "Open destination for verification",
+  "fleetPluginInventory": "Read plugin inventory across sites",
+  "pluginSearch": "Search plugin name"
 }
