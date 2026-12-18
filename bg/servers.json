@@ -268,5 +268,8 @@
   "supportedReleases": "Debian 12/13 или Ubuntu 22.04/24.04 (amd64/arm64)",
   "noticesAttention_one": "{{count}} изисква внимание",
   "noticesAttention_other": "{{count}} изискват внимание",
-  "fileSavesUnread": "Прекъснатите файлови операции не можаха да се проверят, затова не се знае дали има останали."
+  "fileSavesUnread": "Прекъснатите файлови операции не можаха да се проверят, затова не се знае дали има останали.",
+  "containerTerminal": "Отвори терминал на контейнер",
+  "favoriteCommand": "Любима команда (без пароли и токени)",
+  "savedCommands": "Запазени команди"
 }
