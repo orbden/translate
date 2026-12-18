@@ -74,5 +74,17 @@
   "downtimeTitle": "Downtime in the last 7 days",
   "downtimeOngoing": "still down",
   "downtimeNone": "No downtime in the checks kept.",
-  "downtimeSince": "{{start}} · {{duration}}"
+  "downtimeSince": "{{start}} · {{duration}}",
+  "timelineTitle": "Recent events",
+  "timelineDown": "Site down for {{duration}}",
+  "timelineDownOngoing": "Site down, still failing",
+  "timelineOperation": "{{operation}}: {{status}}",
+  "timelineBackup": "Newest backup ({{where}})",
+  "timelineBackupLocal": "local",
+  "timelineBackupRemote": "remote",
+  "timelineUnread": "Not read: {{sources}}",
+  "timelineSourceChecks": "uptime checks",
+  "timelineSourceOperations": "operations",
+  "timelineSourceBackups": "backups",
+  "timelineEmpty": "Nothing recorded in the last 7 days."
 }
