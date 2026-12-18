@@ -71,7 +71,7 @@
   "entries": "{{total}} entries",
   "noCommandsRecordedYet": "No commands recorded yet.",
   "to": "To",
-  "downtimeTitle": "Downtime in the last 30 days",
+  "downtimeTitle": "Downtime in the last 7 days",
   "downtimeOngoing": "still down",
   "downtimeNone": "No downtime in the checks kept.",
   "downtimeSince": "{{start}} · {{duration}}"
