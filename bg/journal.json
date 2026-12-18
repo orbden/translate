@@ -70,5 +70,9 @@
   "filterByCommandOrOperation": "Филтър по команда или операция…",
   "entries": "{{total}} записа",
   "noCommandsRecordedYet": "Още няма записани команди.",
-  "to": "До"
+  "to": "До",
+  "downtimeTitle": "Престои през последните 30 дни",
+  "downtimeOngoing": "още не работи",
+  "downtimeNone": "Няма престой в запазените проверки.",
+  "downtimeSince": "{{start}} · {{duration}}"
 }
