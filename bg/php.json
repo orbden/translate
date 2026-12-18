@@ -68,5 +68,7 @@
   "percentOfTotal": "{{percent}}% от общото",
   "opcacheHitsMisses": "{{hits}} попадения / {{misses}} пропуска",
   "phpProfileBlog": "Блог",
-  "phpProfilePortal": "Портал"
+  "phpProfilePortal": "Портал",
+  "phpPerformanceProfiles": "PHP профили за производителност",
+  "phpProfilePreview": "Предложени начални стойности. Прегледай полетата и запази, за да се приложат през PHP средата на сайта."
 }

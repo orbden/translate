@@ -31,5 +31,8 @@
   "ctr": "Containers: {{containersRunning}} running, {{containersStopped}} stopped",
   "reasonSslExpiring": "SSL certificate expiring soon (-{{penalty}})",
   "reasonServicesDown": "A Docker service is not running (-{{penalty}})",
-  "unreadSources": "Not read: {{sources}}"
+  "unreadSources": "Not read: {{sources}}",
+  "customizeDashboard": "Customize dashboard",
+  "dashboardMoveFirst": "Move to top",
+  "maintenanceAgenda": "Maintenance schedule"
 }

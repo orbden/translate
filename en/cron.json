@@ -20,5 +20,7 @@
   "removeCronJob": "Remove cron job?\n{{schedule}} {{command}}",
   "eGDailyBackup": "e.g. Daily backup",
   "usrLocalBinBackupShVar": "/usr/local/bin/backup.sh >> /var/log/backup.log 2>&1",
-  "jobsSummary": "{{active}} active / {{total}} total"
+  "jobsSummary": "{{active}} active / {{total}} total",
+  "cronTemplateHint": "Templates are stored on this computer. Use commands without passwords or tokens.",
+  "saveCronTemplate": "Save as template"
 }

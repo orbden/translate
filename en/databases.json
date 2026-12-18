@@ -207,5 +207,15 @@
   "slowLogOff": "OFF",
   "confirmClearSlowLog": "Clear the slow query log of this server?",
   "noDatabaseUsers": "No database users.",
-  "basicAuthPasswordPlaceholder": "Basic Auth password (12+ characters)"
+  "basicAuthPasswordPlaceholder": "Basic Auth password (12+ characters)",
+  "poolReviewDirect": "Restart the application with its original database address. The pool stops after the release reports healthy.",
+  "poolReviewSwitch": "Check the database through the pool (up to {{size}} backend connections), then restart the current release. The original address is saved for rollback.",
+  "poolReviewImpact": "The application may be briefly unavailable during the restart.",
+  "poolObservedRoute": "Connection configured in the running container",
+  "poolUsageSummary": "Clients active: {{active}} · waiting: {{waiting}} · backend active or idle: {{backend}} / {{capacity}}",
+  "poolPendingIntent": "A previous route change has no confirmed result. Review the live address before retrying.",
+  "poolRetryIntent": "Retry the pending change",
+  "poolDirectAndStop": "Restore direct connection and stop pool",
+  "databaseNotes": "Database notes",
+  "databaseNotesShared": "Synced with server Panel State. Keep credentials out of notes."
 }

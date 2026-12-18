@@ -20,5 +20,7 @@
   "removeCronJob": "Да се премахне ли cron задачата?\n{{schedule}} {{command}}",
   "eGDailyBackup": "напр. Ежедневно копие",
   "usrLocalBinBackupShVar": "/usr/local/bin/backup.sh >> /var/log/backup.log 2>&1",
-  "jobsSummary": "{{active}} активни / {{total}} общо"
+  "jobsSummary": "{{active}} активни / {{total}} общо",
+  "cronTemplateHint": "Шаблоните се пазят на този компютър. Използвай команди без пароли и токени.",
+  "saveCronTemplate": "Запази като шаблон"
 }

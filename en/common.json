@@ -486,5 +486,14 @@
   "dbName": "DB name",
   "dbUser": "DB user",
   "activePlugins": "Active plugins",
-  "tcpChecks": "TCP checks"
+  "tcpChecks": "TCP checks",
+  "couldNotRead": "Could not read Docker disk usage",
+  "compare": "Compare",
+  "check": "Check configuration",
+  "recentPages": "Recently opened",
+  "favoritePages": "Favorites",
+  "removeFavorite": "Remove current page from favorites",
+  "addFavorite": "Add current page to favorites",
+  "reset": "Reset",
+  "last24Hours": "Last 24 hours"
 }

@@ -407,5 +407,8 @@
   "noAptHostUpdates": "Host updates",
   "noAptOther": "This works with apt (Debian and Ubuntu). This server uses {{manager}}, so it is not offered here.",
   "noAptNone": "This works with apt (Debian and Ubuntu). This server has no apt, so it is not offered here.",
-  "hostRebootNoApt": "Not available: this server has no apt."
+  "hostRebootNoApt": "Not available: this server has no apt.",
+  "diskCategoryScan": "Measure hosting directories",
+  "updateChecks": "Post-update checks",
+  "updateChecksIncomplete": "Some checks could not be read."
 }

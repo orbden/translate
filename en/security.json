@@ -207,5 +207,7 @@
   "sshHardActionUndo": "Undo OrbDen's changes",
   "sshHardConfirmPasswords": "Turn off password login on this server? Everyone who signs in with a password will be locked out, so check that every account that must get in has a key. The panel signs in again with its own key to check that it still works, and takes the change back if it does not.",
   "sshHardConfirmRoot": "Let root sign in with a key only? Root with a password will stop working. The panel checks that it can still sign in and takes the change back if it cannot.",
-  "sshHardConfirmUndo": "Remove the SSH changes OrbDen made? The server goes back to the settings its system ships with."
+  "sshHardConfirmUndo": "Remove the SSH changes OrbDen made? The server goes back to the settings its system ships with.",
+  "sslScanIncomplete": "Certificate status unavailable: {{servers}}",
+  "sslExpiringOnly": "Expired or expiring within 30 days"
 }
