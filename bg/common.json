@@ -479,5 +479,12 @@
   "leaveWithoutSaving": "Напусни без запис",
   "stayOnPage": "Остани на страницата",
   "services": "Услуги",
-  "from": "От"
+  "from": "От",
+  "availableUpdates": "Налични обновления",
+  "createUser": "Създай потребител",
+  "destinationServer": "Целеви сървър",
+  "dbName": "Име на базата",
+  "dbUser": "Потребител на базата",
+  "activePlugins": "Активни plugins",
+  "tcpChecks": "TCP проверки"
 }

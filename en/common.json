@@ -479,5 +479,12 @@
   "leaveWithoutSaving": "Leave without saving",
   "stayOnPage": "Stay on this page",
   "services": "Services",
-  "from": "From"
+  "from": "From",
+  "availableUpdates": "Available updates",
+  "createUser": "Create user",
+  "destinationServer": "Destination server",
+  "dbName": "DB name",
+  "dbUser": "DB user",
+  "activePlugins": "Active plugins",
+  "tcpChecks": "TCP checks"
 }

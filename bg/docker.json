@@ -145,7 +145,7 @@
   "mariadbUser": "MariaDB потребител",
   "mariadbUserPassword": "Парола на MariaDB потребителя",
   "postgresqlPassword": "Парола за PostgreSQL",
-  "innodbBufferPool": "InnoDB Buffer Pool",
+  "innodbBufferPool": "InnoDB buffer pool",
   "deploying": "Внедряване…",
   "frankenphp": "FrankenPHP",
   "version": "версия",

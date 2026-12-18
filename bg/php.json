@@ -57,7 +57,6 @@
   "tabErrorLog": "Лог с грешки",
   "tabPhpInfo": "PHP Info",
   "tabSlowLog": "Бавни заявки",
-  "tabUserIni": "PHP настройки",
   "threshold": "Праг (s):",
   "used": "Използвано",
   "wasted": "Изхабено",
