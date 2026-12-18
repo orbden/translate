@@ -1467,7 +1467,6 @@
   "agentsBundledReadFailed": "The bundled agents could not be read from the server, so which of them are installed is unknown.",
   "configObserved": "Observed",
   "configMissing": "Missing",
-  "configPhpRuntime": "PHP runtime",
   "configDatabaseBinding": "Database binding",
   "configUnresolvedRefs": "Unresolved container graph references (server)"
 }
