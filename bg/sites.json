@@ -966,7 +966,7 @@
   "nodeDeployScript": "Скрипт",
   "nodeDeployBuildFact": "{{install}} от {{lockfile}}, после {{run}}",
   "nodeDeployNoImage": "няма го в каталога",
-  "nodeDeployMemory": "Памет (MB, 256-4096)",
+  "nodeDeployMemory": "Памет (MB, {{min}}-{{max}})",
   "nodeDeployVarName": "Име на променливата",
   "nodeDeployVarValue": "Стойност",
   "nodeDeployRemoveVar": "Премахни променливата",

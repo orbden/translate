@@ -174,5 +174,7 @@
   "scanUnusedImages": "Find images without container references",
   "unusedImagesCount_one": "{{count}} image ID without container references",
   "unusedImagesCount_other": "{{count}} image IDs without container references",
-  "imageReclaimable": "Docker estimated reclaimable space"
+  "imageReclaimable": "Docker estimated reclaimable space",
+  "mailpitRetentionDue": "Retention review due: {{date}}",
+  "mailpitRetentionDate": "Retention review: {{date}}"
 }
