@@ -1467,7 +1467,6 @@
   "agentsBundledReadFailed": "Вградените агенти не можаха да се прочетат от сървъра, затова не се знае кои от тях са инсталирани.",
   "configObserved": "Налично",
   "configMissing": "Липсва",
-  "configPhpRuntime": "PHP среда",
   "configDatabaseBinding": "Връзка с базата",
   "configUnresolvedRefs": "Неразрешени препратки в графа на контейнерите (сървър)"
 }
