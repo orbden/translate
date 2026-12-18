@@ -966,7 +966,7 @@
   "nodeDeployScript": "Script",
   "nodeDeployBuildFact": "{{install}} from {{lockfile}}, then {{run}}",
   "nodeDeployNoImage": "not in the catalog",
-  "nodeDeployMemory": "Memory (MB, 256-4096)",
+  "nodeDeployMemory": "Memory (MB, {{min}}-{{max}})",
   "nodeDeployVarName": "Variable name",
   "nodeDeployVarValue": "Variable value",
   "nodeDeployRemoveVar": "Remove variable",

@@ -174,5 +174,7 @@
   "scanUnattachedVolumes": "Намери томове без записан контейнер",
   "scanUnusedImages": "Намери образи, които не се ползват от контейнер",
   "unusedImagesCount_one": "{{count}} образ, който не се ползва от контейнер",
-  "unusedImagesCount_other": "{{count}} образа, които не се ползват от контейнер"
+  "unusedImagesCount_other": "{{count}} образа, които не се ползват от контейнер",
+  "mailpitRetentionDue": "Време за преглед на запазените писма: {{date}}",
+  "mailpitRetentionDate": "Преглед на запазените писма: {{date}}"
 }
