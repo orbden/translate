@@ -74,5 +74,17 @@
   "downtimeTitle": "Престои през последните 7 дни",
   "downtimeOngoing": "още не работи",
   "downtimeNone": "Няма престой в запазените проверки.",
-  "downtimeSince": "{{start}} · {{duration}}"
+  "downtimeSince": "{{start}} · {{duration}}",
+  "timelineTitle": "Последни събития",
+  "timelineDown": "Сайтът не работи {{duration}}",
+  "timelineDownOngoing": "Сайтът не работи, още се проваля",
+  "timelineOperation": "{{operation}}: {{status}}",
+  "timelineBackup": "Най-нов бекъп ({{where}})",
+  "timelineBackupLocal": "локален",
+  "timelineBackupRemote": "отдалечен",
+  "timelineUnread": "Не са прочетени: {{sources}}",
+  "timelineSourceChecks": "проверки за наличност",
+  "timelineSourceOperations": "операции",
+  "timelineSourceBackups": "бекъпи",
+  "timelineEmpty": "Няма записи през последните 7 дни."
 }

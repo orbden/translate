@@ -166,5 +166,7 @@
   "localLlmName": "Local HTTP LLM",
   "localLlmNotice": "WCP sends the selected bundle only to the configured loopback endpoint on this computer.",
   "cliToolNotice": "{{name}} runs on this computer, but may send the selected diagnostic data through the account configured in that tool.",
-  "cliVersionUnconfirmed": "Could not confirm the installed version supports the flags WCP uses - analysis may still work."
+  "cliVersionUnconfirmed": "Could not confirm the installed version supports the flags WCP uses - analysis may still work.",
+  "supportEngines": "Engine versions",
+  "supportOperations": "Operations"
 }
