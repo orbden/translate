@@ -299,7 +299,7 @@
   "affected": "Засегнат",
   "patched": "Поправен",
   "noFixPublished": "Няма публикувана поправка",
-  "loadingSites": "Зареждане на сайтовете...",
+  "loadingSites": "Зареждане на сайтовете…",
   "noRegisteredSites": "Няма регистрирани сайтове",
   "fix": "{{service}}: поправка {{value}}",
   "reviewThisFix": "Прегледай поправката",

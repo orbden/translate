@@ -69,7 +69,6 @@
   "unableToCopyCommand": "Unable to copy command",
   "clearAllAuditLogEntriesFor": "Clear all audit log entries for all servers?",
   "filterByCommandOrOperation": "Filter by command or operation…",
-  "from": "From",
   "entries": "{{total}} entries",
   "noCommandsRecordedYet": "No commands recorded yet.",
   "to": "To"
