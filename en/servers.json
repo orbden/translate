@@ -268,5 +268,8 @@
   "supportedReleases": "Debian 12/13 or Ubuntu 22.04/24.04 (amd64/arm64)",
   "noticesAttention_one": "{{count}} needs attention",
   "noticesAttention_other": "{{count}} need attention",
-  "fileSavesUnread": "Interrupted file operations could not be checked, so it is unknown whether any are left."
+  "fileSavesUnread": "Interrupted file operations could not be checked, so it is unknown whether any are left.",
+  "containerTerminal": "Open container terminal",
+  "favoriteCommand": "Favorite command (without credentials)",
+  "savedCommands": "Saved commands"
 }

@@ -67,5 +67,7 @@
   "left": "{{value}}:{{value2}} left",
   "lastRestartAt": "Last: {{time}}",
   "percentOfTotal": "{{percent}}% of total",
-  "opcacheHitsMisses": "{{hits}} hits / {{misses}} misses"
+  "opcacheHitsMisses": "{{hits}} hits / {{misses}} misses",
+  "phpProfileBlog": "Blog",
+  "phpProfilePortal": "Portal"
 }

@@ -1468,5 +1468,10 @@
   "cacheClearWarmupWarn": "Requests may be slower while caches warm up again.",
   "allNoSitesYet": "No sites yet. A site is a website this panel hosts on one of your servers.",
   "agentsRegistryUnreachable": "The agents repository could not be read, so which agents it offers is unknown. Agents are small scripts that run on a server on a schedule; check this computer's internet connection and try again.",
-  "agentsBundledReadFailed": "The bundled agents could not be read from the server, so which of them are installed is unknown."
+  "agentsBundledReadFailed": "The bundled agents could not be read from the server, so which of them are installed is unknown.",
+  "configObserved": "Observed",
+  "configMissing": "Missing",
+  "configPhpRuntime": "PHP runtime",
+  "configDatabaseBinding": "Database binding",
+  "configUnresolvedRefs": "Unresolved container graph references (server)"
 }
