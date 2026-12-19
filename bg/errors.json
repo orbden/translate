@@ -620,5 +620,7 @@
   "mailpitNeedsDirectSsh": "Пренасочването към Mailpit изисква директна SSH връзка.",
   "operationalRecordsInvalid": "Запазените оперативни записи са повредени.",
   "typeAutomaticSecurity": "Напиши AUTOMATIC SECURITY UPDATES, за да потвърдиш.",
-  "databaseSizeUnreadable": "Размерът на базата не можа да се прочете."
+  "databaseSizeUnreadable": "Размерът на базата не можа да се прочете.",
+  "cleanupPreviewMalformed": "Сайтът върна нещо, което панелът не може да прочете, затова числата са неизвестни.",
+  "engineNoCleanupKeep": "Engine-ът на този сървър още не умее преглед и подрязване на ревизии. Обновете engine-а на сървъра."
 }

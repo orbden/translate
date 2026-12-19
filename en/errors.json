@@ -620,5 +620,7 @@
   "mailpitNeedsDirectSsh": "Mailpit forwarding needs a direct SSH connection.",
   "operationalRecordsInvalid": "The saved operational records are damaged.",
   "typeAutomaticSecurity": "Type AUTOMATIC SECURITY UPDATES to confirm.",
-  "databaseSizeUnreadable": "The size of the database could not be read."
+  "databaseSizeUnreadable": "The size of the database could not be read.",
+  "cleanupPreviewMalformed": "The site returned something the panel could not read, so the numbers are unknown.",
+  "engineNoCleanupKeep": "The engine on this server cannot preview or trim revisions yet. Update the engine on the server."
 }
