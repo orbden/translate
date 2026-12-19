@@ -335,5 +335,6 @@
   "cmsUpdatesUnread": "Не можа да се прочете",
   "cmsUpdatesNeverChecked": "Joomla никога не е проверявала за обновявания",
   "cmsUpdatesStale": "Списъкът с обновявания на Joomla е стар",
-  "cmsUpdatesNoSources": "Joomla няма източници на обновявания"
+  "cmsUpdatesNoSources": "Joomla няма източници на обновявания",
+  "cmsUpdatesRefresh": "Накарай Joomla да провери сега"
 }
