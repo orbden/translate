@@ -209,8 +209,6 @@
   "importBackupContents": "Files and folders",
   "importBackupNotImported": "This kind of backup is not imported: its user files are outside the site folder.",
   "importBackupKindDiffers": "This site is {{site}}, the backup is {{backup}}.",
-  "importBackupDbName": "New database",
-  "importBackupDbUser": "Database user",
   "importBackupImport": "Import",
   "importBackupConfirm": "Replace the files and the database of {{domain}} with this backup? The previous ones are kept for recovery.",
   "importBackupDone": "Imported. Recovery id: {{id}}",

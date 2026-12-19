@@ -209,8 +209,6 @@
   "importBackupContents": "Файлове и папки",
   "importBackupNotImported": "Този вид бекъп не се внася: файловете на потребителите са извън папката на сайта.",
   "importBackupKindDiffers": "Сайтът е {{site}}, а бекъпът е {{backup}}.",
-  "importBackupDbName": "Нова база",
-  "importBackupDbUser": "Потребител на базата",
   "importBackupImport": "Внеси",
   "importBackupConfirm": "Да се заместят ли файловете и базата на {{domain}} с този бекъп? Предишните се пазят за възстановяване.",
   "importBackupDone": "Внесено. Номер за възстановяване: {{id}}",
