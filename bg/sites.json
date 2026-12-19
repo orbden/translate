@@ -1488,5 +1488,7 @@
   "speedChooseBaseline": "Избери предишно измерване",
   "speedHistory": "История на измерванията",
   "speedPreviousResult": "Предишен резултат",
-  "speedSaveBaseline": "Използвай резултатите като отправна точка"
+  "speedSaveBaseline": "Използвай резултатите като отправна точка",
+  "overviewDbSize": "Размер на базата (приблизително)",
+  "overviewDbChange": "Промяна на размера на базата от"
 }

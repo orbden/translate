@@ -1488,5 +1488,7 @@
   "provisionPresetScope": "These presets configure the PHP site and database. Install the application after provisioning.",
   "compareConfigVersion": "Compare with saved version",
   "bulkUpdateImpact": "Updates run one site at a time. Availability and recovery depend on the site and the operation. Check the latest backup before proceeding.",
-  "siteAttentionGroups": "Attention groups"
+  "siteAttentionGroups": "Attention groups",
+  "overviewDbSize": "Database size (estimate)",
+  "overviewDbChange": "Database size change since"
 }
