@@ -1323,6 +1323,7 @@
   "overviewDnsUnresolved": "не се разрешава",
   "overviewDiskSize": "Размер на диска",
   "overviewDiskNote": "Размерът включва само файловете, които SSH потребителят може да чете.",
+  "overviewDiskChange": "Промяна на размера от",
   "overviewAppTitle": "Приложение и runtime",
   "overviewServerTitle": "Ресурси на сървъра (целият сървър)",
   "overviewMeasured": "Измерено",

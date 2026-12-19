@@ -1323,6 +1323,7 @@
   "overviewDnsUnresolved": "does not resolve",
   "overviewDiskSize": "Size on disk",
   "overviewDiskNote": "Size counts only the files the SSH user can read.",
+  "overviewDiskChange": "Size change since",
   "overviewAppTitle": "Application and runtime",
   "overviewServerTitle": "Server resources (whole server)",
   "overviewMeasured": "Measured",
