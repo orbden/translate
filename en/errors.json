@@ -618,5 +618,6 @@
   "sshHomeUnread": "The home folder of the SSH account could not be read.",
   "mailpitForwardFailed": "Mailpit forwarding stopped. ({{detail}})",
   "mailpitNeedsDirectSsh": "Mailpit forwarding needs a direct SSH connection.",
-  "operationalRecordsInvalid": "The saved operational records are damaged."
+  "operationalRecordsInvalid": "The saved operational records are damaged.",
+  "typeAutomaticSecurity": "Type AUTOMATIC SECURITY UPDATES to confirm."
 }
