@@ -320,7 +320,7 @@
   "cleanupPreviewRevisions": "Revisions: {{total}} in total, {{over}} of them beyond the newest {{keep}} of each post.",
   "cleanupPreviewTransients": "Transients: {{number}} ({{size}}), {{expired}} of them already expired.",
   "cleanupPreviewTrim": "Delete {{over}} old revisions",
-  "cleanupPreviewConfirm": "Delete {{over}} revisions, keeping the newest {{keep}} of each post? This cannot be undone. Make a backup first if you are unsure.",
+  "cleanupPreviewConfirm": "Delete {{over}} revisions, keeping the newest {{keep}} of each post? The panel first saves a copy of the database on the server (the path is shown afterwards). If that copy fails, nothing is deleted.",
   "updateRiskCoreFeature": "Core feature release",
   "updateRiskMajorJump": "Plugin or theme major version",
   "updateRiskDbUpgrade": "Database upgrade waiting",
