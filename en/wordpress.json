@@ -323,5 +323,17 @@
   "cleanupPreviewConfirm": "Delete {{over}} revisions, keeping the newest {{keep}} of each post? This cannot be undone. Make a backup first if you are unsure.",
   "updateRiskCoreFeature": "Core feature release",
   "updateRiskMajorJump": "Plugin or theme major version",
-  "updateRiskDbUpgrade": "Database upgrade waiting"
+  "updateRiskDbUpgrade": "Database upgrade waiting",
+  "cmsUpdatesHeading": "Drupal and Joomla sites",
+  "cmsUpdatesDesc": "Read-only. Shows what is waiting; nothing is updated from here. A site that could not be read is shown as unknown, never as up to date.",
+  "cmsUpdatesScan": "Check Drupal and Joomla sites",
+  "cmsUpdatesNoSites": "No Drupal or Joomla sites found.",
+  "cmsUpdatesNothing": "Nothing waiting",
+  "cmsUpdatesWaiting": "{{number}} waiting",
+  "cmsUpdatesWaitingSecurity": "{{number}} waiting, {{security}} security",
+  "cmsUpdatesUnsupported": "Not covered (multisite)",
+  "cmsUpdatesUnread": "Could not be read",
+  "cmsUpdatesNeverChecked": "Joomla has never checked for updates",
+  "cmsUpdatesStale": "Joomla's update list is old",
+  "cmsUpdatesNoSources": "Joomla has no update sources"
 }
