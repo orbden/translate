@@ -323,5 +323,17 @@
   "cleanupPreviewConfirm": "Да се изтрият ли {{over}} ревизии, като се запазят най-новите {{keep}} на всяка публикация? Това не може да се отмени. Ако не сте сигурни, първо направете резервно копие.",
   "updateRiskCoreFeature": "Нова версия на ядрото",
   "updateRiskMajorJump": "Голяма версия на плъгин или тема",
-  "updateRiskDbUpgrade": "Чака обновяване на базата"
+  "updateRiskDbUpgrade": "Чака обновяване на базата",
+  "cmsUpdatesHeading": "Drupal и Joomla сайтове",
+  "cmsUpdatesDesc": "Само за четене. Показва какво чака; оттук нищо не се обновява. Сайт, който не може да се прочете, е „неизвестно“, никога „обновен“.",
+  "cmsUpdatesScan": "Провери Drupal и Joomla сайтовете",
+  "cmsUpdatesNoSites": "Няма намерени Drupal или Joomla сайтове.",
+  "cmsUpdatesNothing": "Нищо не чака",
+  "cmsUpdatesWaiting": "{{number}} чакат",
+  "cmsUpdatesWaitingSecurity": "{{number}} чакат, {{security}} за сигурност",
+  "cmsUpdatesUnsupported": "Не се покрива (multisite)",
+  "cmsUpdatesUnread": "Не можа да се прочете",
+  "cmsUpdatesNeverChecked": "Joomla никога не е проверявала за обновявания",
+  "cmsUpdatesStale": "Списъкът с обновявания на Joomla е стар",
+  "cmsUpdatesNoSources": "Joomla няма източници на обновявания"
 }
