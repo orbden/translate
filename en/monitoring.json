@@ -420,5 +420,15 @@
   "hostRebootNoApt": "Not available: this server has no apt.",
   "diskCategoryScan": "Measure hosting directories",
   "updateChecks": "Post-update checks",
-  "updateChecksIncomplete": "Some checks could not be read."
+  "updateChecksIncomplete": "Some checks could not be read.",
+  "automaticSecurityUpdates": "Automatic security updates",
+  "theStateOfAutomaticSecurity": "The state of the automatic security updates could not be read, so it is unknown.",
+  "automaticSecurityOff": "Nothing is applied automatically. Security fixes wait for you.",
+  "automaticSecurityEveryDay": "<strong>Every day at {{time}}</strong> (server time) the server applies the security fixes of its accepted feed by itself, even when this app is closed.",
+  "automaticSecurityBlocked": "These fixes failed and were rolled back. They are not tried again until you confirm this mode again:",
+  "automaticSecurityFailureNotice": "Only security fixes with a verified rollback, only images from the OrbDen catalog. A failed fix is sent to your notification channels and shown as a notification on this computer while the app is open.",
+  "automaticSecurityDialogIntro": "Every day at the time below the server applies, by itself, the security fixes of its accepted feed to the PHP runtimes that run an affected image. Each fix restarts that runtime and interrupts every site on it for a moment. A fix that fails is rolled back and is not tried again until you confirm again.",
+  "automaticSecurityNeedsFeed": "Needs the check of the security feed above to be on.",
+  "automaticSecurityIsOn": "Automatic security updates are on.",
+  "automaticSecurityIsOff": "Automatic security updates are off."
 }

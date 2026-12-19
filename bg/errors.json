@@ -618,5 +618,6 @@
   "sshHomeUnread": "Домашната папка на SSH акаунта не можа да се прочете.",
   "mailpitForwardFailed": "Пренасочването към Mailpit спря. ({{detail}})",
   "mailpitNeedsDirectSsh": "Пренасочването към Mailpit изисква директна SSH връзка.",
-  "operationalRecordsInvalid": "Запазените оперативни записи са повредени."
+  "operationalRecordsInvalid": "Запазените оперативни записи са повредени.",
+  "typeAutomaticSecurity": "Напиши AUTOMATIC SECURITY UPDATES, за да потвърдиш."
 }
