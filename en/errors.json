@@ -510,6 +510,7 @@
   "packageTwice": "The package {{name}} is listed twice. Leave it once.",
   "migrationFileUnread": "The exported {{name}} could not be read.",
   "migrationFileDamaged": "{{name}} was damaged in transfer and was not used. Try again.",
+  "laravelEnvMissing": "The site has no .env file, so nothing was changed.",
   "meilisearchKeyUnread": "The Meilisearch master key could not be read on the server, so nothing was changed.",
   "valkeyNoSavedPassword": "There is no saved Valkey password for this site. Create or rotate the access first.",
   "backupImportUnsupported": "The engine on this server cannot import a {{application}} backup. Update the engine.",
