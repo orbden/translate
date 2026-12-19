@@ -312,5 +312,13 @@
   "migrateConnectDestination": "Connect to the destination server before starting the copy.",
   "migrateOpenDestination": "Open destination for verification",
   "fleetPluginInventory": "Read plugin inventory across sites",
-  "pluginSearch": "Search plugin name"
+  "pluginSearch": "Search plugin name",
+  "cleanupPreviewHeading": "Preview before cleaning",
+  "cleanupPreviewDesc": "Shows how many post revisions and transients the site has. Nothing is deleted here until you confirm.",
+  "cleanupPreviewKeep": "Revisions to keep per post",
+  "cleanupPreviewShow": "Show what can be cleaned",
+  "cleanupPreviewRevisions": "Revisions: {{total}} in total, {{over}} of them beyond the newest {{keep}} of each post.",
+  "cleanupPreviewTransients": "Transients: {{number}} ({{size}}), {{expired}} of them already expired.",
+  "cleanupPreviewTrim": "Delete {{over}} old revisions",
+  "cleanupPreviewConfirm": "Delete {{over}} revisions, keeping the newest {{keep}} of each post? This cannot be undone. Make a backup first if you are unsure."
 }
