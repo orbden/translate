@@ -510,6 +510,7 @@
   "packageTwice": "Пакетът {{name}} е посочен два пъти. Оставете го само веднъж.",
   "migrationFileUnread": "Експортираният {{name}} не се прочете.",
   "migrationFileDamaged": "{{name}} се е повредил при прехвърлянето и не е използван. Опитай пак.",
+  "meilisearchKeyUnread": "Главният ключ на Meilisearch не можа да се прочете на сървъра, затова нищо не е променено.",
   "valkeyNoSavedPassword": "За този сайт няма запазена парола за Valkey. Първо създай или смени достъпа.",
   "backupImportUnsupported": "Engine-ът на този сървър не може да внася бекъп на {{application}}. Обнови engine-а.",
   "backupImportUnsupportedApplication": "Този вид бекъп не може да се внесе.",
