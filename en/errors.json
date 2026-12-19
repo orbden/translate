@@ -619,5 +619,6 @@
   "mailpitForwardFailed": "Mailpit forwarding stopped. ({{detail}})",
   "mailpitNeedsDirectSsh": "Mailpit forwarding needs a direct SSH connection.",
   "operationalRecordsInvalid": "The saved operational records are damaged.",
-  "typeAutomaticSecurity": "Type AUTOMATIC SECURITY UPDATES to confirm."
+  "typeAutomaticSecurity": "Type AUTOMATIC SECURITY UPDATES to confirm.",
+  "databaseSizeUnreadable": "The size of the database could not be read."
 }
