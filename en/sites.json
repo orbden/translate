@@ -167,6 +167,7 @@
   "signalsHeading": "Application checks",
   "signalsNone": "No problems reported.",
   "siteCreatedTitle": "Site Created",
+  "importBackupAfterCreate": "Import a backup into this site…",
   "subdomainBackBtn": "← Back",
   "subdomainCreateBtn": "Create {{domain}}",
   "subdomainCreatedTitle": "Subdomain Created",

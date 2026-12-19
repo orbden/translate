@@ -167,6 +167,7 @@
   "signalsHeading": "Проверки на приложението",
   "signalsNone": "Няма докладвани проблеми.",
   "siteCreatedTitle": "Сайтът е създаден",
+  "importBackupAfterCreate": "Внеси бекъп в този сайт…",
   "subdomainBackBtn": "← Назад",
   "subdomainCreateBtn": "Създай {{domain}}",
   "subdomainCreatedTitle": "Поддомейнът е създаден",
