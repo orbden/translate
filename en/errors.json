@@ -32,6 +32,7 @@
   "sshUnreachable": "Could not reach {{address}}. Check that the server is on, and the host, port and firewall. ({{detail}})",
   "sshHostKeyMismatch": "The key of {{address}} is not the stored one: someone may be intercepting the connection. Only if you know why it changed (for example a reinstalled server), remove the stored key and connect again.",
   "sshTimeout": "The command did not finish in {{seconds}} s, so it is unknown what it did on the server. Check the result before trying again.",
+  "sshCommandFailed": "The SSH connection failed during the command, so it is unknown whether it ran to the end. Check the result before trying again. ({{detail}})",
   "sshPasswordRefused": "Logging in with the password failed. Check the user name and the password in the server's settings. ({{detail}})",
   "sshLoginKeyRefused": "Logging in with the SSH key failed. Check the user name, and that the public key is in the server's authorized_keys. ({{detail}})",
   "sshHandshake": "The server answered, but the SSH handshake failed. Check that this is the SSH port. ({{detail}})",
