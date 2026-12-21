@@ -1160,6 +1160,8 @@
   "nodeDeployRust_backendNetwork": "Reach the managed database (join the data network)",
   "theSiteDirectory": "the site directory",
   "queueWorkerStep": "queue worker",
+  "migrationStep": "migration",
+  "schedulerStep": "scheduler",
   "delete": "Delete {{domain}}",
   "deleteCleanUp": "Delete & clean up",
   "deleteSite": "Delete site",
