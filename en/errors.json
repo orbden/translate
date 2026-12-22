@@ -532,6 +532,8 @@
   "engineManifestOtherSite": "The site's manifest on the server is of another site.",
   "commandFailed": "The command on the server failed. ({{detail}})",
   "localDatabaseFailed": "The panel's local database failed. ({{detail}})",
+  "sshKeyFailed": "The SSH key could not be created or read. ({{detail}})",
+  "sshTerminalFailed": "The terminal connection failed. ({{detail}})",
   "requestFailed": "The request failed. ({{detail}})",
   "notificationFailed": "The notification service refused the message. ({{detail}})",
   "cloudflareRefused": "Cloudflare refused the request. ({{detail}})",
