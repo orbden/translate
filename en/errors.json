@@ -635,5 +635,10 @@
   "sshDnsFailed": "The server's name could not be looked up. ({{detail}})",
   "sshTaskFailed": "The connection task stopped unexpectedly. ({{detail}})",
   "dockerListUnreadable": "Docker's list of containers could not be read.",
-  "mcpClientName": "The client name is too short or too long."
+  "mcpClientName": "The client name is too short or too long.",
+  "bundlePasswordShort": "The bundle password needs at least {{min}} characters.",
+  "bundleInvalid": "This file is not a server bundle.",
+  "bundleVersion": "This bundle was made by a newer version of the panel. Update the panel to open it.",
+  "bundleTooLarge": "The bundle is too large.",
+  "bundleWrongPassword": "Wrong password, or the bundle was changed after it was saved."
 }
