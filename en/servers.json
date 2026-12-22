@@ -280,8 +280,8 @@
   "bundleImportButton": "Encrypted import",
   "bundleExportTitle": "Export servers to another computer",
   "bundleImportTitle": "Import servers from an encrypted bundle",
-  "bundleExportNote": "The file holds server names, hosts, users, SSH passwords and trusted host keys, encrypted with the password you choose here. SSH private keys are not included and stay on this computer. The password cannot be recovered: keep it.",
-  "bundleImportNote": "Choose a bundle file and enter its password. Servers that are missing here are added; servers and trusted host keys that already exist are not changed. SSH private keys are not in the bundle: a server that signs in with a key needs its key set again.",
+  "bundleExportNote": "The file holds server names, hosts, users, SSH passwords and trusted host keys, plus notification channels, Cloudflare and backup storage settings, site passwords and MCP clients, encrypted with the password you choose here. SSH private keys are not included and stay on this computer. The password cannot be recovered: keep it.",
+  "bundleImportNote": "Choose a bundle file and enter its password. Servers and settings that are missing here are added; anything that already exists is not changed. SSH private keys are not in the bundle: a server that signs in with a key needs its key set again.",
   "bundlePassword": "Bundle password",
   "bundlePasswordRepeat": "Repeat the bundle password",
   "bundlePasswordShort": "Use at least {{min}} characters.",
@@ -299,5 +299,7 @@
   "bundleReportHosts_one": "{{count}} trusted host key added.",
   "bundleReportHosts_other": "{{count}} trusted host keys added.",
   "bundleReportConflict_one": "{{count}} host already trusts a different key: the existing key was kept.",
-  "bundleReportConflict_other": "{{count}} hosts already trust a different key: the existing keys were kept."
+  "bundleReportConflict_other": "{{count}} hosts already trust a different key: the existing keys were kept.",
+  "bundleReportSettings_one": "{{count}} setting added (notifications, Cloudflare, storage, site passwords or MCP clients).",
+  "bundleReportSettings_other": "{{count}} settings added (notifications, Cloudflare, storage, site passwords or MCP clients)."
 }
