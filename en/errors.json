@@ -278,7 +278,7 @@
   "loginBedrock": "One-time admin login does not support the Bedrock layout yet.",
   "drushMissing": "Drush is not installed for this site. Use Install Drush in the Drupal section, then try again.",
   "cacheClearUnsupported": "Clearing the cache here works for WordPress, Drupal, Joomla and Laravel sites.",
-  "drupalMultisiteActions": "Drupal multisite actions are not supported yet. Choose a single-site installation.",
+  "drupalMultisiteActions": "On a Drupal multisite only cron and maintenance mode work, one site at a time. Other actions need a single-site installation.",
   "baselineUnsupported": "The code baseline works for WordPress, Drupal, Joomla and Laravel sites.",
   "chooseSubsiteDrupal": "Choose a Drupal subsite.",
   "subsiteUnknown": "This subsite is not part of the multisite. Choose one from the list.",
@@ -641,5 +641,7 @@
   "bundleVersion": "This bundle was made by a newer version of the panel. Update the panel to open it.",
   "bundleTooLarge": "The bundle is too large.",
   "bundleWrongPassword": "Wrong password, or the bundle was changed after it was saved.",
-  "backgroundTaskFailed": "A background task stopped unexpectedly, so the bundle was not processed."
+  "backgroundTaskFailed": "A background task stopped unexpectedly, so the bundle was not processed.",
+  "drupalChooseSite": "This is a Drupal multisite: choose one site for this action.",
+  "engineNoSubsiteActions": "The engine on this server cannot run cron or maintenance mode for one multisite site yet. Update the engine."
 }
