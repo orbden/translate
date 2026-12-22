@@ -281,7 +281,7 @@
   "bundleExportTitle": "Export servers to another computer",
   "bundleImportTitle": "Import servers from an encrypted bundle",
   "bundleExportNote": "The file holds server names, hosts, users, SSH passwords and trusted host keys, plus notification channels, Cloudflare and backup storage settings, site passwords and MCP clients, encrypted with the password you choose here. SSH private keys are not included and stay on this computer. The password cannot be recovered: keep it.",
-  "bundleImportNote": "Choose a bundle file and enter its password. Servers and settings that are missing here are added; anything that already exists is not changed. SSH private keys are not in the bundle: a server that signs in with a key needs its key set again.",
+  "bundleImportNote": "Choose a bundle file and enter its password. Servers that are missing here are added together with their settings; servers that already exist, and their settings, are not changed. SSH private keys are not in the bundle: a server that signs in with a key needs its key set again.",
   "bundlePassword": "Bundle password",
   "bundlePasswordRepeat": "Repeat the bundle password",
   "bundlePasswordShort": "Use at least {{min}} characters.",
