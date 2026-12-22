@@ -631,5 +631,6 @@
   "pinCheckFailed": "The PIN could not be checked on this computer. ({{detail}})",
   "sshDnsFailed": "The server's name could not be looked up. ({{detail}})",
   "sshTaskFailed": "The connection task stopped unexpectedly. ({{detail}})",
-  "dockerListUnreadable": "Docker's list of containers could not be read."
+  "dockerListUnreadable": "Docker's list of containers could not be read.",
+  "mcpClientName": "The client name is too short or too long."
 }

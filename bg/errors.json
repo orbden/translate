@@ -631,5 +631,6 @@
   "pinCheckFailed": "PIN-ът не можа да се провери на този компютър. ({{detail}})",
   "sshDnsFailed": "Името на сървъра не можа да се намери. ({{detail}})",
   "sshTaskFailed": "Задачата за връзка спря неочаквано. ({{detail}})",
-  "dockerListUnreadable": "Списъкът с контейнери от Docker не можа да се прочете."
+  "dockerListUnreadable": "Списъкът с контейнери от Docker не можа да се прочете.",
+  "mcpClientName": "Името на клиента е твърде късо или твърде дълго."
 }
