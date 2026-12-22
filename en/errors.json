@@ -625,5 +625,11 @@
   "typeAutomaticSecurity": "Type AUTOMATIC SECURITY UPDATES to confirm.",
   "databaseSizeUnreadable": "The size of the database could not be read.",
   "cleanupPreviewMalformed": "The site returned something the panel could not read, so the numbers are unknown.",
-  "engineNoCleanupKeep": "The engine on this server cannot preview or trim revisions yet. Update the engine on the server."
+  "engineNoCleanupKeep": "The engine on this server cannot preview or trim revisions yet. Update the engine on the server.",
+  "remoteListUnreadable": "The list of remote files could not be read.",
+  "verifyManifestUnreadable": "A backup's manifest on the remote could not be read, so it cannot be verified.",
+  "pinCheckFailed": "The PIN could not be checked on this computer. ({{detail}})",
+  "sshDnsFailed": "The server's name could not be looked up. ({{detail}})",
+  "sshTaskFailed": "The connection task stopped unexpectedly. ({{detail}})",
+  "dockerListUnreadable": "Docker's list of containers could not be read."
 }
