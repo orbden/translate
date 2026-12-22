@@ -625,5 +625,11 @@
   "typeAutomaticSecurity": "Напиши AUTOMATIC SECURITY UPDATES, за да потвърдиш.",
   "databaseSizeUnreadable": "Размерът на базата не можа да се прочете.",
   "cleanupPreviewMalformed": "Сайтът върна нещо, което панелът не може да прочете, затова числата са неизвестни.",
-  "engineNoCleanupKeep": "Engine-ът на този сървър още не умее преглед и подрязване на ревизии. Обновете engine-а на сървъра."
+  "engineNoCleanupKeep": "Engine-ът на този сървър още не умее преглед и подрязване на ревизии. Обновете engine-а на сървъра.",
+  "remoteListUnreadable": "Списъкът с файлове от отдалеченото място не можа да се прочете.",
+  "verifyManifestUnreadable": "Manifest-ът на копие от отдалеченото място не се чете, затова не може да бъде проверено.",
+  "pinCheckFailed": "PIN-ът не можа да се провери на този компютър. ({{detail}})",
+  "sshDnsFailed": "Името на сървъра не можа да се намери. ({{detail}})",
+  "sshTaskFailed": "Задачата за връзка спря неочаквано. ({{detail}})",
+  "dockerListUnreadable": "Списъкът с контейнери от Docker не можа да се прочете."
 }
