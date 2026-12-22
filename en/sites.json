@@ -1496,5 +1496,7 @@
   "bulkUpdateImpact": "Updates run one site at a time. Availability and recovery depend on the site and the operation. Check the latest backup before proceeding.",
   "siteAttentionGroups": "Attention groups",
   "overviewDbSize": "Database size (estimate)",
-  "overviewDbChange": "Database size change since"
+  "overviewDbChange": "Database size change since",
+  "drupalActionSiteNone": "Choose the sub-site",
+  "drupalActionSiteRequired": "This is a Drupal multisite: choose the sub-site first. Cron and maintenance mode run on that site only."
 }

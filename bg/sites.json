@@ -1496,5 +1496,7 @@
   "speedPreviousResult": "Предишен резултат",
   "speedSaveBaseline": "Използвай резултатите като отправна точка",
   "overviewDbSize": "Размер на базата (приблизително)",
-  "overviewDbChange": "Промяна на размера на базата от"
+  "overviewDbChange": "Промяна на размера на базата от",
+  "drupalActionSiteNone": "Избери подсайт",
+  "drupalActionSiteRequired": "Това е Drupal multisite: първо избери подсайт. Cron и режимът на поддръжка се пускат само за него."
 }

@@ -278,7 +278,7 @@
   "loginBedrock": "Еднократният вход още не поддържа Bedrock.",
   "drushMissing": "За този сайт няма Drush. Инсталирай го с Install Drush в секцията Drupal и опитай пак.",
   "cacheClearUnsupported": "Изчистването на кеша тук работи за WordPress, Drupal, Joomla и Laravel сайтове.",
-  "drupalMultisiteActions": "Действията за Drupal multisite още не се поддържат. Избери инсталация с един сайт.",
+  "drupalMultisiteActions": "При Drupal multisite работят само cron и режимът на поддръжка, по един сайт. Другите действия искат инсталация с един сайт.",
   "baselineUnsupported": "Code baseline работи за WordPress, Drupal, Joomla и Laravel сайтове.",
   "chooseSubsiteDrupal": "Избери Drupal подсайт.",
   "subsiteUnknown": "Този подсайт не е част от multisite-а. Избери от списъка.",
@@ -641,5 +641,7 @@
   "bundleVersion": "Пакетът е направен от по-нова версия на панела. Обновете панела, за да го отворите.",
   "bundleTooLarge": "Пакетът е твърде голям.",
   "bundleWrongPassword": "Грешна парола или пакетът е променен след записа.",
-  "backgroundTaskFailed": "Фонова задача спря неочаквано и пакетът не е обработен."
+  "backgroundTaskFailed": "Фонова задача спря неочаквано и пакетът не е обработен.",
+  "drupalChooseSite": "Това е Drupal multisite: избери един сайт за това действие.",
+  "engineNoSubsiteActions": "Engine на този сървър още не може да пуска cron или режим на поддръжка за един сайт от multisite. Обнови engine."
 }
