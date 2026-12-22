@@ -774,7 +774,7 @@
   "drupalUpdateSiteNone": "Choose a sub-site",
   "drupalUpdateSiteRequired": "This is a Drupal multisite: choose the sub-site to update first.",
   "cacheClearSite": "Sub-site",
-  "cacheClearSiteNone": "Choose a sub-site",
+  "cacheClearSiteNone": "Choose the sub-site to rebuild",
   "cacheClearSiteRequired": "This is a Drupal multisite: choose the sub-site whose cache to rebuild first.",
   "drupalUpdateSiteScope": "Core and Composer code are shared, so the update changes every sub-site. The recovery bundle covers all project files but only the database of the chosen sub-site.",
   "drupalUpdateAffectsAll": "The update changed code shared by every sub-site.",
