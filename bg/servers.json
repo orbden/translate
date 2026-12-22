@@ -286,7 +286,7 @@
   "bundlePasswordRepeat": "Повторете паролата на пакета",
   "bundlePasswordShort": "Използвайте поне {{min}} знака.",
   "bundlePasswordMismatch": "Двете пароли са различни.",
-  "bundleFile": "Файл на пакета",
+  "bundleFile": "Изберете файл на пакета",
   "bundleExportAction": "Запази шифрирания пакет",
   "bundleImportAction": "Добави сървърите от пакета",
   "bundleExported": "Шифрираният пакет е записан. Запазете паролата му: не може да се възстанови.",

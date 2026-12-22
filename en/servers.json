@@ -286,7 +286,7 @@
   "bundlePasswordRepeat": "Repeat the bundle password",
   "bundlePasswordShort": "Use at least {{min}} characters.",
   "bundlePasswordMismatch": "The two passwords are different.",
-  "bundleFile": "Bundle file",
+  "bundleFile": "Choose bundle file",
   "bundleExportAction": "Save encrypted bundle",
   "bundleImportAction": "Add servers from the bundle",
   "bundleExported": "Encrypted bundle saved. Keep its password: it cannot be recovered.",

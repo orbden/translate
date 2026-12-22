@@ -640,5 +640,6 @@
   "bundleInvalid": "This file is not a server bundle.",
   "bundleVersion": "This bundle was made by a newer version of the panel. Update the panel to open it.",
   "bundleTooLarge": "The bundle is too large.",
-  "bundleWrongPassword": "Wrong password, or the bundle was changed after it was saved."
+  "bundleWrongPassword": "Wrong password, or the bundle was changed after it was saved.",
+  "backgroundTaskFailed": "A background task stopped unexpectedly, so the bundle was not processed."
 }
