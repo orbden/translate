@@ -319,6 +319,7 @@
   "engineNoSubsiteUpdate": "The engine on this server cannot update one multisite site yet. Update the engine.",
   "cacheChooseSite": "This is a Drupal multisite: choose one site to clear its cache.",
   "engineNoSubsiteCache": "The engine on this server cannot clear the cache of one multisite site yet. Update the engine.",
+  "engineNoJoomlaMajor": "The engine on this server cannot update Joomla to a new major version yet. Update the engine.",
   "notificationsDenied": "The system does not allow notifications from this app. Allow them in the system settings.",
   "notificationsNotGranted": "Permission for notifications has not been given yet. Allow notifications for the app in the system settings.",
   "rootAbsolute": "The site folder must be an absolute path.",
