@@ -532,6 +532,8 @@
   "engineManifestOtherSite": "Manifest-ът на сайта на сървъра е за друг сайт.",
   "commandFailed": "Командата на сървъра не успя. ({{detail}})",
   "localDatabaseFailed": "Локалната база на панела даде грешка. ({{detail}})",
+  "sshKeyFailed": "SSH ключът не можа да се създаде или прочете. ({{detail}})",
+  "sshTerminalFailed": "Връзката на терминала се провали. ({{detail}})",
   "requestFailed": "Заявката не успя. ({{detail}})",
   "notificationFailed": "Услугата за известия отказа съобщението. ({{detail}})",
   "cloudflareRefused": "Cloudflare отказа заявката. ({{detail}})",
