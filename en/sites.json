@@ -256,7 +256,7 @@
   "signalAuditMediawikiJobs": "MediaWiki jobs: {{count}}",
   "auditMwTitle": "MediaWiki job queue",
   "auditMwDesc": "Asks the wiki's own maintenance script (showJobs), read-only, as the site user: how many jobs wait in the primary queue, how many were abandoned after failing too often, and how many are scheduled for later. Whether a job runner is scheduled is not read here.",
-  "auditMwWaiting": "Waiting jobs",
+  "auditMwWaiting": "Queued jobs",
   "auditMwAbandoned": "Abandoned jobs",
   "auditMwDelayed": "Delayed jobs",
   "auditLaravelTitle": "Laravel project",
