@@ -332,6 +332,7 @@
   "maintenanceJoomlaDesc": "Takes the site offline with Joomla's own console (site:down) and back online (site:up). Visitors see Joomla's offline page; administrators can still sign in at /administrator.",
   "maintenanceLaravelDesc": "Runs artisan down with a one-time bypass token and artisan up to bring the site back. While it is down visitors get a 503 page.",
   "maintenanceMagentoDesc": "Puts the shop into maintenance mode with Magento's own console (bin/magento maintenance:enable) and back (maintenance:disable). Visitors get a 503 page until it is switched off.",
+  "maintenanceCraftDesc": "Takes the site offline with Craft's own console (craft off) and back online (craft on). Visitors get Craft's offline page; administrators can still sign in. It does not work when isSystemLive is fixed in Craft's general config.",
   "maintenanceEnable": "Take the site offline",
   "maintenanceEnableConfirm": "Confirm: take the site offline",
   "maintenanceEnableWarn": "Visitors will no longer see the site until maintenance mode is turned off.",
