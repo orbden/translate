@@ -332,6 +332,7 @@
   "maintenanceJoomlaDesc": "Спира сайта с конзолата на самата Joomla (site:down) и го пуска (site:up). Посетителите виждат офлайн страницата на Joomla; администраторите могат да влизат от /administrator.",
   "maintenanceLaravelDesc": "Пуска artisan down с еднократен токен за заобикаляне и artisan up за връщане на сайта. Докато е спрян, посетителите получават страница 503.",
   "maintenanceMagentoDesc": "Пуска магазина в режим на поддръжка с конзолата на Magento (bin/magento maintenance:enable) и го връща (maintenance:disable). Посетителите получават 503 страница, докато не го изключиш.",
+  "maintenanceCraftDesc": "Изключва сайта с конзолата на Craft (craft off) и го връща (craft on). Посетителите виждат страницата на Craft за изключен сайт; администраторите могат да влизат. Не работи, ако isSystemLive е зададено в общата конфигурация на Craft.",
   "maintenanceEnable": "Спри сайта",
   "maintenanceEnableConfirm": "Потвърди: спри сайта",
   "maintenanceEnableWarn": "Посетителите няма да виждат сайта, докато режимът на поддръжка не се изключи.",
