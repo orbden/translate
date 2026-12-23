@@ -277,7 +277,7 @@
   "engineNoLogin": "Engine-ът на сървъра не поддържа еднократен вход за това приложение. Обнови го.",
   "loginBedrock": "Еднократният вход още не поддържа Bedrock.",
   "drushMissing": "За този сайт няма Drush. Инсталирай го с Install Drush в секцията Drupal и опитай пак.",
-  "cacheClearUnsupported": "Изчистването на кеша тук работи за WordPress, Drupal, Joomla и Laravel сайтове.",
+  "cacheClearUnsupported": "Изчистването на кеша тук работи за WordPress, Drupal, Joomla, Laravel и CMS с конзолна команда (Shopware, PrestaShop, Pimcore, Craft, TYPO3, Flarum, Magento, Grav, Concrete CMS, Moodle, Matomo, phpBB).",
   "drupalMultisiteActions": "При Drupal multisite работят само cron и режимът на поддръжка, по един сайт. Другите действия искат инсталация с един сайт.",
   "baselineUnsupported": "Code baseline работи за WordPress, Drupal, Joomla и Laravel сайтове.",
   "chooseSubsiteDrupal": "Избери Drupal подсайт.",
@@ -643,5 +643,6 @@
   "backgroundTaskFailed": "Фонова задача спря неочаквано и пакетът не е обработен.",
   "drupalChooseSite": "Това е Drupal multisite: избери един сайт за това действие.",
   "engineNoSubsiteActions": "Engine на този сървър още не може да пуска cron или режим на поддръжка за един сайт от multisite. Обнови engine.",
-  "engineNoProjectUpdate": "Engine-ът на този сървър още не обновява multisite като цяло. Обнови го."
+  "engineNoProjectUpdate": "Engine-ът на този сървър още не обновява multisite като цяло. Обнови го.",
+  "engineNoCacheKinds": "Engine-ът на този сървър още не чисти кеша на този вид сайт. Обнови го."
 }

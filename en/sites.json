@@ -1495,5 +1495,7 @@
   "drupalActionSiteRequired": "This is a Drupal multisite: choose the sub-site first. Cron and maintenance mode run on that site only.",
   "drupalUpdateSites": "{{count}} sites were updated together: {{list}}.",
   "drupalPreviewSites": "{{count}} sites will be updated together: {{list}}. Each is checked on its own host.",
-  "drupalPreviewSitesUnknown": "The sites this update covers could not be listed. Nothing is changed until you confirm."
+  "drupalPreviewSitesUnknown": "The sites this update covers could not be listed. Nothing is changed until you confirm.",
+  "cacheClearConsoleDesc": "Runs the cache command of the {{name}} console as the site user: the application's own caches are emptied and rebuilt on the next visit.",
+  "cacheClearConsoleWarn": "The first visits after this may be slower while the caches are rebuilt."
 }

@@ -277,7 +277,7 @@
   "engineNoLogin": "The server's engine does not support one-time admin login for this application. Update the engine.",
   "loginBedrock": "One-time admin login does not support the Bedrock layout yet.",
   "drushMissing": "Drush is not installed for this site. Use Install Drush in the Drupal section, then try again.",
-  "cacheClearUnsupported": "Clearing the cache here works for WordPress, Drupal, Joomla and Laravel sites.",
+  "cacheClearUnsupported": "Clearing the cache here works for WordPress, Drupal, Joomla, Laravel and the CMS with a console command (Shopware, PrestaShop, Pimcore, Craft, TYPO3, Flarum, Magento, Grav, Concrete CMS, Moodle, Matomo, phpBB).",
   "drupalMultisiteActions": "On a Drupal multisite only cron and maintenance mode work, one site at a time. Other actions need a single-site installation.",
   "baselineUnsupported": "The code baseline works for WordPress, Drupal, Joomla and Laravel sites.",
   "chooseSubsiteDrupal": "Choose a Drupal subsite.",
@@ -643,5 +643,6 @@
   "backgroundTaskFailed": "A background task stopped unexpectedly, so the bundle was not processed.",
   "drupalChooseSite": "This is a Drupal multisite: choose one site for this action.",
   "engineNoSubsiteActions": "The engine on this server cannot run cron or maintenance mode for one multisite site yet. Update the engine.",
-  "engineNoProjectUpdate": "The engine on this server cannot update a multisite as a whole yet. Update the engine."
+  "engineNoProjectUpdate": "The engine on this server cannot update a multisite as a whole yet. Update the engine.",
+  "engineNoCacheKinds": "The engine on this server cannot clear the cache of this kind of site yet. Update the engine."
 }
