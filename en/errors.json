@@ -315,7 +315,6 @@
   "detectionFailed": "The application could not be detected, so it is unknown what the site runs.",
   "engineNoDrupalProtect": "The engine on this server cannot back up and protect a Drupal database update yet. Update the engine first.",
   "settingsPhpUnread": "The settings.php of that site cannot be read, so the update was not run.",
-  "multisiteChooseOne": "This is a Drupal multisite: choose one site. Updating shared code changes every site.",
   "engineNoSubsiteUpdate": "The engine on this server cannot update one multisite site yet. Update the engine.",
   "cacheChooseSite": "This is a Drupal multisite: choose one site to clear its cache.",
   "engineNoSubsiteCache": "The engine on this server cannot clear the cache of one multisite site yet. Update the engine.",
@@ -643,5 +642,6 @@
   "bundleWrongPassword": "Wrong password, or the bundle was changed after it was saved.",
   "backgroundTaskFailed": "A background task stopped unexpectedly, so the bundle was not processed.",
   "drupalChooseSite": "This is a Drupal multisite: choose one site for this action.",
-  "engineNoSubsiteActions": "The engine on this server cannot run cron or maintenance mode for one multisite site yet. Update the engine."
+  "engineNoSubsiteActions": "The engine on this server cannot run cron or maintenance mode for one multisite site yet. Update the engine.",
+  "engineNoProjectUpdate": "The engine on this server cannot update a multisite as a whole yet. Update the engine."
 }
