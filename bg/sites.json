@@ -256,7 +256,7 @@
   "signalAuditMediawikiJobs": "Задачи на MediaWiki: {{count}}",
   "auditMwTitle": "Опашка със задачи на MediaWiki",
   "auditMwDesc": "Пита собствения скрипт на уикито (showJobs) само за четене, като потребителя на сайта: колко задачи чакат в основната опашка, колко са изоставени след твърде много провали и колко са насрочени за по-късно. Дали има насрочен изпълнител на задачи, тук не се чете.",
-  "auditMwWaiting": "Чакащи задачи",
+  "auditMwWaiting": "Задачи в опашката",
   "auditMwAbandoned": "Изоставени задачи",
   "auditMwDelayed": "Отложени задачи",
   "auditLaravelTitle": "Laravel проект",
