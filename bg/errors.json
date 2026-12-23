@@ -295,7 +295,7 @@
   "joomlaMissing": "В папката на сайта не е намерена Joomla. Проверете дали това е правилният сайт и дали файловете му са на място.",
   "laravelMissing": "В папката на сайта не е намерен Laravel. Проверете дали това е правилният сайт и дали файловете му са на място.",
   "artisanMissing": "В папката на проекта няма artisan и задачата за scheduler не е добавена.",
-  "maintenanceUnsupported": "Режимът за поддръжка тук работи за Joomla и Laravel сайтове.",
+  "maintenanceUnsupported": "Режимът за поддръжка тук работи за Joomla, Laravel и Magento сайтове.",
   "statusProbeFailed": "Състоянието на {{application}} не се прочете и не се знае.",
   "catalogNoArchive": "В каталога няма архив за {{application}}.",
   "nextcloudMissing": "В папката на сайта не е намерен Nextcloud. Проверете дали това е правилният сайт и дали файловете му са на място.",
