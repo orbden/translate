@@ -295,6 +295,7 @@
   "joomlaMissing": "No Joomla was found in this site's folder. Check that this is the right site and that its files are in place.",
   "laravelMissing": "No Laravel was found in this site's folder. Check that this is the right site and that its files are in place.",
   "mediawikiMissing": "No MediaWiki was found in this site's folder. Check that this is the right site and that its files are in place.",
+  "magentoMissing": "No Magento was found in this site's folder. Check that this is the right site and that its files are in place.",
   "artisanMissing": "There is no artisan file in the project folder, so the scheduler job was not added.",
   "maintenanceUnsupported": "Maintenance mode here works for Joomla, Laravel, Magento and Craft sites.",
   "statusProbeFailed": "The status of {{application}} could not be read, so it is unknown.",
