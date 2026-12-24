@@ -336,5 +336,14 @@
   "cmsUpdatesNeverChecked": "Joomla has never checked for updates",
   "cmsUpdatesStale": "Joomla's update list is old",
   "cmsUpdatesNoSources": "Joomla has no update sources",
-  "cmsUpdatesRefresh": "Ask Joomla to check now"
+  "cmsUpdatesRefresh": "Ask Joomla to check now",
+  "bulkPlanTitle": "Update plan",
+  "bulkPlanIntro": "Each site is updated one after another. A site runs only when its database has a fresh backup.",
+  "bulkPlanRun": "Update {{count}} site(s)",
+  "bulkPlanReady": "Will be updated ({{count}})",
+  "bulkPlanSkipped": "Skipped ({{count}})",
+  "bulkPlanStale": "no fresh backup",
+  "bulkPlanUnknown": "backup state unknown (no linked database, or it could not be read)",
+  "bulkPlanStops": "The batch stops at the first site that fails; the rest are not touched.",
+  "bulkStopped": "Stopped at {{failed}}. {{count}} later site(s) were not updated."
 }

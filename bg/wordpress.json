@@ -336,5 +336,14 @@
   "cmsUpdatesNeverChecked": "Joomla никога не е проверявала за обновявания",
   "cmsUpdatesStale": "Списъкът с обновявания на Joomla е стар",
   "cmsUpdatesNoSources": "Joomla няма източници на обновявания",
-  "cmsUpdatesRefresh": "Накарай Joomla да провери сега"
+  "cmsUpdatesRefresh": "Накарай Joomla да провери сега",
+  "bulkPlanTitle": "План за обновяване",
+  "bulkPlanIntro": "Сайтовете се обновяват един след друг. Сайт се обновява само ако базата му има пресен бекъп.",
+  "bulkPlanRun": "Обнови {{count}} сайт(а)",
+  "bulkPlanReady": "Ще се обновят ({{count}})",
+  "bulkPlanSkipped": "Пропуснати ({{count}})",
+  "bulkPlanStale": "няма пресен бекъп",
+  "bulkPlanUnknown": "състоянието на бекъпа е неизвестно (няма свързана база или не се чете)",
+  "bulkPlanStops": "Серията спира при първия сайт, който даде грешка; останалите не се пипат.",
+  "bulkStopped": "Спряно при {{failed}}. {{count}} следващ(и) сайт(а) не са обновени."
 }
