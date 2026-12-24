@@ -19,6 +19,6 @@
   "serverSenderOn": "Send from server",
   "serverSenderOff": "Stop",
   "serverSenderOnHint": "Hands the webhook address to the server (stored there, never shown again). Disk alerts then reach it also when the app is closed.",
-  "statusOk": "sent",
-  "statusError": "failed"
+  "statusOk": "delivered",
+  "statusError": "not delivered"
 }
