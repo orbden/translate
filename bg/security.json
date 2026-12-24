@@ -210,12 +210,12 @@
   "sshHardConfirmUndo": "Да махна ли промените на OrbDen в SSH? Сървърът се връща към настройките, които системата му носи.",
   "sslExpiringOnly": "Изтекли или изтичащи до 30 дни",
   "sslScanIncomplete": "Няма данни за сертификатите: {{servers}}",
-  "phpSupportTitle": "Версии на PHP без поправки за сигурност",
-  "phpSupportCheck": "Провери версиите на PHP",
-  "phpSupportAllOk": "Всички {{count}} PHP сайта са на поддържана версия.",
+  "phpSupportTitle": "Версии на PHP и Node без поправки за сигурност",
+  "phpSupportCheck": "Провери версиите на PHP и Node",
+  "phpSupportAllOk": "Всички {{count}} PHP и Node сайта са на поддържана версия.",
   "phpSupportListed": "{{count}} сайт(а) изискват внимание:",
-  "phpSupportEnded": "PHP {{branch}} вече няма поправки за сигурност",
-  "phpSupportEnding": "PHP {{branch}} губи поправките за сигурност след {{days}} дни",
-  "phpSupportUnknown": "PHP {{branch}}: срокът на поддръжка не е известен",
-  "phpSupportNotChecked": "{{count}} сървър(а) или сайт(а) не са проверени (списъкът не се чете или версията на PHP не е известна)."
+  "phpSupportEnded": "{{version}} вече няма поправки за сигурност",
+  "phpSupportEnding": "{{version}} губи поправките за сигурност след {{days}} дни",
+  "phpSupportUnknown": "{{version}}: срокът на поддръжка не е известен (Node проектът се води тук, докато не закачи основна версия на Node)",
+  "phpSupportNotChecked": "{{count}} сървър(а) или сайт(а) не са проверени (списъкът или проектът не се чете, или версията на PHP не е известна)."
 }
