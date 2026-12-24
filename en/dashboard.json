@@ -34,5 +34,12 @@
   "unreadSources": "Not read: {{sources}}",
   "customizeDashboard": "Customize dashboard",
   "dashboardMoveFirst": "Move to top",
-  "maintenanceAgenda": "Maintenance schedule"
+  "maintenanceAgenda": "Maintenance schedule",
+  "coverageTitle": "Sites without a backup job",
+  "coverageUnknown": "unknown (server not connected or not readable)",
+  "coverageAllHaveJob": "Every site with a linked database has a backup job.",
+  "coverageMissing": "{{count}} site(s) without a backup job:",
+  "coverageUnknownSites": "{{count}} site(s) not checked (no database linked, or a list could not be read).",
+  "coverageNote": "A job is configured; this does not show that it ran. Age and restore checks are in the site's Audit tab.",
+  "coverageServer": "Server: {{name}}"
 }
