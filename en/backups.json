@@ -281,5 +281,7 @@
   "siteRestoreEvidencePair": "Separate checks recorded: database {{database}}, files {{files}}.",
   "siteRestoreCoverageUnknown": "A verified archive identifier is missing for the database or files.",
   "filesRestoreVerifiedAt_one": "{{count}} file verified · {{date}}",
-  "filesRestoreVerifiedAt_other": "{{count}} files verified · {{date}}"
+  "filesRestoreVerifiedAt_other": "{{count}} files verified · {{date}}",
+  "mailpitApiMailers": "Sends through an external HTTP API, which Mailpit cannot catch: {{plugins}}. Test mail from these plugins can reach real recipients.",
+  "mailpitApiMailersUnknown": "Could not read the active plugins, so it is unknown whether the site sends through an external HTTP API."
 }
