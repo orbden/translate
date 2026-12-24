@@ -862,7 +862,6 @@
   "watchdogSiteVerified": "Log of {{host}} (sites/{{directory}}, database {{database}}), checked against sites.php and Drush.",
   "joomlaUpdateCoreButton": "Update Joomla core",
   "joomlaUpdateCoreConfirm": "A recovery bundle (files and database) is written first. Then Joomla's own updater contacts the Joomla update server, downloads the new version and installs it while the site is offline. If anything fails, the engine puts the site back. A new major version is refused unless you tick the box below.",
-  "joomlaUpdateMajorOption": "Allow an update to the next major version (the Joomla update server may offer one; without this box it is refused)",
   "codeBaselineTitle": "PHP code baseline",
   "codeBaselineDesc": "Compares the application's PHP files (php, phtml, inc, module, install, theme, phar; uploads, caches and vendor folders are left out) with a snapshot of their SHA-256 hashes that you accepted. A difference is a signal to look at those files, not proof of malware. The snapshot cannot prove that the code was clean when you accepted it.",
   "codeBaselineCompare": "Compare now",
