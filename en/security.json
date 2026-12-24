@@ -209,5 +209,13 @@
   "sshHardConfirmRoot": "Let root sign in with a key only? Root with a password will stop working. The panel checks that it can still sign in and takes the change back if it cannot.",
   "sshHardConfirmUndo": "Remove the SSH changes OrbDen made? The server goes back to the settings its system ships with.",
   "sslScanIncomplete": "Certificate status unavailable: {{servers}}",
-  "sslExpiringOnly": "Expired or expiring within 30 days"
+  "sslExpiringOnly": "Expired or expiring within 30 days",
+  "phpSupportTitle": "PHP versions that no longer get security fixes",
+  "phpSupportCheck": "Check PHP versions",
+  "phpSupportAllOk": "All {{count}} PHP site(s) are on a supported PHP branch.",
+  "phpSupportListed": "{{count}} site(s) need attention:",
+  "phpSupportEnded": "PHP {{branch}} no longer gets security fixes",
+  "phpSupportEnding": "PHP {{branch}} loses security fixes in {{days}} days",
+  "phpSupportUnknown": "PHP {{branch}}: support window not known",
+  "phpSupportNotChecked": "{{count}} server(s) or site(s) were not checked (the list could not be read, or no PHP version is known)."
 }
