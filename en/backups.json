@@ -283,5 +283,6 @@
   "filesRestoreVerifiedAt_one": "{{count}} file verified · {{date}}",
   "filesRestoreVerifiedAt_other": "{{count}} files verified · {{date}}",
   "mailpitApiMailers": "Sends through an external HTTP API, which Mailpit cannot catch: {{plugins}}. Test mail from these plugins can reach real recipients.",
+  "mailpitApiMailersMaybe": "May send through an external HTTP API, which Mailpit cannot catch: {{plugins}}. Their mode cannot be read, so test mail may reach real recipients.",
   "mailpitApiMailersUnknown": "Could not read the active plugins, so it is unknown whether the site sends through an external HTTP API."
 }
