@@ -34,5 +34,12 @@
   "unreadSources": "Непрочетено: {{sources}}",
   "customizeDashboard": "Настрой таблото",
   "dashboardMoveFirst": "Премести най-горе",
-  "maintenanceAgenda": "График за поддръжка"
+  "maintenanceAgenda": "График за поддръжка",
+  "coverageTitle": "Сайтове без задача за бекъп",
+  "coverageUnknown": "неизвестно (сървърът не е свързан или не се чете)",
+  "coverageAllHaveJob": "Всеки сайт със свързана база има задача за бекъп.",
+  "coverageMissing": "{{count}} сайт(а) без задача за бекъп:",
+  "coverageUnknownSites": "{{count}} сайт(а) не са проверени (няма свързана база или списък не се чете).",
+  "coverageNote": "Показва се само че задача е настроена, не че е минала. Възрастта и проверките за възстановяване са в таба „Audit“ на сайта.",
+  "coverageServer": "Сървър: {{name}}"
 }
