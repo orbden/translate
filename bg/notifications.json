@@ -10,5 +10,15 @@
   "eventSiteUp": "сайт ✓",
   "eventAnomaly": "необичайно",
   "eventVuln": "Уязв.",
-  "noChannels": "Няма настроени канали за известия."
+  "noChannels": "Няма настроени канали за известия.",
+  "historyTitle": "Последни известия",
+  "sentByServer": "Изпратено от сървъра",
+  "serverSenderEnabled": "Сървърът ще праща алармите за диск към този webhook, дори при затворено приложение.",
+  "serverSenderDisabled": "Сървърът вече не праща аларми към този webhook.",
+  "serverSenderHeader": "Изпращане от сървъра",
+  "serverSenderOn": "Изпращай от сървъра",
+  "serverSenderOff": "Спри",
+  "serverSenderOnHint": "Предава адреса на webhook на сървъра (пази се там, не се показва повторно). Алармите за диск стигат до него и при затворено приложение.",
+  "statusOk": "изпратено",
+  "statusError": "неуспешно"
 }
