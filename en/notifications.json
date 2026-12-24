@@ -26,5 +26,6 @@
   "serverSenderUpdatePending": "Sending the new address to the server is pending; it retries while the panel is open.",
   "serverSenderRevokePending": "Turning off is pending: the server could not be reached and may still hold the address. It retries while the panel is open.",
   "serverSenderTurnOff": "Turn off on the server",
-  "serverSenderStillPending": "The server could not be reached; the change is queued and retried."
+  "serverSenderStillPending": "The server could not be reached; the change is queued and retried.",
+  "serverSenderUnknown": "The server could not be checked; it may still hold a webhook address."
 }
