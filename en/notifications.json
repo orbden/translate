@@ -10,5 +10,15 @@
   "eventSiteUp": "site ✓",
   "eventAnomaly": "unusual",
   "eventVuln": "Vuln",
-  "noChannels": "No notification channels configured."
+  "noChannels": "No notification channels configured.",
+  "historyTitle": "Recent notifications",
+  "sentByServer": "Sent by the server",
+  "serverSenderEnabled": "The server will send disk alerts to this webhook, also when the app is closed.",
+  "serverSenderDisabled": "The server no longer sends alerts to this webhook.",
+  "serverSenderHeader": "Send from the server",
+  "serverSenderOn": "Send from server",
+  "serverSenderOff": "Stop",
+  "serverSenderOnHint": "Hands the webhook address to the server (stored there, never shown again). Disk alerts then reach it also when the app is closed.",
+  "statusOk": "sent",
+  "statusError": "failed"
 }
