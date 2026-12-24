@@ -281,5 +281,7 @@
   "restoreDrillVerifiedSnapshot": "Проверено копие: {{snapshot}}",
   "siteRestoreCoverage": "Покритие на възстановяването на сайта",
   "siteRestoreCoverageUnknown": "Липсва проверен идентификатор на архива за базата или файловете.",
-  "siteRestoreEvidencePair": "Записани са отделни проверки: база {{database}}, файлове {{files}}."
+  "siteRestoreEvidencePair": "Записани са отделни проверки: база {{database}}, файлове {{files}}.",
+  "mailpitApiMailers": "Сайтът изпраща през външен HTTP API, който Mailpit не може да улови: {{plugins}}. Пробни писма от тези плъгини могат да стигнат до реални получатели.",
+  "mailpitApiMailersUnknown": "Активните плъгини не могат да се прочетат, затова не е известно дали сайтът изпраща през външен HTTP API."
 }
