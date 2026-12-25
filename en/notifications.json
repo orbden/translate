@@ -28,5 +28,11 @@
   "serverSenderRevokePending": "Turning off is pending: the server could not be reached and may still hold the address. It retries while the panel is open.",
   "serverSenderTurnOff": "Turn off on the server",
   "serverSenderStillPending": "The server could not be reached; the change is queued and retried.",
-  "serverSenderUnknown": "The server could not be checked; it may still hold a webhook address."
+  "serverSenderUnknown": "The server could not be checked; it may still hold a webhook address.",
+  "agentsTitle": "Agents on the server",
+  "agentsUpdateButton": "Update the server's agents",
+  "agentsUpdated": "The agents are updated",
+  "agentsUpToDate": "All installed agents are at the bundled version.",
+  "agentsUnknown": "The installed agent versions could not be read; their state is unknown.",
+  "agentVersionChange": "{{name}}: installed {{installed}}, new {{bundled}}"
 }
