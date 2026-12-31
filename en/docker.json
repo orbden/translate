@@ -181,5 +181,8 @@
   "mailpitVolumeSize": "Mailbox volume: {{size}}",
   "mailpitDueNotice_one": "One Mailpit inbox is due for review.",
   "mailpitDueNotice_other": "{{count}} Mailpit inboxes are due for review.",
-  "mailpitReviewGroup": "Review expired inboxes"
+  "mailpitReviewGroup": "Review expired inboxes",
+  "restartHttpsResponse": "HTTPS response",
+  "restartRedirectObserved": "Redirect observed",
+  "restartExpectedFromBaseline": "Expected code from before restart"
 }

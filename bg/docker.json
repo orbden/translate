@@ -181,5 +181,8 @@
   "mailpitVolumeSize": "Том на кутията: {{size}}",
   "mailpitDueNotice_one": "Една Mailpit кутия е за преглед.",
   "mailpitDueNotice_other": "{{count}} Mailpit кутии са за преглед.",
-  "mailpitReviewGroup": "Преглед на кутиите с изтекъл срок"
+  "mailpitReviewGroup": "Преглед на кутиите с изтекъл срок",
+  "restartHttpsResponse": "HTTPS отговор",
+  "restartRedirectObserved": "Наблюдавано пренасочване",
+  "restartExpectedFromBaseline": "Очакван код според проверката преди рестарта"
 }
