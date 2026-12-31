@@ -304,5 +304,8 @@
   "bundleReportConflict_one": "{{count}} host already trusts a different key: the existing key was kept.",
   "bundleReportConflict_other": "{{count}} hosts already trust a different key: the existing keys were kept.",
   "bundleReportSettings_one": "{{count}} setting added (notifications, Cloudflare, storage, site passwords or MCP clients).",
-  "bundleReportSettings_other": "{{count}} settings added (notifications, Cloudflare, storage, site passwords or MCP clients)."
+  "bundleReportSettings_other": "{{count}} settings added (notifications, Cloudflare, storage, site passwords or MCP clients).",
+  "incompleteReviewCount_one": "Review {{count}} interrupted operation",
+  "incompleteReviewCount_other": "Review {{count}} interrupted operations",
+  "incompleteReviewEmpty": "No interrupted operations await recovery."
 }

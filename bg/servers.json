@@ -304,5 +304,8 @@
   "bundleReportConflict_one": "{{count}} хост вече има друг доверен ключ: съществуващият е запазен.",
   "bundleReportConflict_other": "{{count}} хоста вече имат други доверени ключове: съществуващите са запазени.",
   "bundleReportSettings_one": "Добавена е {{count}} настройка (известия, Cloudflare, хранилище, пароли на сайтове или MCP клиенти).",
-  "bundleReportSettings_other": "Добавени са {{count}} настройки (известия, Cloudflare, хранилище, пароли на сайтове или MCP клиенти)."
+  "bundleReportSettings_other": "Добавени са {{count}} настройки (известия, Cloudflare, хранилище, пароли на сайтове или MCP клиенти).",
+  "incompleteReviewCount_one": "Преглед на {{count}} прекъсната операция",
+  "incompleteReviewCount_other": "Преглед на {{count}} прекъснати операции",
+  "incompleteReviewEmpty": "Няма прекъснати операции, които чакат възстановяване."
 }
