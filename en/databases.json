@@ -226,5 +226,10 @@
   "poolRetryIntent": "Retry the pending change",
   "poolDirectAndStop": "Restore direct connection and stop pool",
   "databaseNotes": "Database notes",
-  "databaseNotesShared": "Synced with server Panel State. Keep credentials out of notes."
+  "databaseNotesShared": "Synced with server Panel State. Keep credentials out of notes.",
+  "poolUsageHeading": "PgBouncer pool statistics",
+  "poolWaitingClients": "{{count}} waiting",
+  "poolOldestWait": "Oldest wait: {{wait}}",
+  "poolWaitSeconds": "{{seconds}} s",
+  "poolWaitingPrevious": "Previously waiting: {{count}}, oldest wait: {{wait}}"
 }
