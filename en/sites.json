@@ -1519,5 +1519,8 @@
   "drupalPreviewSites": "{{count}} sites will be updated together: {{list}}. Each is checked on its own host.",
   "drupalPreviewSitesUnknown": "The sites this update covers could not be listed. Nothing is changed until you confirm.",
   "cacheClearConsoleDesc": "Runs the cache command of the {{name}} console as the site user: the application's own caches are emptied and rebuilt on the next visit.",
-  "cacheClearConsoleWarn": "The first visits after this may be slower while the caches are rebuilt."
+  "cacheClearConsoleWarn": "The first visits after this may be slower while the caches are rebuilt.",
+  "deleteDockerResourcesTitle": "Observed site containers and attached volumes",
+  "deleteDockerResourcesRemaining": "Docker resources still present for {{domain}}. Containers: {{containers}}. Volumes: {{volumes}}.",
+  "deleteDockerResourcesUnknown": "Some Docker resources for {{domain}} could not be checked."
 }
