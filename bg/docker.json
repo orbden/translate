@@ -178,5 +178,8 @@
   "mailpitRetentionDue": "Време за преглед на запазените писма: {{date}}",
   "mailpitRetentionDate": "Преглед на запазените писма: {{date}}",
   "mailpitOldestAge": "Най-старо писмо: {{age}}",
-  "mailpitVolumeSize": "Том на кутията: {{size}}"
+  "mailpitVolumeSize": "Том на кутията: {{size}}",
+  "mailpitDueNotice_one": "Една Mailpit кутия е за преглед.",
+  "mailpitDueNotice_other": "{{count}} Mailpit кутии са за преглед.",
+  "mailpitReviewGroup": "Преглед на кутиите с изтекъл срок"
 }
