@@ -430,5 +430,7 @@
   "automaticSecurityDialogIntro": "Every day at the time below the server applies, by itself, the security fixes of its accepted feed to the PHP runtimes that run an affected image. Each fix restarts that runtime and interrupts every site on it for a moment. A fix that fails is rolled back and is not tried again until you confirm again.",
   "automaticSecurityNeedsFeed": "Needs the check of the security feed above to be on.",
   "automaticSecurityIsOn": "Automatic security updates are on.",
-  "automaticSecurityIsOff": "Automatic security updates are off."
+  "automaticSecurityIsOff": "Automatic security updates are off.",
+  "patchWindowNextIn": "Next scheduled run: {{time}} ({{hours}} h {{minutes}} min remaining).",
+  "patchWindowNextUnknown": "Next scheduled run is unknown."
 }
