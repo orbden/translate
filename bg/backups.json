@@ -288,5 +288,9 @@
   "backupLockTitle": "Общо заключване за архиви",
   "backupLockUnknown": "Състоянието на общото заключване за архиви е неизвестно.",
   "backupLockHolder": "Държи заключването за архиви: {{operations}}",
-  "backupLockWaiting": "Чака заключването за архиви: {{operations}}"
+  "backupLockWaiting": "Чака заключването за архиви: {{operations}}",
+  "restoreDownloadActive": "Изтегляне на снапшот",
+  "restoreDownloadVerifying": "Проверка на снапшот",
+  "restoreDownloadEstimate": "Изтеглени {{downloaded}} от приблизително {{total}}",
+  "restoreDownloaded": "Изтеглени {{size}}"
 }

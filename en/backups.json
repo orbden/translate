@@ -288,5 +288,9 @@
   "backupLockTitle": "Shared backup lock",
   "backupLockUnknown": "Shared backup lock status is unknown.",
   "backupLockHolder": "Holding the backup lock: {{operations}}",
-  "backupLockWaiting": "Waiting for the backup lock: {{operations}}"
+  "backupLockWaiting": "Waiting for the backup lock: {{operations}}",
+  "restoreDownloadActive": "Downloading snapshot",
+  "restoreDownloadVerifying": "Verifying snapshot",
+  "restoreDownloadEstimate": "Downloaded {{downloaded}} of about {{total}}",
+  "restoreDownloaded": "Downloaded {{size}}"
 }
