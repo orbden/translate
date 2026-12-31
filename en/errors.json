@@ -648,5 +648,9 @@
   "drupalChooseSite": "This is a Drupal multisite: choose one site for this action.",
   "engineNoSubsiteActions": "The engine on this server cannot run cron or maintenance mode for one multisite site yet. Update the engine.",
   "engineNoProjectUpdate": "The engine on this server cannot update a multisite as a whole yet. Update the engine.",
-  "engineNoCacheKinds": "The engine on this server cannot clear the cache of this kind of site yet. Update the engine."
+  "engineNoCacheKinds": "The engine on this server cannot clear the cache of this kind of site yet. Update the engine.",
+  "poolStatsConfig": "PgBouncer statistics are unavailable. Update the pool configuration to grant statistics access.",
+  "poolStatsQuery": "PgBouncer could not run SHOW POOLS. Check the statistics account and the pool connection.",
+  "poolStatsContainer": "Could not run the statistics command in the PgBouncer container. Check that the pool is running and accessible.",
+  "poolStatsFormat": "PgBouncer returned incomplete or unreadable statistics."
 }

@@ -648,5 +648,9 @@
   "drupalChooseSite": "Това е Drupal multisite: избери един сайт за това действие.",
   "engineNoSubsiteActions": "Engine на този сървър още не може да пуска cron или режим на поддръжка за един сайт от multisite. Обнови engine.",
   "engineNoProjectUpdate": "Engine-ът на този сървър още не обновява multisite като цяло. Обнови го.",
-  "engineNoCacheKinds": "Engine-ът на този сървър още не чисти кеша на този вид сайт. Обнови го."
+  "engineNoCacheKinds": "Engine-ът на този сървър още не чисти кеша на този вид сайт. Обнови го.",
+  "poolStatsConfig": "Статистиката на PgBouncer е недостъпна. Обнови конфигурацията на пула, за да разрешиш достъпа до статистиката.",
+  "poolStatsQuery": "PgBouncer не успя да изпълни SHOW POOLS. Провери акаунта за статистика и връзката с пула.",
+  "poolStatsContainer": "Командата за статистика в контейнера на PgBouncer не беше изпълнена. Провери дали пулът работи и е достъпен.",
+  "poolStatsFormat": "PgBouncer върна непълна или нечетима статистика."
 }
