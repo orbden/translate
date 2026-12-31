@@ -184,5 +184,8 @@
   "mailpitReviewGroup": "Review expired inboxes",
   "restartHttpsResponse": "HTTPS response",
   "restartRedirectObserved": "Redirect observed",
-  "restartExpectedFromBaseline": "Expected code from before restart"
+  "restartExpectedFromBaseline": "Expected code from before restart",
+  "composeResourceChanges": "Compose resource changes",
+  "composePreviewUnavailable": "Changes could not be summarized from the Compose file.",
+  "composeResourcesUnchanged": "No changes to declared images, volumes or networks."
 }

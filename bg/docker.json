@@ -184,5 +184,8 @@
   "mailpitReviewGroup": "Преглед на кутиите с изтекъл срок",
   "restartHttpsResponse": "HTTPS отговор",
   "restartRedirectObserved": "Наблюдавано пренасочване",
-  "restartExpectedFromBaseline": "Очакван код според проверката преди рестарта"
+  "restartExpectedFromBaseline": "Очакван код според проверката преди рестарта",
+  "composeResourceChanges": "Промени в ресурсите на Compose",
+  "composePreviewUnavailable": "Промените не могат да се обобщят от Compose файла.",
+  "composeResourcesUnchanged": "Няма промени в декларираните образи, томове или мрежи."
 }
