@@ -292,5 +292,9 @@
   "restoreDownloadActive": "Изтегляне на снапшот",
   "restoreDownloadVerifying": "Проверка на снапшот",
   "restoreDownloadEstimate": "Изтеглени {{downloaded}} от приблизително {{total}}",
-  "restoreDownloaded": "Изтеглени {{size}}"
+  "restoreDownloaded": "Изтеглени {{size}}",
+  "backupProbeCleanup": "Почистване след прекъсната проверка",
+  "backupProbeId": "Идентификатор на първоначалната проверка",
+  "backupProbeCleaned": "Почистването на временния обект е потвърдено.",
+  "backupProbeSameDirectory": "Избери същия доставчик, контейнер и директория като при първоначалната проверка."
 }

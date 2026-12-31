@@ -652,5 +652,6 @@
   "poolStatsConfig": "PgBouncer statistics are unavailable. Update the pool configuration to grant statistics access.",
   "poolStatsQuery": "PgBouncer could not run SHOW POOLS. Check the statistics account and the pool connection.",
   "poolStatsContainer": "Could not run the statistics command in the PgBouncer container. Check that the pool is running and accessible.",
-  "poolStatsFormat": "PgBouncer returned incomplete or unreadable statistics."
+  "poolStatsFormat": "PgBouncer returned incomplete or unreadable statistics.",
+  "remoteProbeFailed": "Storage probe {{id}} could not be confirmed. {{cause}}"
 }

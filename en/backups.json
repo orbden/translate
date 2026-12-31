@@ -292,5 +292,9 @@
   "restoreDownloadActive": "Downloading snapshot",
   "restoreDownloadVerifying": "Verifying snapshot",
   "restoreDownloadEstimate": "Downloaded {{downloaded}} of about {{total}}",
-  "restoreDownloaded": "Downloaded {{size}}"
+  "restoreDownloaded": "Downloaded {{size}}",
+  "backupProbeCleanup": "Clean up an interrupted probe",
+  "backupProbeId": "Original probe ID",
+  "backupProbeCleaned": "Temporary probe object cleanup verified.",
+  "backupProbeSameDirectory": "Select the same provider, bucket and folder as the original probe."
 }
