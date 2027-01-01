@@ -663,7 +663,6 @@
   "healthListNoteCached": "Копията и защитните заглавки са от последното отваряне на сайта - отворете го, за да се обновят.",
   "domainCheckTitle": "Наблюдения за домейна",
   "domainCheckStart": "Провери DNS и сертификатите",
-  "domainCheckAgain": "Провери отново",
   "domainCheckResolver": "Адреси според DNS резолвъра на този компютър",
   "domainCheckNoAddresses": "Този резолвър не върна адреси за домейна.",
   "domainCheckServerUnknown": "Адресите на очаквания сървър не можаха да се установят.",

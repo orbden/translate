@@ -663,7 +663,6 @@
   "healthListNoteCached": "Backups and security headers are from the last time this site was opened - open it to refresh them.",
   "domainCheckTitle": "Domain observations",
   "domainCheckStart": "Check DNS and certificates",
-  "domainCheckAgain": "Check again",
   "domainCheckResolver": "Addresses from this computer’s resolver",
   "domainCheckNoAddresses": "This resolver returned no addresses for the domain.",
   "domainCheckServerUnknown": "The expected server addresses could not be determined.",
