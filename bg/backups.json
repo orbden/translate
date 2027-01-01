@@ -302,5 +302,19 @@
   "sitePointFailed": "Задачата не публикува архив.",
   "sitePointAvailable": "Архивът е намерен в хранилището",
   "sitePointUnavailable": "Архивът не е намерен в хранилището",
-  "sitePointMissing": "Няма записан архив за тази част."
+  "sitePointMissing": "Няма записан архив за тази част.",
+  "readinessTitle": "Готовност за възстановяване",
+  "readinessNext": "Следващо действие",
+  "readinessDatabaseBackup": "Последен архив на базата",
+  "readinessFilesBackup": "Последен файлов архив",
+  "readinessDatabaseDrill": "Последно пробно възстановяване на базата",
+  "readinessResolveFailedDrill": "Прегледай неуспешната проверка и я повтори след отстраняване на грешката.",
+  "readinessCheckSources": "Опресни данните за архивите и пробните възстановявания, преди да прецениш какво може да се възстанови.",
+  "readinessConfigureFileBackup": "Настрой отдалечена задача за архивиране на файловете на сайта.",
+  "readinessRunFileBackup": "Пусни файловия архив и провери дали задачата публикува архив.",
+  "readinessCheckDatabaseBinding": "Провери дали сайтът използва база и я свържи при нужда.",
+  "readinessRunDatabaseBackup": "Създай актуален архив на свързаната база.",
+  "readinessTestFileBackup": "Пусни пробно възстановяване на последния файлов архив.",
+  "readinessTestDatabaseBackup": "Провери последния архив на базата с пробно възстановяване.",
+  "readinessMaintainSchedule": "Остави графиците за архивиране и пробно възстановяване активни."
 }

@@ -302,5 +302,19 @@
   "sitePointFailed": "The job did not publish an archive.",
   "sitePointAvailable": "Archive found in storage",
   "sitePointUnavailable": "Archive not found in storage",
-  "sitePointMissing": "No archive was recorded for this part."
+  "sitePointMissing": "No archive was recorded for this part.",
+  "readinessTitle": "Recovery readiness",
+  "readinessNext": "Next action",
+  "readinessDatabaseBackup": "Latest database backup",
+  "readinessFilesBackup": "Latest file backup",
+  "readinessDatabaseDrill": "Latest database restore drill",
+  "readinessResolveFailedDrill": "Review the failed restore drill and repeat it after resolving the error.",
+  "readinessCheckSources": "Refresh the backup and restore evidence before deciding what can be recovered.",
+  "readinessConfigureFileBackup": "Configure a remote backup job that covers the site files.",
+  "readinessRunFileBackup": "Run the file backup job and check that it publishes an archive.",
+  "readinessCheckDatabaseBinding": "Confirm whether the site uses a database and link it if needed.",
+  "readinessRunDatabaseBackup": "Create a fresh backup of the linked database.",
+  "readinessTestFileBackup": "Run a restore drill for the latest file backup.",
+  "readinessTestDatabaseBackup": "Verify the latest database backup with a restore drill.",
+  "readinessMaintainSchedule": "Keep the backup and restore drill schedules running."
 }
