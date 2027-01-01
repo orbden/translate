@@ -296,5 +296,11 @@
   "backupProbeCleanup": "Clean up an interrupted probe",
   "backupProbeId": "Original probe ID",
   "backupProbeCleaned": "Temporary probe object cleanup verified.",
-  "backupProbeSameDirectory": "Select the same provider, bucket and folder as the original probe."
+  "backupProbeSameDirectory": "Select the same provider, bucket and folder as the original probe.",
+  "sitePointTitle": "Site recovery points",
+  "sitePointNone": "No linked recovery points are recorded. An all-jobs backup with a compatible agent creates a recovery point.",
+  "sitePointFailed": "The job did not publish an archive.",
+  "sitePointAvailable": "Archive found in storage",
+  "sitePointUnavailable": "Archive not found in storage",
+  "sitePointMissing": "No archive was recorded for this part."
 }
