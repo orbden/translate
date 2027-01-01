@@ -480,6 +480,7 @@
   "engineMissing": "The server engine is not installed on this server. Install it from the server's overview.",
   "engineProtocol": "The engine on this server speaks protocol version {{version}}, which this panel does not support. Update the older of the two.",
   "engineTooOld": "The engine on this server is older than this feature needs ({{operation}}). Update it, then try again.",
+  "engineSystemdRequired": "Starting or restarting this service requires a server running systemd.",
   "repoPublicHttps": "The repository address must be a public https:// one.",
   "adminEmail": "Enter a valid administrator email.",
   "installNeedsEmptyFolder": "Installing needs an empty site folder: an existing application is not replaced.",
