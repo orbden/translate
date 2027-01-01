@@ -46,7 +46,6 @@
   "fleetRemoteBackup": "Latest remote backup",
   "fleetCertificates": "Certificates",
   "fleetCertificatesSummary": "{{expiring}} of {{total}} expired or due within 30 days",
-  "fleetUpdates": "Pending package updates",
   "fleetUpdatesAtLeast": "At least {{count}}",
   "fleetCount": "{{count}}",
   "fleetIncomplete": "Unfinished operations"

@@ -46,7 +46,6 @@
   "fleetRemoteBackup": "Последен отдалечен архив",
   "fleetCertificates": "Сертификати",
   "fleetCertificatesSummary": "{{expiring}} от {{total}} са изтекли или изтичат до 30 дни",
-  "fleetUpdates": "Чакащи обновявания на пакети",
   "fleetUpdatesAtLeast": "Поне {{count}}",
   "fleetCount": "{{count}}",
   "fleetIncomplete": "Незавършени операции"
