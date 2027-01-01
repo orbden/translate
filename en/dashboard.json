@@ -41,5 +41,13 @@
   "coverageMissing": "{{count}} site(s) without a backup job:",
   "coverageUnknownSites": "{{count}} site(s) not checked (no database linked, or a list could not be read).",
   "coverageNote": "A job is configured; this does not show that it ran. Age and restore checks are in the site's Audit tab.",
-  "coverageServer": "Server: {{name}}"
+  "coverageServer": "Server: {{name}}",
+  "fleetLocalBackup": "Latest local database backup",
+  "fleetRemoteBackup": "Latest remote backup",
+  "fleetCertificates": "Certificates",
+  "fleetCertificatesSummary": "{{expiring}} of {{total}} expired or due within 30 days",
+  "fleetUpdates": "Pending package updates",
+  "fleetUpdatesAtLeast": "At least {{count}}",
+  "fleetCount": "{{count}}",
+  "fleetIncomplete": "Unfinished operations"
 }

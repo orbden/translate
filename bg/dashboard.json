@@ -41,5 +41,13 @@
   "coverageMissing": "{{count}} сайт(а) без задача за бекъп:",
   "coverageUnknownSites": "{{count}} сайт(а) не са проверени (няма свързана база или списък не се чете).",
   "coverageNote": "Показва се само че задача е настроена, не че е минала. Възрастта и проверките за възстановяване са в таба „Audit“ на сайта.",
-  "coverageServer": "Сървър: {{name}}"
+  "coverageServer": "Сървър: {{name}}",
+  "fleetLocalBackup": "Последен локален архив на база",
+  "fleetRemoteBackup": "Последен отдалечен архив",
+  "fleetCertificates": "Сертификати",
+  "fleetCertificatesSummary": "{{expiring}} от {{total}} са изтекли или изтичат до 30 дни",
+  "fleetUpdates": "Чакащи обновявания на пакети",
+  "fleetUpdatesAtLeast": "Поне {{count}}",
+  "fleetCount": "{{count}}",
+  "fleetIncomplete": "Незавършени операции"
 }
